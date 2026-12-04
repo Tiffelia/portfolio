@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 円形フレーム -->
+  <circle cx="100" cy="100" r="95" fill="#FFF5EC" stroke="#D4A574" stroke-width="1.5"/>
+  <!-- 桜花 中央 (Nishi=桜) 5枚花びら -->
+  <g transform="translate(100 95)">
+    <ellipse cx="0" cy="-22" rx="10" ry="15" fill="#E8B5A6" opacity="0.9"/>
+    <ellipse cx="0" cy="-22" rx="10" ry="15" fill="#E8B5A6" opacity="0.9" transform="rotate(72)"/>
+    <ellipse cx="0" cy="-22" rx="10" ry="15" fill="#E8B5A6" opacity="0.9" transform="rotate(144)"/>
+    <ellipse cx="0" cy="-22" rx="10" ry="15" fill="#E8B5A6" opacity="0.9" transform="rotate(216)"/>
+    <ellipse cx="0" cy="-22" rx="10" ry="15" fill="#E8B5A6" opacity="0.9" transform="rotate(288)"/>
+    <!-- 中央 ゴールド -->
+    <circle cx="0" cy="0" r="6" fill="#D4A574"/>
+    <circle cx="0" cy="0" r="3" fill="#B8946A"/>
+  </g>
+  <!-- 装飾 粒子 4角 -->
+  <circle cx="55" cy="55" r="1.5" fill="#D4A574"/>
+  <circle cx="145" cy="60" r="1.5" fill="#D4A574"/>
+  <circle cx="155" cy="140" r="1.5" fill="#D4A574"/>
+  <circle cx="50" cy="150" r="1.5" fill="#D4A574"/>
+  <!-- リボン (中央下) -->
+  <path d="M 82 155 L 100 148 L 118 155 L 100 163 Z" fill="#C7A595" opacity="0.85"/>
+  <!-- リボン タレ -->
+  <path d="M 88 162 L 92 170" stroke="#C7A595" stroke-width="1.5" fill="none"/>
+  <path d="M 112 162 L 108 170" stroke="#C7A595" stroke-width="1.5" fill="none"/>
+</svg>

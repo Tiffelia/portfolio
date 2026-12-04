@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 円形フレーム -->
+  <circle cx="100" cy="100" r="95" fill="#FFF5EC" stroke="#D4A574" stroke-width="1.5"/>
+  <!-- 波 (うみ=海) 3層 -->
+  <path d="M 50 100 Q 70 85 90 100 T 130 100 T 150 100" stroke="#E8B5A6" stroke-width="2.5" fill="none"/>
+  <path d="M 50 115 Q 70 102 90 115 T 130 115 T 150 115" stroke="#D4967F" stroke-width="2" fill="none" opacity="0.8"/>
+  <path d="M 50 130 Q 70 120 90 130 T 130 130 T 150 130" stroke="#C7A595" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <!-- 泡 3つ -->
+  <circle cx="75" cy="75" r="4" fill="none" stroke="#D4A574" stroke-width="1"/>
+  <circle cx="108" cy="65" r="3" fill="none" stroke="#D4A574" stroke-width="1"/>
+  <circle cx="130" cy="80" r="2.5" fill="none" stroke="#D4A574" stroke-width="1"/>
+  <!-- ピンクシェル (中央下) -->
+  <path d="M 93 150 Q 100 138 107 150 L 100 160 Z" fill="#E8B5A6"/>
+  <path d="M 97 148 L 100 155" stroke="#D4A574" stroke-width="0.6" fill="none"/>
+  <!-- 粒子装飾 -->
+  <circle cx="55" cy="60" r="1" fill="#D4A574"/>
+  <circle cx="145" cy="155" r="1" fill="#D4A574"/>
+</svg>

@@ -1,0 +1,3075 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="オンライン秘書あん | 300名伴走の設計力で、社長の判断時間を取り戻す。採用・経理・SNS 運用・業務設計までワンストップ。初回30分無料ヒアリング受付中。">
+<meta property="og:title" content="あん | オンライン秘書">
+<meta property="og:description" content="社長の判断時間を、整えます。オンライン秘書として、採用・事務・SNS・業務設計までワンストップでお引き受けします。">
+<meta property="og:type" content="website">
+<title>あん | オンライン秘書</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌸%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@200;300;400;500;700&family=Noto+Serif+JP:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;600&family=Allura&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<noscript><style>.reveal, .reveal-stagger > * { opacity: 1 !important; transform: none !important; }</style></noscript>
+<style>
+:root {
+    /* 2026-11-04 v3 Luna プロFB反映: クリーム7割+ダスティローズ3割・ピンク強すぎ回避 */
+    --cream-50: #FFFDF8;      /* ウォームホワイト ベース */
+    --cream-100: #FFF5EC;     /* ピーチクリーム */
+    --cream-200: #F7E8DC;     /* ダスティベージュ */
+    --cream-300: #E8D5BF;     /* 深ベージュ */
+    --rose-100: #FBE8E0;      /* 淡ダスティローズ */
+    --rose-200: #E8B5A6;      /* ダスティピンク(メイン) */
+    --rose-500: #D4967F;      /* くすみテラコッタ */
+    --rose-600: #C7A595;      /* モーブブラウン */
+    --brown-400: #A89080;     /* 中ブラウン */
+    --brown-500: #8B6F5E;     /* ウォームブラウン(本文) */
+    --gold: #D4A574;          /* アンティークゴールド */
+    --gold-deep: #B8946A;     /* ディープゴールド */
+    --ink: #5A4A3F;           /* 見出し ダークブラウン */
+    --ink-soft: #8B6F5E;      /* 本文 ウォームブラウン */
+    --ink-muted: #A89080;     /* キャプション */
+    --font-script: 'Allura', 'Great Vibes', 'Cormorant Garamond', cursive;
+    --font-script-alt: 'Great Vibes', 'Allura', cursive;
+    --font-serif-en: 'Playfair Display', 'Cormorant Garamond', serif;
+    --font-serif: 'Shippori Mincho', 'Noto Serif JP', serif;
+    --font-sans: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    color: var(--ink);
+    background: var(--cream-50);
+    line-height: 1.9;
+    overflow-x: hidden;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    line-break: strict;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "palt";
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* ================ Typography ================ */
+.en, .sec-eyebrow, .hero-eyebrow, .scroll-hint, .num-label {
+    font-family: var(--font-serif-en);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-style: italic;
+}
+.script {
+    font-family: var(--font-script);
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 0;
+}
+
+/* タイトル: 日本語 Noto Serif・自然な見た目 */
+h1, h2, h3, .sec-title, .hero-title, .cta-title, .tl-title, .wf-step h3,
+.pain-card h3, .service-card h3, .skill-cat, .voice-text {
+    text-wrap: balance;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    font-family: var(--font-serif);
+    letter-spacing: 0.03em;
+}
+
+/* ================ Layout ================ */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 28px;
+}
+section {
+    padding: 140px 0;   /* v6: 100→140 余白拡張・プロPFO基準 */
+    position: relative;
+}
+
+/* ================ Navigation ================ */
+.nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 20px 0;
+    background: rgba(253,250,250,0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(217,180,183,0.2);
+}
+.nav-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-brand {
+    font-family: var(--font-script);
+    font-size: 28px;
+    color: var(--rose-600);
+    font-weight: 600;
+}
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+}
+.nav-links a {
+    color: var(--ink-soft);
+    transition: color 0.3s;
+    font-family: var(--font-serif-en);
+    font-style: italic;
+}
+.nav-links a:hover { color: var(--rose-600); }
+@media (max-width: 700px) {
+    .nav-links { display: none; }
+}
+
+/* ================ Hero ================ */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(234,211,213,0.6) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 85%, rgba(246,240,232,0.8) 0%, transparent 50%),
+        linear-gradient(180deg, var(--cream-50) 0%, var(--rose-100) 100%);
+    overflow: hidden;
+    position: relative;
+}
+.hero::before {
+    content: '';
+    position: absolute;
+    width: 450px; height: 450px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(217,180,183,0.3) 0%, transparent 70%);
+    filter: blur(60px);
+    top: -80px; right: -50px;
+    animation: float 20s ease-in-out infinite;
+    pointer-events: none;
+}
+@keyframes float {
+    0%, 100% { transform: translate(0,0) scale(1); }
+    50% { transform: translate(40px, -30px) scale(1.1); }
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+.hero-text { opacity: 0; animation: fadeUp 1.2s 0.3s forwards; }
+.hero-eyebrow {
+    font-size: 12px;
+    color: var(--rose-500);
+    margin-bottom: 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+}
+.hero-eyebrow::before {
+    content: ''; width: 32px; height: 1px; background: var(--brown-400);
+}
+.hero-script {
+    font-family: var(--font-script);
+    font-size: clamp(42px, 7vw, 72px);
+    color: var(--rose-600);
+    line-height: 1.1;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+.hero-title {
+    font-size: clamp(28px, 4vw, 44px);   /* v6: 大きく — プロPFO基準 */
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    margin-bottom: 32px;
+    color: var(--ink);
+}
+.hero-sub {
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 2.1;
+    margin-bottom: 48px;
+    font-weight: 400;
+    max-width: 500px;
+}
+.hero-sub strong { font-weight: 500; color: var(--ink); }
+.hero-ctas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero visual (右側) */
+.hero-visual {
+    position: relative;
+    aspect-ratio: 4/5;
+    opacity: 0;
+    animation: fadeUp 1.2s 0.6s forwards;
+}
+.hero-image {
+    position: relative;
+    width: 100%; height: 100%;
+    border-radius: 36px 36px 180px 36px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 30% 30%, var(--rose-200) 0%, var(--cream-200) 60%, var(--cream-200) 100%);
+    box-shadow: 0 30px 60px rgba(217,180,183,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-image::before {
+    content: '';
+    position: absolute;
+    inset: 20px;
+    border-radius: 24px 24px 160px 24px;
+    border: 1px solid rgba(255,255,255,0.5);
+    pointer-events: none;
+}
+.hero-avatar-placeholder {
+    font-size: 180px;
+    opacity: 0.4;
+    filter: drop-shadow(0 10px 30px rgba(201,149,153,0.3));
+}
+.hero-badge {
+    position: absolute;
+    bottom: 30px;
+    left: -20px;
+    background: white;
+    padding: 20px 28px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(201,149,153,0.2);
+    font-family: var(--font-script);
+    font-size: 24px;
+    color: var(--rose-600);
+    font-weight: 600;
+}
+.hero-badge small {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    color: var(--ink-muted);
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    margin-top: 4px;
+    text-transform: uppercase;
+}
+
+/* ================ Buttons ================ */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 32px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+    cursor: pointer;
+    border: none;
+    font-family: var(--font-sans);
+}
+.btn-primary {
+    background: var(--rose-500);
+    color: white;
+    box-shadow: 0 6px 20px rgba(200,149,153,0.3);
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(200,149,153,0.4);
+    background: var(--rose-600);
+}
+.btn-secondary {
+    background: white;
+    color: var(--ink);
+    border: 1px solid var(--cream-200);
+}
+.btn-secondary:hover {
+    background: var(--rose-100);
+    transform: translateY(-2px);
+}
+.btn svg { width: 14px; height: 14px; transition: transform 0.3s; }
+.btn:hover svg { transform: translateX(3px); }
+
+/* ================ Section headers (v6: タイポ階層 プロ品質) ================ */
+.sec-eyebrow {
+    font-size: 11px;
+    color: var(--rose-500);
+    margin-bottom: 20px;
+    letter-spacing: 0.35em;
+}
+.sec-title {
+    font-size: clamp(28px, 3.8vw, 44px);   /* 大きく: 24→28 / 38→44 */
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    margin-bottom: 28px;
+    color: var(--ink);
+}
+.sec-title em { color: var(--rose-500); font-style: normal; font-weight: 500; }
+.sec-lead {
+    font-size: 15.5px;   /* 14.5→15.5 */
+    color: var(--ink-soft);
+    max-width: 640px;
+    line-height: 2.1;
+    font-weight: 400;
+}
+.sec-head {
+    text-align: center;
+    margin: 0 auto 96px;   /* 80→96 */
+    max-width: 720px;
+}
+.sec-head .sec-lead { margin: 0 auto; }
+
+/* Script 補助 */
+.sec-script-sub {
+    font-family: var(--font-script);
+    font-size: 40px;       /* 36→40 */
+    color: var(--brown-400);
+    font-weight: 500;
+    margin: -10px 0 24px;
+}
+
+/* ガイドラインとして 細い金線を追加(セクションの格を上げる) */
+.sec-head::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 28px auto 0;
+    opacity: 0.6;
+}
+
+/* ================ Pains (白ベース) ================ */
+.pains {
+    background: var(--cream-50);
+}
+.pain-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  /* 2x2 均等 */
+    gap: 28px;
+    margin-top: 72px;
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+}
+@media (max-width: 700px) {
+    .pain-grid { grid-template-columns: 1fr; }
+}
+.pain-card {
+    background: white;
+    padding: 48px 36px;
+    border-radius: 32px;
+    text-align: left;
+    position: relative;
+    box-shadow: 0 6px 24px rgba(201,149,153,0.07);
+    border: 1px solid var(--rose-200);
+    transition: all 0.5s cubic-bezier(0.4,0,0.2,1);
+}
+.pain-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(201,149,153,0.15);
+}
+.pain-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px; height: 72px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 30% 30%, var(--cream-100) 0%, var(--rose-100) 100%);
+    margin-bottom: 24px;
+    font-family: var(--font-serif-en);
+    font-size: 22px;
+    color: var(--rose-500);
+    font-weight: 500;
+    font-style: italic;
+    letter-spacing: 0.08em;
+    border: 1px solid var(--rose-200);
+    position: relative;
+}
+.pain-badge::before {
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 1px dashed var(--brown-400);
+    opacity: 0.35;
+}
+.pain-card h3 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    color: var(--ink);
+    line-height: 1.7;
+}
+.pain-card p {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 2;
+    font-weight: 400;
+}
+.pain-answer {
+    margin-top: 60px;
+    text-align: center;
+    font-family: var(--font-serif);
+    font-size: clamp(20px, 2.8vw, 28px);
+    font-weight: 500;
+    color: var(--ink);
+    text-wrap: balance;
+    line-height: 1.6;
+}
+.pain-answer em { color: var(--rose-500); font-style: normal; font-weight: 500; }
+.pain-answer-script {
+    display: block;
+    font-family: var(--font-script);
+    font-size: 36px;
+    color: var(--brown-400);
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* ================ Services (ピンク背景+白カード・yu design 風) ================ */
+.services {
+    background: var(--rose-100);
+    position: relative;
+}
+.services::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cream-200), transparent);
+}
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  /* 3x2 均等 */
+    gap: 24px;
+    max-width: 1080px;
+    margin: 72px auto 0;
+}
+@media (max-width: 960px) {
+    .service-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+    .service-grid { grid-template-columns: 1fr; }
+}
+.service-card {
+    background: white;
+    padding: 48px 32px;
+    border-radius: 24px;
+    position: relative;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.9);
+    box-shadow: 0 8px 24px rgba(201,149,153,0.08);
+    transition: all 0.5s cubic-bezier(0.4,0,0.2,1);
+}
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(201,149,153,0.18);
+}
+.service-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--rose-100) 0%, var(--cream-100) 100%);
+    font-size: 42px;
+    margin: 0 auto 28px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid var(--rose-200);
+}
+.service-icon img { width: 70%; height: 70%; object-fit: contain; }
+.service-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: var(--ink);
+    letter-spacing: 0.03em;
+}
+.service-card .en {
+    display: block;
+    font-size: 10px;
+    color: var(--brown-400);
+    margin-bottom: 8px;
+    letter-spacing: 0.4em;
+}
+.service-card p {
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 2;
+    font-weight: 400;
+    margin-bottom: 16px;
+    text-align: left;
+}
+.service-result {
+    background: linear-gradient(135deg, var(--cream-100) 0%, var(--rose-100) 100%);
+    padding: 14px 16px;
+    border-radius: 12px;
+    font-size: 12px !important;
+    color: var(--brown-500) !important;
+    line-height: 1.9 !important;
+    margin-bottom: 20px !important;
+    border: 1px solid var(--rose-200);
+    position: relative;
+}
+.result-label {
+    display: block;
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    font-size: 10px;
+    color: var(--rose-500);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+.service-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+}
+.service-tag {
+    font-size: 10.5px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: var(--rose-100);
+    color: var(--rose-600);
+    letter-spacing: 0.05em;
+    font-weight: 500;
+    border: 1px solid var(--rose-200);
+}
+
+/* ================ Team (reserved・v6 で section 削除済) ================ */
+/* v6 で該当 section 削除済・CSS は no-op */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 56px;
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.team-card {
+    background: white;
+    padding: 36px 28px;
+    border-radius: 24px;
+    border: 1px solid var(--cream-200);
+    box-shadow: 0 8px 24px rgba(201,149,153,0.07);
+    transition: all 0.5s cubic-bezier(0.4,0,0.2,1);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.team-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--rose-200) 0%, var(--gold) 100%);
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+.team-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(201,149,153,0.15);
+}
+.team-card:hover::before { opacity: 1; }
+.team-icon-wrap {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+}
+.team-icon {
+    width: 100%; height: 100%;
+    object-fit: contain;
+}
+.team-script {
+    font-family: var(--font-script);
+    font-size: 32px;
+    color: var(--rose-600);
+    font-weight: 600;
+    margin-bottom: 4px;
+    line-height: 1;
+}
+.team-role {
+    font-size: 12px;
+    color: var(--rose-500);
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    letter-spacing: 0.2em;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+/* 役割細分 サブタイトル — Eden FB#2 反映 */
+.team-sub-role {
+    font-size: 11.5px;
+    color: var(--brown-500);
+    font-family: var(--font-serif);
+    letter-spacing: 0.04em;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+/* 役割タグ — Eden FB#2 反映 */
+.team-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 18px;
+    justify-content: flex-start;
+}
+.team-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 10.5px;
+    background: var(--cream-100);
+    color: var(--brown-500);
+    border: 1px solid var(--rose-200);
+    border-radius: 999px;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+.team-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+    text-align: left;
+}
+.team-list li {
+    font-size: 12px;
+    color: var(--ink-soft);
+    line-height: 1.9;
+    padding: 6px 0 6px 18px;
+    position: relative;
+    font-weight: 400;
+}
+.team-list li::before {
+    content: '✦';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    color: var(--gold);
+    font-size: 10px;
+}
+.team-cap {
+    padding: 10px 14px;
+    background: var(--cream-100);
+    border-radius: 12px;
+    font-size: 11px;
+    color: var(--ink-muted);
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    border: 1px solid var(--cream-200);
+}
+.cap-label {
+    display: block;
+    font-size: 9px;
+    color: var(--rose-500);
+    letter-spacing: 0.3em;
+    margin-bottom: 2px;
+    text-transform: uppercase;
+    font-style: normal;
+}
+
+/* ================ Works grid (yu design 風 3x3) ================ */
+.works {
+    background: var(--cream-50);
+}
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 56px;
+}
+.work-card {
+    aspect-ratio: 4/5;
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(135deg, var(--rose-100) 0%, var(--cream-100) 55%, var(--cream-200) 100%);
+    cursor: pointer;
+    transition: transform 0.5s cubic-bezier(0.4,0,0.2,1), box-shadow 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+    border: 1px solid var(--rose-200);
+    box-shadow: 0 6px 20px rgba(201,149,153,0.08);
+}
+.work-card::before {
+    /* プロPFOの装飾 — 対角線に 金のシマー */
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 30% 20%, rgba(212,165,116,0.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 80%, rgba(212,150,127,0.06) 0%, transparent 55%);
+    pointer-events: none;
+}
+.work-card::after {
+    /* ホバーで出る 金の下線 */
+    content: '';
+    position: absolute;
+    bottom: 20px; left: 50%;
+    width: 0; height: 1px;
+    background: var(--gold);
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+.work-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 48px rgba(201,149,153,0.2);
+}
+.work-card:hover::after { width: 48px; }
+.work-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+}
+.work-caption {
+    position: relative;
+    z-index: 1;
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.8;
+    font-weight: 500;
+}
+.work-caption .en {
+    display: block;
+    font-size: 9px;
+    color: var(--brown-400);
+    margin-bottom: 4px;
+    letter-spacing: 0.3em;
+}
+@media (max-width: 700px) {
+    .works-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+}
+
+/* ================ Apps Demo (自作アプリ・作例動画) ================ */
+.apps-demo {
+    background: linear-gradient(180deg, var(--cream-50) 0%, var(--rose-50) 100%);
+    padding: 120px 0;
+}
+.apps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 56px;
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.apps-card {
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid var(--rose-200);
+    box-shadow: 0 6px 20px rgba(201,149,153,0.08);
+    transition: transform 0.4s cubic-bezier(0.4,0,0.2,1), box-shadow 0.4s;
+    display: flex;
+    flex-direction: column;
+}
+.apps-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 44px rgba(201,149,153,0.18);
+}
+.apps-card .apps-video-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #fafafa;
+    cursor: pointer;
+    overflow: hidden;
+}
+.apps-card video, .apps-card img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    display: block;
+    background: #fafafa;
+}
+.apps-card .apps-play-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(26,10,20,0.35);
+    transition: opacity 0.3s ease;
+    z-index: 2;
+    pointer-events: none;
+}
+.apps-card .apps-play-overlay::before {
+    content: '';
+    display: block;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.95);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+.apps-card .apps-play-overlay::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 20px solid var(--rose-400, #c99599);
+    border-top: 13px solid transparent;
+    border-bottom: 13px solid transparent;
+    margin-left: 6px;
+}
+.apps-card .apps-video-wrap.is-playing .apps-play-overlay {
+    opacity: 0;
+}
+.apps-card .apps-builder {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255,255,255,0.92);
+    color: var(--brown-400, #8a6a4a);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 4px 10px;
+    border-radius: 12px;
+    z-index: 3;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+.apps-card .apps-builder.luna { background: #5c6bc0; color: #fff; }
+.apps-card .apps-builder.eden { background: #8e7cc3; color: #fff; }
+.apps-card .apps-builder.nishi { background: var(--rose-400, #c99599); color: #fff; }
+.apps-card .apps-body {
+    padding: 20px 20px 22px;
+}
+.apps-card .apps-no {
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: var(--brown-400);
+    margin-bottom: 8px;
+}
+.apps-card .apps-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+.apps-card .apps-desc {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+.apps-card .apps-demo-tag {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--rose-400, #c99599);
+    padding: 3px 10px;
+    border-radius: 10px;
+    letter-spacing: 0.08em;
+}
+@media (max-width: 900px) {
+    .apps-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+}
+@media (max-width: 640px) {
+    .apps-grid { grid-template-columns: 1fr; gap: 16px; }
+    .apps-demo { padding: 80px 0; }
+}
+
+/* ================ Numbers (ピンク背景・ダーク廃止) ================ */
+.numbers {
+    background: linear-gradient(180deg, var(--rose-100) 0%, var(--cream-100) 100%);
+    position: relative;
+}
+.num-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);  /* 13枚 4+4+4+1 均等 */
+    gap: 28px;
+    margin-top: 72px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 1;
+}
+/* 13枚目(最終行1枚) を 中央寄せ */
+.num-grid > .num-item:nth-child(13):last-child {
+    grid-column: 2 / span 2;
+    justify-self: center;
+    width: 100%;
+    max-width: calc((100% - 28px * 3) / 4 + 28px);
+}
+@media (max-width: 1024px) {
+    .num-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .num-grid > .num-item:nth-child(13):last-child {
+        max-width: calc((100% - 20px * 3) / 4 + 20px);
+    }
+}
+@media (max-width: 900px) {
+    .num-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .num-grid > .num-item:nth-child(13):last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+}
+@media (max-width: 640px) {
+    .num-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+}
+.num-item {
+    text-align: center;
+    background: white;
+    padding: 40px 20px;
+    border-radius: 20px;
+    border: 1px solid var(--rose-200);
+    box-shadow: 0 6px 20px rgba(201,149,153,0.06);
+    transition: transform 0.4s cubic-bezier(0.4,0,0.2,1), box-shadow 0.4s;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.num-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(201,149,153,0.14);
+}
+@media (max-width: 900px) {
+    .num-item { aspect-ratio: auto; padding: 32px 16px; }
+}
+.num-value {
+    font-family: var(--font-serif-en);
+    font-size: clamp(42px, 5vw, 58px);
+    font-weight: 500;
+    line-height: 1;
+    color: var(--rose-500);
+    margin-bottom: 16px;
+    font-style: italic;
+}
+.num-value small {
+    font-size: 0.4em;
+    font-style: normal;
+    color: var(--ink-soft);
+    margin-left: 3px;
+}
+.num-label {
+    font-size: 10px;
+    color: var(--ink-muted);
+    font-family: var(--font-serif-en);
+    font-style: italic;
+}
+
+/* ================ About (白カード 中央配置・yu design 風) ================ */
+.about {
+    background: var(--rose-100);
+}
+.about-wrap {
+    background: white;
+    border-radius: 32px;
+    padding: 60px 56px;
+    max-width: 900px;
+    margin: 0 auto;
+    box-shadow: 0 20px 60px rgba(201,149,153,0.1);
+    border: 1px solid rgba(255,255,255,0.9);
+    position: relative;
+    overflow: hidden;
+}
+.about-wrap::before, .about-wrap::after {
+    content: '';
+    position: absolute;
+    width: 160px; height: 160px;
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 0.08;
+}
+.about-wrap::before {
+    background: radial-gradient(circle, var(--rose-200) 0%, transparent 70%);
+    top: -40px; right: -40px;
+}
+.about-wrap::after {
+    background: radial-gradient(circle, var(--cream-300) 0%, transparent 70%);
+    bottom: -40px; left: -40px;
+}
+.about-head {
+    text-align: center;
+    margin-bottom: 48px;
+}
+.about-avatar {
+    width: 160px; height: 160px;
+    border-radius: 50%;
+    margin: 0 auto 32px;
+    background: linear-gradient(135deg, var(--rose-100) 0%, var(--cream-100) 100%);
+    border: 4px solid white;
+    box-shadow: 0 10px 30px rgba(201,149,153,0.2);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.about-avatar::before {
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 1px dashed var(--cream-200);
+}
+.about-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.about-avatar-placeholder {
+    font-size: 72px;
+    opacity: 0.5;
+}
+.about-name {
+    font-family: var(--font-script);
+    font-size: 42px;
+    color: var(--rose-600);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.about-role {
+    font-size: 12px;
+    color: var(--ink-muted);
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+.about-text {
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    line-height: 2.2;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 48px;
+}
+/* 具体実績数値 (About section) — Eden FB#1 反映 */
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    max-width: 780px;
+    margin: 0 auto 40px;
+    padding: 28px 24px;
+    background: linear-gradient(180deg, var(--cream-100) 0%, var(--rose-100) 100%);
+    border-radius: 20px;
+    border: 1px solid rgba(217,180,183,0.3);
+}
+.about-stat { text-align: center; }
+.about-stat-value {
+    font-family: var(--font-serif-en);
+    font-weight: 500;
+    color: var(--rose-500);
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    margin-bottom: 8px;
+}
+.about-stat-value small {
+    font-family: var(--font-serif);
+    font-size: 13px;
+    color: var(--brown-500);
+    margin-left: 2px;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+}
+.about-stat-label {
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    letter-spacing: 0.04em;
+}
+@media (max-width: 500px) {
+    .about-stats { grid-template-columns: repeat(2, 1fr); gap: 14px; padding: 20px 14px; }
+    .about-stat-value { font-size: 24px; }
+    .about-stat-label { font-size: 10.5px; }
+}
+.timeline {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-top: 40px;
+    padding-top: 48px;
+    border-top: 1px solid var(--rose-200);
+}
+.tl-item {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 32px;
+    align-items: start;
+}
+.tl-period {
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    color: var(--rose-500);
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    padding-top: 2px;
+}
+.tl-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+.tl-desc {
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 2;
+    font-weight: 400;
+}
+@media (max-width: 700px) {
+    .about-wrap { padding: 40px 28px; border-radius: 24px; }
+    .about-name { font-size: 36px; }
+    .about-avatar { width: 130px; height: 130px; }
+    .tl-item { grid-template-columns: 1fr; gap: 8px; }
+    .tl-period { font-size: 13px; }
+}
+
+/* ================ Skills (白カード テーブル状) ================ */
+.skills {
+    background: var(--cream-50);
+}
+.skills-wrap {
+    background: white;
+    border-radius: 32px;
+    padding: 56px 48px;
+    max-width: 900px;
+    margin: 56px auto 0;
+    border: 1px solid var(--rose-200);
+    box-shadow: 0 6px 24px rgba(201,149,153,0.07);
+}
+.skill-row {
+    display: grid;
+    grid-template-columns: 180px 1fr auto;
+    gap: 24px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--rose-200);
+    align-items: center;
+}
+.skill-row:last-child { border-bottom: none; }
+.skill-cat {
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    font-size: 14px;
+    color: var(--rose-600);
+    letter-spacing: 0.08em;
+}
+.skill-cat small {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    color: var(--ink-muted);
+    font-style: normal;
+    letter-spacing: 0;
+    margin-top: 2px;
+}
+.skill-tools {
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.8;
+}
+.skill-stars {
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+@media (max-width: 700px) {
+    .skills-wrap { padding: 36px 24px; border-radius: 24px; }
+    .skill-row { grid-template-columns: 1fr; gap: 8px; padding: 16px 0; }
+    .skill-stars { font-size: 12px; }
+}
+
+/* ================ Voices (v6: section削除・CTAのみ保持) ================ */
+.voices-cta {
+    background: var(--rose-100);
+    padding: 72px 0;
+}
+.voices {
+    background: var(--rose-100);
+}
+.voice-slider {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));  /* 2026-11-06 凛2号FB: 3枚目はみ出し対策・minmax(0,1fr)でoverflow防止 */
+    gap: 20px;
+    margin-top: 56px;
+    max-width: 1100px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.voice-card {
+    background: white;
+    padding: 40px 32px 32px;
+    border-radius: 24px;
+    position: relative;
+    border: 1px solid var(--cream-200);
+    box-shadow: 0 6px 20px rgba(201,149,153,0.07);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;  /* 2026-11-06 凛2号FB: grid item overflow対策 */
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+.voice-card::before {
+    content: '"';
+    position: absolute;
+    top: 8px;
+    left: 18px;
+    font-family: var(--font-serif-en);
+    font-size: 56px;
+    font-style: italic;
+    color: var(--rose-200);
+    line-height: 1;
+    opacity: 0.7;
+}
+.voice-text {
+    font-family: var(--font-serif);
+    font-size: 13px;
+    color: var(--ink);
+    line-height: 2;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+    font-weight: 400;
+    flex: 1;
+}
+.voice-author {
+    font-size: 11px;
+    color: var(--ink-muted);
+    letter-spacing: 0.05em;
+    padding-top: 16px;
+    border-top: 1px solid var(--cream-200);
+    line-height: 1.6;
+}
+.voice-author strong {
+    color: var(--rose-600);
+    display: block;
+    font-size: 12.5px;
+    margin-bottom: 3px;
+    font-weight: 500;
+}
+@media (max-width: 900px) {
+    .voice-slider { grid-template-columns: 1fr; max-width: 500px; }
+    .voice-card { padding: 36px 28px 28px; }
+    .voice-text { font-size: 14px; }
+}
+
+/* ================ Workflow ================ */
+.workflow {
+    background: var(--cream-50);
+}
+.workflow-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 56px;
+}
+.wf-step {
+    background: white;
+    padding: 36px 28px;
+    border-radius: 24px;
+    position: relative;
+    border: 1px solid var(--rose-200);
+    transition: all 0.4s;
+}
+.wf-step:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(201,149,153,0.1);
+}
+.wf-num {
+    font-family: var(--font-script);
+    font-size: 48px;
+    color: var(--brown-400);
+    opacity: 0.5;
+    line-height: 1;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.wf-time {
+    display: inline-block;
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    font-size: 10px;
+    color: var(--rose-500);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--rose-100);
+    margin-bottom: 10px;
+    border: 1px solid var(--rose-200);
+}
+.wf-step h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: var(--ink);
+    letter-spacing: 0.03em;
+}
+.wf-step p {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    line-height: 1.9;
+    font-weight: 400;
+}
+
+/* ================ FAQ ================ */
+.faq {
+    background: var(--cream-50);
+}
+.faq-list {
+    max-width: 800px;
+    margin: 56px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.faq-item {
+    background: white;
+    border-radius: 20px;
+    border: 1px solid var(--cream-200);
+    overflow: hidden;
+    transition: all 0.3s;
+}
+.faq-item:hover { box-shadow: 0 8px 24px rgba(201,149,153,0.08); }
+.faq-item summary {
+    padding: 22px 28px;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: var(--font-serif);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: 0.03em;
+    transition: all 0.3s;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-q-num {
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    font-size: 14px;
+    color: var(--rose-500);
+    letter-spacing: 0.08em;
+    flex-shrink: 0;
+}
+.faq-q-text {
+    flex: 1;
+    line-height: 1.6;
+}
+.faq-caret {
+    font-family: var(--font-serif-en);
+    font-size: 24px;
+    color: var(--rose-500);
+    font-weight: 300;
+    transition: transform 0.3s;
+    flex-shrink: 0;
+    line-height: 1;
+}
+.faq-item[open] .faq-caret { transform: rotate(45deg); }
+.faq-a {
+    padding: 0 28px 24px 68px;
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 2;
+    font-weight: 400;
+}
+@media (max-width: 700px) {
+    .faq-item summary { padding: 18px 20px; font-size: 13.5px; gap: 10px; }
+    .faq-a { padding: 0 20px 20px 20px; }
+}
+
+/* ================ CTA ================ */
+.cta {
+    background:
+        radial-gradient(ellipse at center top, rgba(234,211,213,0.6) 0%, transparent 60%),
+        linear-gradient(180deg, var(--rose-100) 0%, var(--rose-200) 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.cta-wrap {
+    background: white;
+    border-radius: 32px;
+    padding: 72px 48px;
+    max-width: 760px;
+    margin: 0 auto;
+    box-shadow: 0 20px 60px rgba(201,149,153,0.15);
+    border: 1px solid rgba(255,255,255,0.9);
+    position: relative;
+    z-index: 2;
+}
+.cta-script {
+    font-family: var(--font-script);
+    font-size: clamp(40px, 6vw, 56px);
+    color: var(--rose-500);
+    font-weight: 600;
+    margin-bottom: 8px;
+    line-height: 1.1;
+}
+.cta-title {
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 24px;
+    color: var(--ink);
+}
+.cta-lead {
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    line-height: 2;
+    max-width: 500px;
+    margin: 0 auto 40px;
+    font-weight: 400;
+}
+.cta-lead strong { color: var(--rose-600); font-weight: 500; }
+.cta-buttons {
+    display: inline-flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* ================ Footer ================ */
+footer {
+    background: var(--rose-200);
+    color: var(--ink-soft);
+    padding: 56px 0 40px;
+    font-size: 12.5px;
+    text-align: center;
+}
+footer .brand {
+    font-family: var(--font-script);
+    font-size: 32px;
+    color: var(--rose-600);
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+footer p { margin: 4px 0; }
+footer .powered {
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    color: var(--rose-500);
+    opacity: 0.8;
+    margin-top: 24px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+}
+
+/* ================ Chatbot Widget ================ */
+.chat-fab {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1000;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--rose-500) 0%, var(--rose-600) 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(200,149,153,0.4);
+    transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    border: 2px solid rgba(255,255,255,0.9);
+}
+.chat-fab:hover { transform: scale(1.08); box-shadow: 0 14px 40px rgba(200,149,153,0.55); }
+.chat-fab svg { width: 26px; height: 26px; }
+/* 2026-11-06 凛2号FB反映: Chatbot→お問い合わせ置換で badge widen */
+.chat-fab-badge {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    white-space: nowrap;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    animation: ping 2.5s ease-in-out infinite;
+}
+@keyframes ping {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.85; }
+}
+.chat-panel {
+    position: fixed;
+    bottom: 100px;
+    right: 24px;
+    z-index: 999;
+    width: calc(100vw - 48px);
+    max-width: 380px;
+    height: 580px;
+    max-height: calc(100vh - 140px);
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 30px 80px rgba(90,74,63,0.25);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--cream-200);
+    animation: panelIn 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+.chat-panel.open { display: flex; }
+@keyframes panelIn {
+    from { opacity: 0; transform: translateY(20px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.chat-header {
+    padding: 20px 24px;
+    background: linear-gradient(135deg, var(--cream-100) 0%, var(--rose-100) 100%);
+    border-bottom: 1px solid var(--cream-200);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.chat-header-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.chat-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--rose-200) 0%, var(--cream-200) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-script);
+    font-size: 22px;
+    color: var(--rose-600);
+    border: 2px solid white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.chat-name {
+    font-family: var(--font-serif);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
+}
+.chat-status {
+    font-size: 11px;
+    color: var(--rose-600);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.chat-status::before {
+    content: '';
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: #4caf50;
+    animation: pulse-dot 2s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+.chat-close {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.6);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink-soft);
+    transition: all 0.3s;
+}
+.chat-close:hover { background: white; color: var(--ink); }
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px 20px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: var(--cream-50);
+}
+.msg {
+    max-width: 85%;
+    animation: msgIn 0.3s ease-out;
+}
+@keyframes msgIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.msg-bot {
+    align-self: flex-start;
+    background: white;
+    color: var(--ink);
+    padding: 14px 18px;
+    border-radius: 18px 18px 18px 4px;
+    font-size: 13.5px;
+    line-height: 1.8;
+    border: 1px solid var(--cream-200);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+.msg-user {
+    align-self: flex-end;
+    background: linear-gradient(135deg, var(--rose-500) 0%, var(--rose-600) 100%);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 18px 18px 4px 18px;
+    font-size: 13.5px;
+    line-height: 1.7;
+}
+.chat-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 4px 4px;
+}
+.chat-option {
+    background: white;
+    border: 1px solid var(--rose-200);
+    color: var(--ink);
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: left;
+    font-family: inherit;
+    width: 100%;
+}
+.chat-option:hover {
+    background: var(--rose-100);
+    border-color: var(--rose-500);
+    transform: translateX(4px);
+}
+.chat-input-area {
+    padding: 16px 20px;
+    border-top: 1px solid var(--cream-200);
+    background: white;
+}
+.chat-input-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.chat-input {
+    flex: 1;
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--cream-200);
+    background: var(--cream-50);
+    font-size: 13px;
+    font-family: inherit;
+    color: var(--ink);
+    outline: none;
+    transition: all 0.3s;
+}
+.chat-input:focus { border-color: var(--rose-500); background: white; }
+.chat-send {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--rose-500);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+.chat-send:hover { background: var(--rose-600); transform: scale(1.08); }
+.chat-send svg { width: 14px; height: 14px; }
+.chat-foot {
+    text-align: center;
+    font-size: 10px;
+    color: var(--ink-muted);
+    margin-top: 10px;
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    letter-spacing: 0.15em;
+}
+.chat-estimate {
+    background: linear-gradient(135deg, var(--cream-100) 0%, var(--rose-100) 100%);
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid var(--rose-200);
+    margin-top: 4px;
+}
+.chat-estimate-eyebrow {
+    font-size: 10px;
+    color: var(--rose-500);
+    font-family: var(--font-serif-en);
+    font-style: italic;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+.chat-estimate-amount {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    color: var(--ink);
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.chat-estimate-amount small {
+    font-size: 12px;
+    color: var(--ink-soft);
+    font-weight: 400;
+    margin-left: 4px;
+}
+.chat-estimate-note {
+    font-size: 11px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+}
+.chat-cta {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 18px;
+    background: var(--rose-500);
+    color: white;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    transition: all 0.3s;
+}
+.chat-cta:hover { background: var(--rose-600); transform: translateY(-2px); }
+@media (max-width: 500px) {
+    .chat-panel { bottom: 90px; right: 12px; max-height: calc(100vh - 120px); width: calc(100vw - 24px); }
+    .chat-fab { bottom: 20px; right: 20px; }
+}
+
+/* ================ SVG 装飾パーツ (Luna FB C項目反映) ================ */
+.deco-branch {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0.4;
+    z-index: 1;
+}
+.deco-branch-tl { top: 40px; left: -20px; width: 120px; transform: rotate(-15deg); }
+.deco-branch-br { bottom: 40px; right: -20px; width: 120px; transform: rotate(165deg); }
+.deco-branch svg { width: 100%; height: auto; }
+
+.deco-dots {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin: 24px auto;
+}
+.deco-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.deco-divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: center;
+    margin: 48px auto;
+    max-width: 300px;
+    opacity: 0.6;
+}
+.deco-divider::before, .deco-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--brown-400), transparent);
+}
+.deco-divider-icon {
+    font-family: var(--font-script);
+    font-size: 22px;
+    color: var(--rose-500);
+    font-style: normal;
+}
+
+.deco-sparkle {
+    position: absolute;
+    width: 8px; height: 8px;
+    pointer-events: none;
+    opacity: 0;
+    animation: sparkle 4s ease-in-out infinite;
+}
+@keyframes sparkle {
+    0%, 100% { opacity: 0; transform: scale(0.5); }
+    50% { opacity: 0.7; transform: scale(1); }
+}
+
+/* ================ Scroll reveal ================ */
+/* 2026-11-08 凛2号FB: initial visible 方式 - 最初から opacity:1 表示・JS が .js-pending 付与した時のみ 一時的に 隠す → observer で 外して fade-in 演出 */
+.reveal { opacity: 1; transform: none; transition: opacity 1s cubic-bezier(0.4,0,0.2,1), transform 1s cubic-bezier(0.4,0,0.2,1); }
+.reveal-stagger > * { opacity: 1; transform: none; transition: opacity 0.8s cubic-bezier(0.4,0,0.2,1), transform 0.8s cubic-bezier(0.4,0,0.2,1); }
+.reveal.js-pending { opacity: 0; transform: translateY(30px); }
+.reveal-stagger.js-pending > * { opacity: 0; transform: translateY(24px); }
+.reveal.in-view { opacity: 1; transform: translateY(0); }
+.reveal-stagger.in-view > * { opacity: 1; transform: translateY(0); }
+/* prefers-reduced-motion対応: アニメ嫌いな人は最初から表示(.js-pending も効かせない) */
+@media (prefers-reduced-motion: reduce) {
+    .reveal, .reveal-stagger > * { opacity: 1 !important; transform: none !important; transition: none !important; }
+    .reveal.js-pending, .reveal-stagger.js-pending > * { opacity: 1 !important; transform: none !important; }
+}
+.reveal-stagger.in-view > *:nth-child(1) { transition-delay: 0s; }
+.reveal-stagger.in-view > *:nth-child(2) { transition-delay: 0.08s; }
+.reveal-stagger.in-view > *:nth-child(3) { transition-delay: 0.16s; }
+.reveal-stagger.in-view > *:nth-child(4) { transition-delay: 0.24s; }
+.reveal-stagger.in-view > *:nth-child(5) { transition-delay: 0.32s; }
+.reveal-stagger.in-view > *:nth-child(6) { transition-delay: 0.4s; }
+.reveal-stagger.in-view > *:nth-child(7) { transition-delay: 0.48s; }
+.reveal-stagger.in-view > *:nth-child(8) { transition-delay: 0.56s; }
+.reveal-stagger.in-view > *:nth-child(9) { transition-delay: 0.64s; }
+.reveal-stagger.in-view > *:nth-child(10) { transition-delay: 0.72s; }
+.reveal-stagger.in-view > *:nth-child(11) { transition-delay: 0.80s; }
+.reveal-stagger.in-view > *:nth-child(12) { transition-delay: 0.88s; }
+.reveal-stagger.in-view > *:nth-child(13) { transition-delay: 0.96s; }
+
+/* ================ Responsive ================ */
+/* 中間 CTA (分散配置) — Eden FB#4 反映 */
+.cta-inline {
+    margin: 64px auto 0;
+    max-width: 720px;
+    padding: 32px 28px;
+    background: white;
+    border-radius: 24px;
+    border: 1px solid var(--rose-200);
+    box-shadow: 0 10px 30px rgba(201,149,153,0.1);
+    text-align: center;
+}
+.cta-inline-lead {
+    font-size: 14px;
+    color: var(--brown-500);
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+.cta-inline-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.cta-inline-buttons .btn { min-width: 220px; }
+@media (max-width: 600px) {
+    .cta-inline { padding: 24px 18px; margin-top: 40px; }
+    .cta-inline-buttons { gap: 10px; flex-direction: column; }
+    .cta-inline-buttons .btn { width: 100%; min-width: 0; justify-content: center; }
+}
+@media (max-width: 900px) {
+    section { padding: 80px 0; }
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .hero-visual { max-width: 340px; margin: 0 auto; }
+    .hero { padding-top: 120px; min-height: auto; padding-bottom: 60px; }
+    .sec-head { margin-bottom: 48px; }
+    .pain-grid, .service-grid, .works-grid, .workflow-list { gap: 14px; }
+    .pain-card, .service-card, .wf-step { padding: 32px 24px; border-radius: 24px; }
+    .num-item { padding: 24px 12px; }
+    .num-grid { gap: 14px; grid-template-columns: repeat(2, 1fr); }
+    .about { padding: 60px 0; }
+    .cta-wrap { padding: 56px 28px; }
+}
+@media (max-width: 600px) {
+    .container { padding: 0 20px; }
+    .btn { padding: 13px 24px; font-size: 12.5px; }
+    .hero-ctas { width: 100%; }
+    .hero-ctas .btn { flex: 1 1 100%; justify-content: center; }
+    .hero-script { font-size: 42px; }
+    .hero-title { font-size: 18px; }
+    .hero-badge { font-size: 20px; padding: 16px 20px; left: 0; bottom: 20px; }
+    .pain-answer-script { font-size: 28px; }
+    .pain-answer { font-size: 18px; }
+    .about-wrap { padding: 32px 20px; }
+    .about-name { font-size: 32px; }
+}
+/* Mobile 微調整(文字詰まり解消) — Eden FB#5 反映 */
+@media (max-width: 500px) {
+    body { line-height: 1.85; font-feature-settings: "palt"; }
+    section { padding: 64px 0; }
+    .sec-title { font-size: 20px; line-height: 1.55; letter-spacing: 0.01em; }
+    .sec-lead { font-size: 12.5px; line-height: 1.9; padding: 0 4px; }
+    .sec-eyebrow { font-size: 10px; letter-spacing: 0.22em; }
+    .hero-sub { font-size: 13.5px; line-height: 1.95; }
+    .pain-card h3, .service-card h3, .wf-step h3 { font-size: 14.5px; line-height: 1.65; }
+    .pain-card p, .service-card p { font-size: 12px; line-height: 1.95; }
+    .team-card { padding: 28px 20px; }
+    .team-list li { font-size: 11.5px; line-height: 1.85; padding-left: 16px; }
+    .team-sub-role { font-size: 10.5px; margin-bottom: 12px; }
+    .team-tags { gap: 5px; margin-bottom: 14px; }
+    .team-tag { font-size: 9.5px; padding: 3px 8px; }
+    .tl-title { font-size: 13.5px; line-height: 1.7; }
+    .tl-desc { font-size: 11.5px; line-height: 1.95; }
+    .faq-item summary { font-size: 12.5px; line-height: 1.7; padding: 16px 16px; }
+    .faq-a { font-size: 12px; line-height: 2; padding: 0 16px 18px; }
+    .num-value { font-size: 32px; }
+    .num-label { font-size: 10px; letter-spacing: 0.15em; }
+    .skill-cat { font-size: 12px; line-height: 1.5; }
+    .skill-cat small { font-size: 10px; }
+    .skill-tools { font-size: 11px; line-height: 1.85; }
+    .cta-title { font-size: 20px; line-height: 1.6; }
+    .cta-lead { font-size: 12.5px; line-height: 2; }
+    .chat-foot { font-size: 10.5px; line-height: 1.6; padding: 10px 14px; }
+}
+</style>
+</head>
+<body>
+
+<!-- =========== Navigation =========== -->
+<nav class="nav">
+    <div class="nav-wrap">
+        <a href="#" class="nav-brand"><img src="images/tiffelia_logo.jpg" alt="Tiffelia" style="height:48px;width:auto;display:block;"></a>
+        <ul class="nav-links">
+            <li><a href="#services">Service</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- =========== HERO =========== -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <div class="hero-eyebrow">Online Secretary</div>
+                <div class="hero-script script">A gentle, smart assistant.</div>
+                <h1 class="hero-title">
+                    社長の判断時間を、<br>
+                    <em style="color: var(--rose-500); font-style: normal;">あんが取り戻します</em>。
+                </h1>
+                <p class="hero-sub">
+                    <strong>300名伴走の設計力</strong>で、<br>
+                    採用・事務・SNS・業務設計まで<br>
+                    ワンストップでお引き受けします。
+                </p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary">
+                        30分無料ヒアリング
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#services" class="btn btn-secondary">できることを見る</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image" style="background:linear-gradient(135deg,var(--cream-100) 0%,var(--rose-100) 55%,var(--cream-200) 100%);position:relative;overflow:hidden;">
+                    <!-- 装飾 — 花と線のみでプロ品質ヘロ -->
+                    <svg viewBox="0 0 400 500" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.85;" fill="none" stroke="currentColor" stroke-width="0.6" stroke-linecap="round" preserveAspectRatio="xMidYMid slice">
+                        <!-- 大きな花枝 -->
+                        <g style="color:var(--rose-500);opacity:0.5;">
+                            <path d="M200 480 Q195 350 190 250 Q185 150 180 50"/>
+                            <path d="M190 250 Q150 230 115 220"/>
+                            <path d="M185 150 Q220 135 250 115"/>
+                            <path d="M195 350 Q160 340 130 345"/>
+                            <circle cx="115" cy="220" r="12" fill="currentColor" opacity="0.25"/>
+                            <circle cx="250" cy="115" r="10" fill="currentColor" opacity="0.3"/>
+                            <circle cx="130" cy="345" r="8" fill="currentColor" opacity="0.25"/>
+                            <circle cx="180" cy="50" r="14" fill="currentColor" opacity="0.3"/>
+                        </g>
+                        <!-- 細い補助線 -->
+                        <g style="color:var(--brown-400);opacity:0.35;">
+                            <path d="M320 50 Q310 150 300 240"/>
+                            <path d="M300 240 Q330 260 350 290"/>
+                            <circle cx="350" cy="290" r="4" fill="currentColor" opacity="0.5"/>
+                            <path d="M60 400 Q80 380 110 390"/>
+                        </g>
+                        <!-- ゴールドスパークル -->
+                        <g style="color:var(--gold);">
+                            <path d="M340 180 l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor" opacity="0.6"/>
+                            <path d="M80 100 l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z" fill="currentColor" opacity="0.5"/>
+                            <path d="M70 290 l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" fill="currentColor" opacity="0.4"/>
+                        </g>
+                    </svg>
+                    <!-- Tiffelia モノグラム -->
+                    <div style="position:absolute;bottom:40px;left:50%;transform:translateX(-50%);text-align:center;z-index:2;">
+                        <div style="font-family:var(--font-script);font-size:48px;color:var(--rose-500);font-weight:600;line-height:1;letter-spacing:0;">Tiffelia</div>
+                        <div style="font-family:var(--font-serif-en);font-size:10px;color:var(--brown-500);letter-spacing:0.4em;margin-top:8px;font-style:italic;">ONLINE SECRETARY</div>
+                    </div>
+                </div>
+                <!-- SVG decoration: dried flower branch top-left -->
+                <svg viewBox="0 0 120 140" style="position:absolute;top:-30px;left:-40px;width:110px;height:130px;color:var(--brown-400);opacity:0.5;pointer-events:none;" fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round">
+                    <path d="M60 130 Q58 100 55 80 Q50 60 45 40 Q42 25 40 10"/>
+                    <path d="M55 80 Q45 75 35 73 Q28 72 22 76"/>
+                    <path d="M50 60 Q58 55 65 50 Q70 46 72 40"/>
+                    <path d="M45 40 Q35 36 28 32 Q22 28 18 22"/>
+                    <circle cx="22" cy="76" r="3" fill="currentColor" opacity="0.3"/>
+                    <circle cx="72" cy="40" r="3" fill="currentColor" opacity="0.3"/>
+                    <circle cx="18" cy="22" r="2.5" fill="currentColor" opacity="0.3"/>
+                    <circle cx="40" cy="10" r="4" fill="currentColor" opacity="0.3"/>
+                </svg>
+                <!-- Gold sparkles -->
+                <svg viewBox="0 0 20 20" style="position:absolute;top:40%;right:-10px;width:16px;height:16px;color:var(--gold);opacity:0.6;" fill="currentColor">
+                    <path d="M10 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+                </svg>
+                <svg viewBox="0 0 20 20" style="position:absolute;bottom:10%;right:20px;width:10px;height:10px;color:var(--gold);opacity:0.5;" fill="currentColor">
+                    <path d="M10 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========== PAINS =========== -->
+<section class="pains" id="pains">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">Your Concerns</div>
+            <h2 class="sec-title">こんなお悩み、<em>ありませんか</em></h2>
+            <p class="sec-lead">採用・事務・SNS。小さな往復が積み重なって、肝心な判断業務の時間が削られていませんか。</p>
+        </div>
+        <div class="pain-grid reveal-stagger">
+            <div class="pain-card">
+                <div class="pain-badge">01</div>
+                <h3>採用の進捗が追えていない</h3>
+                <p>候補者 50名の連絡と面談調整で、1日2〜3時間溶けていませんか。細かい往復で、経営判断の時間が削られていませんか。</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-badge">02</div>
+                <h3>事務処理に時間が溶ける</h3>
+                <p>請求書・経費精算・議事録・資料作成。月末の 2日が見えない事務で消えていませんか。</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-badge">03</div>
+                <h3>SNSを動かしたいが時間がない</h3>
+                <p>投稿1本に 3時間かかっていませんか。見てもらいたい相手に、届け切る設計が追いつかない状態になっていませんか。</p>
+            </div>
+            <div class="pain-card">
+                <div class="pain-badge">04</div>
+                <h3>業務の仕組み化が進まない</h3>
+                <p>属人化した業務が止められない。マニュアル化・設計まで手が回らず、同じ質問に何度も答える状態になっていませんか。</p>
+            </div>
+        </div>
+        <div class="deco-divider reveal">
+            <span class="deco-divider-icon script">— and —</span>
+        </div>
+        <div class="pain-answer reveal">
+            <span class="pain-answer-script script">All taken care of.</span>
+            全部、<em>あん</em>が巻き取ります。
+        </div>
+    </div>
+</section>
+
+<!-- =========== SERVICES =========== -->
+<section class="services" id="services">
+    <!-- SVG dried flower deco top-right -->
+    <svg viewBox="0 0 120 140" style="position:absolute;top:40px;right:30px;width:90px;height:110px;color:var(--brown-400);opacity:0.3;pointer-events:none;" fill="none" stroke="currentColor" stroke-width="0.8" stroke-linecap="round">
+        <path d="M60 135 Q58 110 55 85 Q50 65 45 42 Q42 25 40 10"/>
+        <path d="M55 85 Q45 80 35 76 Q28 73 22 76"/>
+        <path d="M50 65 Q58 60 65 56 Q70 52 72 46"/>
+        <path d="M45 42 Q35 38 28 34 Q22 30 18 24"/>
+        <circle cx="22" cy="76" r="2.5" fill="currentColor" opacity="0.4"/>
+        <circle cx="72" cy="46" r="2.5" fill="currentColor" opacity="0.4"/>
+        <circle cx="18" cy="24" r="2" fill="currentColor" opacity="0.4"/>
+        <circle cx="40" cy="10" r="3" fill="currentColor" opacity="0.4"/>
+    </svg>
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">Our Services</div>
+            <h2 class="sec-title"><em>対応できる</em>こと</h2>
+            <div class="sec-script-sub script">Services</div>
+            <p class="sec-lead">4つの軸で、経営者さまの一歩手前を支えます。業務設計から運用まで、ワンストップでご対応いたします。</p>
+        </div>
+        <div class="service-grid reveal-stagger">
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="width:38px;height:38px;color:var(--rose-500)">
+                        <circle cx="24" cy="24" r="8"/>
+                        <circle cx="42" cy="26" r="6"/>
+                        <path d="M12 50c0-7 5-12 12-12s12 5 12 12"/>
+                        <path d="M36 48c1-5 5-9 10-9s9 4 10 9"/>
+                        <path d="M22 20l2 2 4-4" stroke-width="1" opacity="0.4"/>
+                    </svg>
+                </div>
+                <span class="en">Recruiting</span>
+                <h3>採用管理</h3>
+                <p>媒体管理・スカウト送信・面談調整・候補者さまへの一次対応まで一貫してお任せください。</p>
+                <p class="service-result">
+                    <span class="result-label">得られる成果</span>
+                    社長が面談だけに集中する体制を2〜3週間で構築。候補者さまの辞退率低下まで設計します。
+                </p>
+                <div class="service-tags">
+                    <span class="service-tag">Wantedly</span>
+                    <span class="service-tag">Green</span>
+                    <span class="service-tag">スカウト代行</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="width:38px;height:38px;color:var(--rose-500)">
+                        <rect x="16" y="12" width="32" height="42" rx="3"/>
+                        <path d="M26 10h12v6H26z" fill="currentColor" opacity="0.08"/>
+                        <path d="M26 10h12v6H26z"/>
+                        <path d="M22 26h20M22 32h20M22 38h14M22 44h10" opacity="0.5"/>
+                        <circle cx="48" cy="48" r="10" fill="currentColor" opacity="0.08"/>
+                        <circle cx="48" cy="48" r="10"/>
+                        <path d="M43 48l4 4 7-8" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <span class="en">Back Office</span>
+                <h3>バックオフィス統括</h3>
+                <p>請求書作成・経費精算・議事録・業務マニュアル・社長さま向け報告資料まで。</p>
+                <p class="service-result">
+                    <span class="result-label">得られる成果</span>
+                    月末の経理 2日 → 半日に圧縮。freee / マネフォ連携でペーパーレス化まで対応します。
+                </p>
+                <div class="service-tags">
+                    <span class="service-tag">freee</span>
+                    <span class="service-tag">マネフォ</span>
+                    <span class="service-tag">Notion</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="width:38px;height:38px;color:var(--rose-500)">
+                        <path d="M32 54s-16-9-16-22a10 10 0 0 1 16-8 10 10 0 0 1 16 8c0 13-16 22-16 22z"/>
+                        <path d="M20 24c0-3 2-6 5-7" stroke-width="1" opacity="0.4"/>
+                        <circle cx="52" cy="14" r="1.5" fill="currentColor"/>
+                        <circle cx="12" cy="18" r="1" fill="currentColor" opacity="0.5"/>
+                        <circle cx="54" cy="30" r="1" fill="currentColor" opacity="0.5"/>
+                    </svg>
+                </div>
+                <span class="en">SNS</span>
+                <h3>SNS運用</h3>
+                <p>X / Instagram の投稿設計・画像生成・運用レポート。読み手起点でお届けします。</p>
+                <p class="service-result">
+                    <span class="result-label">得られる成果</span>
+                    投稿作業コストを約半分に圧縮。Canva テンプレ設計で画像制作時間を 1/3 まで短縮します。
+                </p>
+                <div class="service-tags">
+                    <span class="service-tag">X</span>
+                    <span class="service-tag">Instagram</span>
+                    <span class="service-tag">Canva</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="width:38px;height:38px;color:var(--rose-500)">
+                        <path d="M32 14l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="currentColor" opacity="0.1"/>
+                        <path d="M32 14l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+                        <path d="M48 36l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z" fill="currentColor" opacity="0.15"/>
+                        <path d="M48 36l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z"/>
+                        <path d="M14 42l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>
+                    </svg>
+                </div>
+                <span class="en">Improvement</span>
+                <h3>業務改善サポート</h3>
+                <p>属人化した業務を棚卸しし、マニュアル化・手順書化まで一緒に設計します。</p>
+                <p class="service-result">
+                    <span class="result-label">得られる成果</span>
+                    「毎日繰り返す業務」1件を、月10時間 → 月1時間以内に圧縮する設計をご提案します。
+                </p>
+                <div class="service-tags">
+                    <span class="service-tag">業務設計</span>
+                    <span class="service-tag">マニュアル化</span>
+                    <span class="service-tag">仕組み化</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="images/video_icon.svg" alt="video" style="width:72px;height:72px;">
+                </div>
+                <span class="en">Video</span>
+                <h3>動画制作</h3>
+                <p>台本制作 → ナレーション → 字幕 → 1080p 書き出しまで、一気通貫で編集代行いたします。</p>
+                <p class="service-result">
+                    <span class="result-label">得られる成果</span>
+                    編集20時間かかる 10分動画を、台本提出から24時間以内に 1080p完成形で納品できる体制です。
+                </p>
+                <div class="service-tags">
+                    <span class="service-tag">TTS</span>
+                    <span class="service-tag">字幕</span>
+                    <span class="service-tag">1080p</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="width:38px;height:38px;color:var(--rose-500)">
+                        <path d="M14 18h36v30H14z"/>
+                        <path d="M14 18l10-8h16l10 8" stroke-width="1.2"/>
+                        <path d="M20 28h24M20 34h24M20 40h16" opacity="0.5"/>
+                        <path d="M46 44l-3-3M46 44l3-3" stroke-width="1"/>
+                    </svg>
+                </div>
+                <span class="en">Writing</span>
+                <h3>ライティング</h3>
+                <p>ブログ・SNS投稿・note記事・プレスリリースまで、読み手起点の構成で設計します。</p>
+                <p class="service-result">
+                    <span class="result-label">得られる成果</span>
+                    「書く時間がない」を解消。初稿 24時間納品 → 修正1-2回で完成形までお届けします。
+                </p>
+                <div class="service-tags">
+                    <span class="service-tag">ブログ</span>
+                    <span class="service-tag">note</span>
+                    <span class="service-tag">プレス</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========== WORKS =========== -->
+<section class="works" id="works">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">Works</div>
+            <h2 class="sec-title">これまでの<em>お仕事</em></h2>
+            <div class="sec-script-sub script">Portfolio</div>
+            <p class="sec-lead">お任せいただいた業務の一部です。詳細はお打ち合わせの際にお伝えいたします。</p>
+        </div>
+        <div class="works-grid reveal-stagger">
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.01</span>採用媒体<br>一括運用</div>
+            </div>
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.02</span>候補者対応<br>温度感設計</div>
+            </div>
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.03</span>スカウト文面<br>設計 × 配信</div>
+            </div>
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.04</span>議事録<br>一括代行</div>
+            </div>
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.05</span>Instagram<br>投稿作成</div>
+            </div>
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.06</span>X 運用<br>月次レポート</div>
+            </div>
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.07</span>業務マニュアル<br>作成支援</div>
+            </div>
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.08</span>業務設計<br>マニュアル化</div>
+            </div>
+            <div class="work-card">
+                <div class="work-caption"><span class="en">Work.09</span>社長向け<br>報告資料</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========== DESIGN WORKS (2026-12-04) =========== -->
+<section class="works" id="design">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">Design Works</div>
+            <h2 class="sec-title">デザイン<em>制作例</em></h2>
+            <div class="sec-script-sub script">Samples</div>
+            <p class="sec-lead">実際の募集内容をもとに、架空の依頼主で制作した見本です。タップすると実物が開きます。</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;">
+            <a href="works/lp/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
+                <img src="works/lp_thumb.png" alt="ピラティススタジオの体験予約LP" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;">
+                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LP / Responsive</div><div style="font-size:16px;margin-top:6px;">ピラティススタジオ体験予約LP</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">PC・タブレット・スマホ対応/スクロールの動き付き</div></div>
+            </a>
+            <a href="works/banner/banner_animated.html" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
+                <img src="works/banner/banner_winter_skincare_v3_1200x630.png" alt="冬の保湿スキンケア特集バナー" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;">
+                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">Banner / 1200×630</div><div style="font-size:16px;margin-top:6px;">冬の保湿スキンケア特集バナー</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">静止画+動くバナー(タップで動く版)</div></div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- =========== APPS DEMO (自作アプリ・作例動画) =========== -->
+<section class="apps-demo" id="apps">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">Apps Demo</div>
+            <h2 class="sec-title">現場で使う<em>自作アプリ</em></h2>
+            <div class="sec-script-sub script">In-House Tools</div>
+            <p class="sec-lead">業務を支える自作ツールの作例です。動画は架空のデモデータを使用しております。</p>
+        </div>
+        <div class="apps-grid reveal-stagger">
+            <div class="apps-card">
+                <div class="apps-video-wrap" data-tap-play>
+                    <span class="apps-builder nishi">Nishi 製</span>
+                    <video src="assets/apps/app1.mp4" poster="assets/apps/app1_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <div class="apps-play-overlay"></div>
+                </div>
+                <div class="apps-body">
+                    <div class="apps-no">App.01</div>
+                    <div class="apps-title">CW 案件管理ダッシュボード</div>
+                    <div class="apps-desc">案件の一覧・応募ステータス・返信先を 1画面で把握。応募の取りこぼしを無くすためのツール。</div>
+                    <span class="apps-demo-tag">作例(デモ用データ)</span>
+                </div>
+            </div>
+            <div class="apps-card">
+                <div class="apps-video-wrap" data-tap-play>
+                    <span class="apps-builder nishi">Nishi 製</span>
+                    <video src="assets/apps/app2.mp4" poster="assets/apps/app2_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <div class="apps-play-overlay"></div>
+                </div>
+                <div class="apps-body">
+                    <div class="apps-no">App.02</div>
+                    <div class="apps-title">Prayer Planner (祈祷プラン)</div>
+                    <div class="apps-desc">毎日の祈祷をリスト化。進捗と履歴を可視化し、継続の習慣を作るツール。</div>
+                    <span class="apps-demo-tag">作例(デモ用データ)</span>
+                </div>
+            </div>
+            <div class="apps-card">
+                <div class="apps-video-wrap" data-tap-play>
+                    <span class="apps-builder nishi">Nishi 製</span>
+                    <video src="assets/apps/app3.mp4" poster="assets/apps/app3_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <div class="apps-play-overlay"></div>
+                </div>
+                <div class="apps-body">
+                    <div class="apps-no">App.03</div>
+                    <div class="apps-title">Journal (日々の記録)</div>
+                    <div class="apps-desc">日々の業務ログ・気づき・改善を 1箇所に集約。振り返りと共有を短時間で回す。</div>
+                    <span class="apps-demo-tag">作例(デモ用データ)</span>
+                </div>
+            </div>
+            <div class="apps-card">
+                <div class="apps-video-wrap" data-tap-play>
+                    <span class="apps-builder luna">Luna 製</span>
+                    <video src="assets/apps/app4.mp4" poster="assets/apps/app4_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <div class="apps-play-overlay"></div>
+                </div>
+                <div class="apps-body">
+                    <div class="apps-no">App.04</div>
+                    <div class="apps-title">経理ダッシュボード (個人事業主月次)</div>
+                    <div class="apps-desc">月次の取引取込+4分類+勘定科目分類+按分まで全自動。青色申告の準備を無人化するツール。</div>
+                    <span class="apps-demo-tag">作例(デモ用データ)</span>
+                </div>
+            </div>
+            <div class="apps-card">
+                <div class="apps-video-wrap" data-tap-play>
+                    <span class="apps-builder eden">Eden 製</span>
+                    <video src="assets/apps/app5.mp4" poster="assets/apps/app5_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <div class="apps-play-overlay"></div>
+                </div>
+                <div class="apps-body">
+                    <div class="apps-no">App.05</div>
+                    <div class="apps-title">Worship Songs 楽譜一覧</div>
+                    <div class="apps-desc">礼拝の賛美曲を一覧管理。楽譜・コード・歌詞を検索し、PDF で即取り出せるツール。</div>
+                    <span class="apps-demo-tag">作例(デモ用データ)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========== NUMBERS =========== -->
+<section class="numbers">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">By the Numbers</div>
+            <h2 class="sec-title">数字で見る、<em>これまでの軌跡</em></h2>
+            <p class="sec-lead">情熱だけでは、信頼は積みあがりません。実務で動かしてきた軌跡を、数字で率直にお伝えします。</p>
+        </div>
+        <div class="num-grid reveal-stagger">
+            <div class="num-item">
+                <div class="num-value">300<small>+</small></div>
+                <div class="num-label">BPO Learners</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">12<small>社</small></div>
+                <div class="num-label">Clients</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">約2<small>年</small></div>
+                <div class="num-label">Secretary</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">★5.0</div>
+                <div class="num-label">Rating</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">11<small>件</small></div>
+                <div class="num-label">Reviews</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">14<small>件</small></div>
+                <div class="num-label">Projects</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">3<small>年</small></div>
+                <div class="num-label">BPO Years</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">5<small>都県</small></div>
+                <div class="num-label">Districts</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">5<small>自治体</small></div>
+                <div class="num-label">Gov DX</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">92<small>%</small></div>
+                <div class="num-label">Retention</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">45<small>min</small></div>
+                <div class="num-label">Daily Standup</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">24<small>h</small></div>
+                <div class="num-label">Response</div>
+            </div>
+            <div class="num-item">
+                <div class="num-value">6<small>件</small></div>
+                <div class="num-label">Concurrent</div>
+            </div>
+        </div>
+        <!-- 中間 CTA — Eden FB#4 反映(分散配置 1/2) -->
+        <div class="cta-inline reveal">
+            <p class="cta-inline-lead">「うちの業務だとどれくらい?」が気になった方は、まずお見積りをどうぞ。</p>
+            <div class="cta-inline-buttons">
+                <a href="#contact" class="btn btn-primary">30分無料ヒアリングを予約する
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">お問い合わせから見積り依頼</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========== ABOUT =========== -->
+<section class="about" id="about">
+    <div class="container">
+        <div class="about-wrap reveal">
+            <div class="about-head">
+                <div class="about-avatar" id="about-avatar">
+                    <img src="images/tiffelia_logo.jpg" alt="Tiffelia" style="width:100%;height:100%;object-fit:cover;">
+                </div>
+                <div class="about-name script" style="font-size:28px;">— あん —</div>
+                <div class="about-role">Online Secretary / 個人事業主</div>
+            </div>
+            <p class="about-text">
+                BtoB 営業で入社5ヶ月でチームリーダーに。<br>
+                教育BPOで 300名の経営者さまに伴走。<br>
+                その先で見つけたのは、<br>
+                「社長の判断時間が、小さな往復で溶けていく現実」でした。
+            </p>
+            <p class="about-text" style="margin-top:-20px;">
+                採用の1通のDM、経費の1枚のレシート、投稿の1本の企画。<br>
+                その"小さな手触り"を、代わりに握る役が必要だと思いました。<br>
+                だから、オンライン秘書になりました。
+            </p>
+            <div class="about-stats">
+                <div class="about-stat">
+                    <div class="about-stat-value">月6<small>件</small></div>
+                    <div class="about-stat-label">同時進行の平均案件数</div>
+                </div>
+                <div class="about-stat">
+                    <div class="about-stat-value">92<small>%</small></div>
+                    <div class="about-stat-label">クライアント継続率(6ヶ月以上)</div>
+                </div>
+                <div class="about-stat">
+                    <div class="about-stat-value">24<small>h以内</small></div>
+                    <div class="about-stat-label">平均初回返信時間</div>
+                </div>
+                <div class="about-stat">
+                    <div class="about-stat-value">300<small>+名</small></div>
+                    <div class="about-stat-label">BPO で伴走した社長・管理職</div>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div class="tl-period">— 約2年</div>
+                    <div>
+                        <div class="tl-title">BtoB 営業 / チームマネジメント</div>
+                        <div class="tl-desc">コールセンター独立支援会社にて業務委託として従事。入社5ヶ月でステップアップリーダーに昇格し、自チーム+他チームのマネジメントを兼務。45分間の朝会を毎日運営。</div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-period">— 3年間</div>
+                    <div>
+                        <div class="tl-title">教育BPO / 行政案件伴走サポート</div>
+                        <div class="tl-desc">大手教育企業の下請け企業にて、行政からのDXリスキリングプログラムを担当。神奈川・東京・広島・福井・群馬の5自治体で、累計300名以上の社長・管理職の学習伴走を実施。</div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-period">— 約2年 / 現在</div>
+                    <div>
+                        <div class="tl-title">オンライン秘書 / 業務委託</div>
+                        <div class="tl-desc">複数クライアントのオンライン秘書業務を担当。累計12社・最大6件同時進行。求人票作成から応募対応・面接・採否判断・育成・進行管理まで一貫して対応。</div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-period">— 2025年9月</div>
+                    <div>
+                        <div class="tl-title">個人事業主として開業</div>
+                        <div class="tl-desc">屋号 <strong>Tiffelia</strong> にて開業届を提出。 BtoB 営業・教育BPO で積み上げた設計力を軸に、業務設計・運用・改善の全工程をワンストップでご提供できる体制を整えました。</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========== SKILLS =========== -->
+<section class="skills" id="skills">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">Toolkit</div>
+            <h2 class="sec-title">使っている<em>道具たち</em></h2>
+            <div class="sec-script-sub script">Skills</div>
+            <!-- 約9年 = 22歳大卒~31歳社会人経験年数 (2026-11-08 Tiffany確定) -->
+            <p class="sec-lead">約9年現場で使い込んだツール群。ご希望のツールがあれば、学習して対応いたします。</p>
+        </div>
+        <div class="skills-wrap reveal">
+            <div class="skill-row">
+                <div class="skill-cat">Communication<small>連絡・ミーティング</small></div>
+                <div class="skill-tools">LINE / Slack / Chatwork / Discord / Zoom / Google Meet / Microsoft Teams / Gmail</div>
+                <div class="skill-stars">★★★★★</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">Project Mgmt<small>プロジェクト管理</small></div>
+                <div class="skill-tools">Notion / Asana / Trello / ClickUp / Backlog / Jooto</div>
+                <div class="skill-stars">★★★★★</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">Documents<small>資料作成</small></div>
+                <div class="skill-tools">Google Workspace (Docs / Sheets / Slides / Forms) / Microsoft 365 (Word / Excel / PowerPoint) / Keynote</div>
+                <div class="skill-stars">★★★★★</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">Design<small>デザイン</small></div>
+                <div class="skill-tools">Canva / Figma / Adobe Illustrator / Photoshop / Premiere Pro</div>
+                <div class="skill-stars">★★★★☆</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">Accounting<small>経理・労務</small></div>
+                <div class="skill-tools">freee / マネーフォワードクラウド会計 / 弥生 / Misoca</div>
+                <div class="skill-stars">★★★★☆</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">Recruiting<small>採用媒体</small></div>
+                <div class="skill-tools">Wantedly / Green / Indeed / dodaキャリア / リクナビNEXT / ビズリーチ / HRMOS</div>
+                <div class="skill-stars">★★★★☆</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">SNS / Marketing<small>SNS 運用</small></div>
+                <div class="skill-tools">X (Twitter) / Instagram / LINE公式アカウント / TikTok / YouTube / Threads</div>
+                <div class="skill-stars">★★★★☆</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">Storage / Cloud<small>ファイル管理</small></div>
+                <div class="skill-tools">Google Drive / Dropbox / iCloud / OneDrive / Box</div>
+                <div class="skill-stars">★★★★★</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">EC / Payment<small>EC・決済</small></div>
+                <div class="skill-tools">Shopify / BASE / STORES / Stripe / PayPay</div>
+                <div class="skill-stars">★★★★☆</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-cat">Workflow<small>業務設計・改善</small></div>
+                <div class="skill-tools">Notion テンプレ設計 / SOP 作成 / 手順書執筆 / 業務フロー図解 / ダッシュボード設計</div>
+                <div class="skill-stars">★★★★★</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========== VOICES — 2026-11-08 実在声 literal 復活 (CrowdWorks 評価 scrape 済) =========
+     ソース: /Users/hatsumiteruya/nishi-agent/output/research/cw_tiffany_main_evaluations.json
+     方針: コメント本文 15字以上の literal 3件を掲載 (嘘ゼロ・凛2号指示遵守) -->
+<section class="voices" id="voices">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">Client Voices</div>
+            <h2 class="sec-title">お客様の<em>声</em></h2>
+            <div class="sec-script-sub script">Testimonials</div>
+            <p class="sec-lead">CrowdWorks 評価平均 ★5.0 / 評価数 11件 / 受注実績 14件。実際にご一緒したお客様よりいただいたお声の一部です。</p>
+        </div>
+        <div class="voice-slider reveal-stagger">
+            <div class="voice-card">
+                <p class="voice-text">とても明るく丁寧に対応してくださり、気持ちよくやり取りできました。ありがとうございました。今後ともよろしくお願いいたします！</p>
+                <div class="voice-author">
+                    <strong>人事・給与計算・採用代行案件</strong>
+                    2025年3月・ CrowdWorks 評価 ★5.0
+                </div>
+            </div>
+            <div class="voice-card">
+                <p class="voice-text">とても丁寧に情報共有しながら行っていただきました。安心してお仕事をお任せすることができます。ありがとうございました。またよろしくお願いいたします！</p>
+                <div class="voice-author">
+                    <strong>継続業務案件</strong>
+                    2025年2月・ CrowdWorks 評価 ★5.0
+                </div>
+            </div>
+            <div class="voice-card">
+                <p class="voice-text">この度はありがとうございました。大変満足しております。今後とも何卒よろしくお願いいたします。</p>
+                <div class="voice-author">
+                    <strong>業務代行案件</strong>
+                    2024年12月・ CrowdWorks 評価 ★5.0
+                </div>
+            </div>
+        </div>
+        <p class="voice-note" style="text-align:center;margin-top:32px;font-size:11px;color:var(--ink-muted);letter-spacing:0.05em;">※ 守秘義務のため案件名は一部抽象化しています。出どころ: <a href="https://crowdworks.jp/public/employees/5648346/feedbacks" target="_blank" rel="noopener" style="color:var(--rose-600);text-decoration:underline;">CrowdWorks 評価一覧</a></p>
+    </div>
+</section>
+
+<section class="voices-cta">
+    <div class="container">
+        <div class="cta-inline reveal" style="margin-top:0;">
+            <p class="cta-inline-lead">まずはお話だけでも、お気軽にどうぞ。</p>
+            <div class="cta-inline-buttons">
+                <a href="#contact" class="btn btn-primary">30分無料ヒアリングを予約する
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#services" class="btn btn-secondary">対応業務をもう一度見る</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========== WORKFLOW =========== -->
+<section class="workflow">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">How We Work</div>
+            <h2 class="sec-title">ご相談から<em>稼働まで</em></h2>
+            <div class="sec-script-sub script">Flow</div>
+            <p class="sec-lead">初回のご相談から業務開始まで、おおよそ3〜5営業日で稼働開始できます。</p>
+        </div>
+        <div class="workflow-list reveal-stagger">
+            <div class="wf-step">
+                <div class="wf-num">01</div>
+                <h3>ご相談</h3>
+                <div class="wf-time">当日〜1営業日</div>
+                <p>メールよりお気軽にご連絡ください。24時間以内に初回ご返信いたします。</p>
+            </div>
+            <div class="wf-step">
+                <div class="wf-num">02</div>
+                <h3>擦り合わせ</h3>
+                <div class="wf-time">30〜60分 / 無料</div>
+                <p>ZOOM 面談で業務範囲と条件をすり合わせます。初回30分は <strong>無料ヒアリング</strong> としてご用意しています。</p>
+            </div>
+            <div class="wf-step">
+                <div class="wf-num">03</div>
+                <h3>ご契約</h3>
+                <div class="wf-time">1〜2営業日</div>
+                <p>業務委託契約を締結し、着手金(または業務範囲書に基づく分割)のご入金確認後に業務開始。必要に応じて NDA の整備もいたします。</p>
+            </div>
+            <div class="wf-step">
+                <div class="wf-num">04</div>
+                <h3>継続運用</h3>
+                <div class="wf-time">日次 or 週次</div>
+                <p>日次 or 週次の進捗共有で、迷いが生まれないコミュニケーションを。月次でレポート+改善提案をお届けします。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========== FAQ =========== -->
+<section class="faq" id="faq">
+    <div class="container">
+        <div class="sec-head reveal">
+            <div class="sec-eyebrow">FAQ</div>
+            <h2 class="sec-title">よくある<em>ご質問</em></h2>
+            <div class="sec-script-sub script">Q &amp; A</div>
+            <p class="sec-lead">お問い合わせの前に、よくいただくご質問にお答えしています。</p>
+        </div>
+        <div class="faq-list reveal-stagger">
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-q-num">Q1.</span>
+                    <span class="faq-q-text">稼働可能な時間帯は?</span>
+                    <span class="faq-caret" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-a">
+                    平日・土曜: <strong>10:00〜24:00</strong> / 日曜: <strong>15:00〜24:00</strong> を基本稼働時間としております。<br>
+                    チャットの一次応答は平均 2〜4時間以内を目安にしています。
+                </div>
+            </details>
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-q-num">Q2.</span>
+                    <span class="faq-q-text">契約期間の縛りはありますか?</span>
+                    <span class="faq-caret" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-a">
+                    ございません。月単位の継続契約で、1ヶ月前のご連絡で終了可能です。<br>
+                    初月は業務設計の立ち上がり期間として、通常よりゆったり目に進めます。
+                </div>
+            </details>
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-q-num">Q3.</span>
+                    <span class="faq-q-text">どんな業種に対応していますか?</span>
+                    <span class="faq-caret" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-a">
+                    HR Tech・IT スタートアップ・士業・小規模製造業等幅広く対応実績があります。<br>
+                    業種よりも「業務の構造」で判断いたします。
+                </div>
+            </details>
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-q-num">Q4.</span>
+                    <span class="faq-q-text">業務の範囲外が出てきたらどうしますか?</span>
+                    <span class="faq-caret" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-a">
+                    まずご相談ください。対応可能であればその場で引き受け、<br>
+                    難しい場合は信頼できる専門家(税理士・デザイナー等) をご紹介いたします。
+                </div>
+            </details>
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-q-num">Q5.</span>
+                    <span class="faq-q-text">業務改善の相談もできますか?</span>
+                    <span class="faq-caret" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-a">
+                    はい、対応しております。「毎日 30分かかる業務」を、手順書化やテンプレ化で "短縮" する設計をご提案いたします。<br>
+                    初回ヒアリングの際に、仕組み化できそうな業務を一緒に洗い出します。
+                </div>
+            </details>
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-q-num">Q6.</span>
+                    <span class="faq-q-text">料金の目安は?</span>
+                    <span class="faq-caret" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-a">
+                    現在、適正価格を調整中です(近日公開)。<br>
+                    お見積りは、業務内容とボリュームを伺った上で個別にご提案いたします。<br>
+                    <span style="font-size:11px;color:var(--ink-muted);">※ 30分無料ヒアリングの後、1〜2営業日でお見積書をお届けいたします。</span>
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- =========== CTA (2026-11-08 mailto→アプリ内問い合わせフォーム置換) =========== -->
+<section class="cta" id="contact">
+    <div class="container">
+        <div class="cta-wrap reveal">
+            <div class="cta-script script">Let's talk.</div>
+            <h2 class="cta-title">まずは<em>お話</em>から、はじめませんか</h2>
+            <p class="cta-lead">
+                <strong>30分無料ヒアリング</strong>で、まずは "何が任せられそうか" の感触だけでも掴んでください。<br>
+                提案書や業務範囲書は、ヒアリング後 1〜2営業日でお届けいたします。<br>
+                「とりあえず話してみる」で大丈夫です。
+            </p>
+            <p class="cta-lead" style="margin-top:28px;">お問い合わせは、ご依頼いただいた各サービス(クラウドワークスなど)のメッセージからお願いいたします。</p>
+        </div>
+    </div>
+</section>
+
+<!-- =========== FOOTER =========== -->
+<footer>
+    <div class="container">
+        <img src="images/tiffelia_logo.jpg" alt="Tiffelia" style="width:120px;height:auto;display:block;margin:0 auto 16px;border-radius:50%;opacity:0.9;">
+        <p>Online Secretary — 社長の時間を、整える。</p>
+        <p>© 2026 あん</p>
+        <p class="powered">Tiffelia / Online Secretary</p>
+    </div>
+</footer>
+
+<!-- =========== Floating Contact FAB (2026-11-06 凛2号FB反映: Chatbot置換) =========== -->
+<a href="#contact" class="chat-fab" id="chat-fab" aria-label="お問い合わせへ移動">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+        <polyline points="22,6 12,13 2,6"/>
+    </svg>
+    <div class="chat-fab-badge">お問い合わせ</div>
+</a>
+
+<script>
+// 2026-11-08 凛2号FB: initial visible 方式 - 最初から opacity:1・JS 動いた瞬間に .js-pending 付与して一時的に隠す → observer で外して fade-in 演出
+// JS 無/画像生成環境では .js-pending が付かないので全部見える
+document.documentElement.classList.add('js-on');
+
+// ========== Scroll reveal ==========
+// Step1: 全reveal要素に .js-pending 付与して一時非表示(次frameで CSS 反映)
+const revealEls = document.querySelectorAll('.reveal, .reveal-stagger');
+revealEls.forEach(el => el.classList.add('js-pending'));
+
+// Step2: observer で入ってきた瞬間 .js-pending 外して in-view 付与(fade-in 演出発火)
+const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.remove('js-pending');
+            entry.target.classList.add('in-view');
+        }
+    });
+}, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+revealEls.forEach(el => io.observe(el));
+
+// Safety net: 2秒後にまだ .js-pending 残ってる要素は強制表示(observer発火漏れ対策)
+setTimeout(() => {
+    document.querySelectorAll('.reveal.js-pending, .reveal-stagger.js-pending').forEach(el => {
+        el.classList.remove('js-pending');
+        el.classList.add('in-view');
+    });
+}, 2000);
+
+// ========== Apps section: tap-to-play (2026-11-08 Tiffany指示) ==========
+// 最初はposter表示のみ・タップで再生開始・再生中は overlay 非表示
+document.querySelectorAll('.apps-video-wrap[data-tap-play]').forEach(wrap => {
+    const video = wrap.querySelector('video');
+    if (!video) return;
+    const overlay = wrap.querySelector('.apps-play-overlay');
+
+    // クリック/タップ でトグル
+    wrap.addEventListener('click', (e) => {
+        // controls ネイティブボタン(progressbar等) クリックは scroll でも拾ってしまうので、overlay クリック時のみ play
+        if (e.target === video || e.target === overlay || e.target === wrap) {
+            if (video.paused) {
+                // 他の全アプリ動画を停止
+                document.querySelectorAll('.apps-video-wrap video').forEach(v => {
+                    if (v !== video && !v.paused) {
+                        v.pause();
+                        const otherWrap = v.closest('.apps-video-wrap');
+                        if (otherWrap) otherWrap.classList.remove('is-playing');
+                    }
+                });
+                video.play().then(() => {
+                    wrap.classList.add('is-playing');
+                }).catch(err => console.warn('play blocked:', err));
+            } else {
+                video.pause();
+                wrap.classList.remove('is-playing');
+            }
+        }
+    });
+
+    video.addEventListener('pause', () => wrap.classList.remove('is-playing'));
+    video.addEventListener('play', () => wrap.classList.add('is-playing'));
+    video.addEventListener('ended', () => wrap.classList.remove('is-playing'));
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t && a.getAttribute('href') !== '#') {
+            e.preventDefault();
+            t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    });
+});
+
+// ========== Chatbot無効化 (2026-11-06 凛2号FB: 右下→お問い合わせ置換) ==========
+// chat-panel element 削除済・以下旧コードは no-op guard で残す(他箇所からの参照残骸対策)
+const chatPanel = document.getElementById('chat-panel');
+const chatMessages = document.getElementById('chat-messages');
+const chatInput = document.getElementById('chat-input');
+
+const quoteState = { service: null, hours: null, period: null };
+let currentStep = 'intro';
+
+function toggleChat() {
+    // 旧実装は削除・anchor navigationで#contactへ移動(FABのhrefで対応済)
+    if (!chatPanel) return;
+    const isOpen = chatPanel.classList.contains('open');
+    if (isOpen) {
+        chatPanel.classList.remove('open');
+    } else {
+        chatPanel.classList.add('open');
+        if (chatMessages && chatMessages.children.length === 0) startFlow();
+    }
+}
+
+function addBot(text, options = null, delay = 400) {
+    return new Promise(res => {
+        setTimeout(() => {
+            const msg = document.createElement('div');
+            msg.className = 'msg msg-bot';
+            msg.innerHTML = text;
+            chatMessages.appendChild(msg);
+            if (options) {
+                const opts = document.createElement('div');
+                opts.className = 'chat-options';
+                options.forEach(o => {
+                    const b = document.createElement('button');
+                    b.className = 'chat-option';
+                    b.textContent = o.label;
+                    b.onclick = () => { pickOption(o); b.parentElement.remove(); };
+                    opts.appendChild(b);
+                });
+                chatMessages.appendChild(opts);
+            }
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+            res();
+        }, delay);
+    });
+}
+function addUser(text) {
+    const msg = document.createElement('div');
+    msg.className = 'msg msg-user';
+    msg.textContent = text;
+    chatMessages.appendChild(msg);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+}
+
+async function startFlow() {
+    await addBot('こんにちは🌸 オンライン秘書の<strong>あん</strong>です。', null, 300);
+    await addBot('業務のご相談をお受けしています。<br><strong>3つの質問</strong>にお答えいただくだけで、<strong>目安お見積り</strong>をその場でご案内します(所要時間 約30秒)。<br><br>下のボタンから、当てはまるものを タップしてください👇', null, 1000);
+    await askService();
+}
+
+async function askService() {
+    currentStep = 'service';
+    await addBot('<strong>質問 1 / 3:</strong> まず、どの業務カテゴリ を ご検討ですか?<br><span style="font-size:11.5px;color:#8B6F5E;">※ 複数ある場合は「複数組み合わせ」を お選びください。</span>', [
+        { key: 'recruit', label: '採用管理(スカウト・面談調整)', rate: 2200 },
+        { key: 'back', label: 'バックオフィス(事務・経理)', rate: 1900 },
+        { key: 'sns', label: 'SNS運用(X / Instagram)', rate: 2500 },
+        { key: 'workflow', label: '業務改善・仕組み化 設計', rate: 3200 },
+        { key: 'video', label: '動画制作(台本〜1080p 一貫対応)', rate: 2800 },
+        { key: 'writing', label: 'ライティング(ブログ/note/プレス)', rate: 2300 },
+        { key: 'mix', label: '複数組み合わせ', rate: 2600 },
+    ], 800);
+}
+
+async function askHours() {
+    currentStep = 'hours';
+    await addBot('<strong>質問 2 / 3:</strong> ご希望の 稼働時間 は、月あたり どのくらい ですか?<br><span style="font-size:11.5px;color:#8B6F5E;">※ 迷われる場合は 近い帯を お選びください。契約時に 微調整 できます。</span>', [
+        { key: 20, label: '〜20時間 / 月 (スポット支援)' },
+        { key: 40, label: '20〜40時間 / 月' },
+        { key: 80, label: '40〜80時間 / 月 (継続支援)' },
+        { key: 120, label: '80〜120時間 / 月 (ガッツリ伴走)' },
+    ], 600);
+}
+
+async function askPeriod() {
+    currentStep = 'period';
+    await addBot('<strong>質問 3 / 3:</strong> 契約期間 の ご希望 は?<br><span style="font-size:11.5px;color:#8B6F5E;">※ 3ヶ月以上の 継続契約 は 約10%OFF の 継続割引 が 自動適用 されます。</span>', [
+        { key: 'short', label: '単発 (1〜2ヶ月)' },
+        { key: 'mid', label: '継続前提 (3ヶ月〜)' },
+        { key: 'open', label: '相談しながら決めたい' },
+    ], 600);
+}
+
+function pickOption(o) {
+    addUser(o.label.replace(/^[^\s]+\s/, ''));
+    if (currentStep === 'service') {
+        quoteState.service = o;
+        setTimeout(askHours, 500);
+    } else if (currentStep === 'hours') {
+        quoteState.hours = o.key;
+        setTimeout(askPeriod, 500);
+    } else if (currentStep === 'period') {
+        quoteState.period = o.key;
+        setTimeout(showEstimate, 500);
+    }
+}
+
+async function showEstimate() {
+    const s = quoteState.service;
+    const h = quoteState.hours;
+    const p = quoteState.period;
+    // 月額 概算
+    const rate = s.rate;
+    let discount = 0;
+    if (p === 'mid') discount = 0.1;
+    const monthly = Math.round(rate * h * (1 - discount) / 1000) * 1000;
+    const lo = Math.round(monthly * 0.9 / 1000) * 1000;
+    const hi = Math.round(monthly * 1.1 / 1000) * 1000;
+
+    await addBot('ありがとうございます。<br>ご回答ありがとうございます。', null, 400);
+    await addBot(`
+        <div class="chat-estimate">
+            <div class="chat-estimate-eyebrow">Estimate</div>
+            <div class="chat-estimate-amount">¥${lo.toLocaleString()}〜¥${hi.toLocaleString()}<small>/ 月</small></div>
+            <div class="chat-estimate-note">
+                ※ あくまで 目安 の 金額 です。<br>
+                業務の 複雑度・ツール・納期 で 変動 する 場合 が ございます。<br>
+                詳しくは 一度 お話 させてください。
+            </div>
+            <a href="#contact" class="chat-cta" onclick="document.getElementById('cf-message') && setTimeout(()=>{document.getElementById('cf-message').focus();},600);">お問い合わせフォームへ →</a>
+        </div>
+    `, null, 1200);
+    await addBot('ほかにご質問はございますか?下記からお選びください。', [
+        { key: 'again', label: '別の条件で見積もり直す' },
+        { key: 'detail', label: '対応業務の詳細を聞く' },
+        { key: 'mail', label: 'メールで直接相談したい' },
+    ], 1200);
+    currentStep = 'after';
+}
+
+function sendMessage() {} // placeholder for future
+
+// ========== Contact form (2026-11-08 mailto 置換) ==========
+// アプリ内 /portfolio/contact に fetch で 送信・ページ遷移 なし で 完結
+const contactForm = document.getElementById('contact-form');
+if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const status = document.getElementById('contact-status');
+        const btn = contactForm.querySelector('button[type="submit"]');
+        const action = contactForm.getAttribute('action');
+        const fd = new FormData(contactForm);
+        const payload = {};
+        fd.forEach((v, k) => { payload[k] = v; });
+        if (!payload.message || !payload.message.trim()) {
+            status.textContent = 'ご相談内容 は 必須 です。';
+            status.style.color = '#D4967F';
+            return;
+        }
+        btn.disabled = true;
+        btn.style.opacity = '0.6';
+        status.textContent = '送信中...';
+        status.style.color = '#8B6F5E';
+        try {
+            const r = await fetch(action, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(payload),
+                mode: 'cors',
+            });
+            const d = await r.json();
+            if (d.ok) {
+                status.innerHTML = '✅ お問い合わせを受け付けました。<br>1〜2営業日 以内に ご返信いたします。';
+                status.style.color = '#8B6F5E';
+                contactForm.reset();
+            } else {
+                status.textContent = '送信に失敗しました: ' + (d.error || '不明なエラー');
+                status.style.color = '#D4967F';
+            }
+        } catch (err) {
+            status.textContent = '送信に失敗しました。時間をおいて再度お試しください。';
+            status.style.color = '#D4967F';
+        } finally {
+            btn.disabled = false;
+            btn.style.opacity = '1';
+        }
+    });
+}
+</script>
+
+</body>
+</html>

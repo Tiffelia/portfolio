@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 円形フレーム -->
+  <circle cx="100" cy="100" r="95" fill="#FFF5EC" stroke="#D4A574" stroke-width="1.5"/>
+  <!-- 枝 (Eden=庭) 縦の茎 -->
+  <path d="M 100 155 Q 100 110 100 75" stroke="#C7A595" stroke-width="1.5" fill="none"/>
+  <!-- 葉 左1 -->
+  <path d="M 100 130 Q 82 125 78 138 Q 85 142 100 135 Z" fill="#E8B5A6" opacity="0.9"/>
+  <!-- 葉 右1 -->
+  <path d="M 100 110 Q 118 105 122 118 Q 115 122 100 115 Z" fill="#E8B5A6" opacity="0.9"/>
+  <!-- 葉 左2 -->
+  <path d="M 100 88 Q 82 83 78 96 Q 85 100 100 93 Z" fill="#C7A595" opacity="0.85"/>
+  <!-- ピンクベリー 上部 3つ -->
+  <circle cx="100" cy="68" r="4" fill="#E8B5A6"/>
+  <circle cx="93" cy="62" r="3.5" fill="#D4967F"/>
+  <circle cx="107" cy="63" r="3.5" fill="#D4967F"/>
+  <!-- 小さいベリー 下 -->
+  <circle cx="96" cy="55" r="2" fill="#C7A595"/>
+  <!-- ゴールド装飾 粒子 -->
+  <circle cx="75" cy="145" r="1.5" fill="#D4A574"/>
+  <circle cx="125" cy="140" r="1.5" fill="#D4A574"/>
+  <circle cx="60" cy="80" r="1" fill="#D4A574"/>
+  <circle cx="140" cy="90" r="1" fill="#D4A574"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 円形フレーム -->
+  <circle cx="100" cy="100" r="95" fill="#FFF5EC" stroke="#D4A574" stroke-width="1.5"/>
+  <!-- フィルムフレーム 横長四角 -->
+  <rect x="40" y="72" width="120" height="56" rx="5" fill="#E8B5A6" opacity="0.25" stroke="#C7A595" stroke-width="1.5"/>
+  <!-- フィルム穴 上段 7個 -->
+  <circle cx="52" cy="68" r="2" fill="#D4A574"/>
+  <circle cx="68" cy="68" r="2" fill="#D4A574"/>
+  <circle cx="84" cy="68" r="2" fill="#D4A574"/>
+  <circle cx="100" cy="68" r="2" fill="#D4A574"/>
+  <circle cx="116" cy="68" r="2" fill="#D4A574"/>
+  <circle cx="132" cy="68" r="2" fill="#D4A574"/>
+  <circle cx="148" cy="68" r="2" fill="#D4A574"/>
+  <!-- フィルム穴 下段 7個 -->
+  <circle cx="52" cy="132" r="2" fill="#D4A574"/>
+  <circle cx="68" cy="132" r="2" fill="#D4A574"/>
+  <circle cx="84" cy="132" r="2" fill="#D4A574"/>
+  <circle cx="100" cy="132" r="2" fill="#D4A574"/>
+  <circle cx="116" cy="132" r="2" fill="#D4A574"/>
+  <circle cx="132" cy="132" r="2" fill="#D4A574"/>
+  <circle cx="148" cy="132" r="2" fill="#D4A574"/>
+  <!-- 再生ボタン ▶ 中央 -->
+  <polygon points="88,86 88,114 114,100" fill="#D4967F"/>
+  <!-- 粒子装飾 -->
+  <circle cx="55" cy="155" r="1.5" fill="#D4A574"/>
+  <circle cx="145" cy="48" r="1.5" fill="#D4A574"/>
+</svg>

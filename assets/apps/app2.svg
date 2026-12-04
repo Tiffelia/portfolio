@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Prayer App">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5EEE6"/>
+      <stop offset="1" stop-color="#EFE5D7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g2)"/>
+  <rect x="8" y="8" width="384" height="284" fill="none" stroke="#E5D9CA" stroke-width="2" rx="14"/>
+  <path d="M60 44 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#B98F82" opacity="0.5"/>
+  <circle cx="340" cy="52" r="3" fill="#B98F82" opacity="0.4"/>
+  <!-- icon: open book -->
+  <g transform="translate(150,60)">
+    <path d="M0 10 Q25 2 50 10 L50 60 Q25 52 0 60 Z" fill="#FFFDF8" stroke="#B98F82" stroke-width="2"/>
+    <path d="M50 10 Q75 2 100 10 L100 60 Q75 52 50 60 Z" fill="#FFFDF8" stroke="#B98F82" stroke-width="2"/>
+    <path d="M50 10 L50 60" stroke="#B98F82" stroke-width="1.5"/>
+    <path d="M10 22 L42 20" stroke="#E5D9CA" stroke-width="1.3"/>
+    <path d="M10 32 L42 30" stroke="#E5D9CA" stroke-width="1.3"/>
+    <path d="M10 42 L40 41" stroke="#E5D9CA" stroke-width="1.3"/>
+    <path d="M58 22 L90 20" stroke="#E5D9CA" stroke-width="1.3"/>
+    <path d="M58 32 L90 30" stroke="#E5D9CA" stroke-width="1.3"/>
+    <path d="M58 42 L88 41" stroke="#E5D9CA" stroke-width="1.3"/>
+    <!-- cross small -->
+    <path d="M75 -2 L75 10 M71 4 L79 4" stroke="#B98F82" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="200" y="190" text-anchor="middle" font-family="'Shippori Mincho','Noto Serif JP',serif" font-size="26" fill="#5A4A3F" font-weight="500">Prayer App</text>
+  <text x="200" y="222" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="13" fill="#8B6F5E">毎日の聖書章と祈りを 習慣化する アプリ</text>
+  <text x="200" y="258" text-anchor="middle" font-family="'Cormorant Garamond',serif" font-size="13" font-style="italic" fill="#B98F82" letter-spacing="2">Daily Devotion</text>
+</svg>
