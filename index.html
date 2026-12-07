@@ -1288,6 +1288,25 @@ section {
     .voice-text { font-size: 14px; }
 }
 
+/* voice screenshots (2026-12-08) */
+.voice-shots{max-width:1100px;margin:64px auto 0}
+.vs-head{text-align:center;font-family:var(--font-serif);font-size:20px;color:var(--ink);letter-spacing:.08em}
+.vs-head span{display:block;font-family:var(--font-serif-en);font-style:italic;font-size:15px;color:var(--rose-600);letter-spacing:.2em;margin-bottom:4px}
+.vs-lead{text-align:center;font-size:13px;color:var(--ink-muted);margin:10px 0 28px}
+.vs-grid{columns:3;column-gap:18px}
+.vs-grid a{display:block;break-inside:avoid;margin-bottom:18px;border-radius:18px;overflow:hidden;background:#1c1c1e;box-shadow:0 10px 30px rgba(90,74,63,.14);transition:transform .3s}
+.vs-grid a:hover{transform:translateY(-4px)}
+.vs-grid img{display:block;width:100%;height:auto}
+@media (max-width:900px){.vs-grid{columns:2;column-gap:12px}.vs-grid a{margin-bottom:12px}}
+@media (max-width:560px){.vs-grid{columns:1}}
+
+.vs-wrap{position:relative;max-height:560px;overflow:hidden;transition:max-height .8s ease}
+.vs-wrap.open{max-height:6000px}
+.vs-fade{position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(180deg,rgba(250,230,224,0),var(--rose-100) 85%);pointer-events:none;transition:opacity .4s}
+.vs-wrap.open .vs-fade{opacity:0}
+.vs-more{display:block;margin:8px auto 0;padding:15px 38px;border-radius:999px;border:1px solid #b5626b;background:#b5626b;color:#fff;font-weight:600;font-size:15px;box-shadow:0 10px 24px -10px rgba(140,60,70,.5);letter-spacing:.08em;cursor:pointer;font-family:inherit}
+.vs-more:hover{background:#9c4d57}
+@media (max-width:560px){.vs-wrap{max-height:520px}}
 /* ================ Workflow ================ */
 .workflow {
     background: var(--cream-50);
@@ -2678,6 +2697,24 @@ footer .powered {
                 </div>
             </div>
         </div>
+        <div class="voice-shots reveal">
+            <div class="vs-head"><span>Messages</span>一緒に働いた方からいただいたメッセージ</div>
+            <p class="vs-lead">LINE・社内チャットで実際にいただいた言葉です（お名前とアイコンは伏せています）。タップすると大きく開きます。</p>
+            <div class="vs-wrap" id="vsWrap">
+            <div class="vs-grid">
+                <a href="works/voices/voice_05.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_05.jpg" alt="いただいたメッセージ 5" loading="lazy"></a>
+                <a href="works/voices/voice_01.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_01.jpg" alt="いただいたメッセージ 1" loading="lazy"></a>
+                <a href="works/voices/voice_03.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_03.jpg" alt="いただいたメッセージ 3" loading="lazy"></a>
+                <a href="works/voices/voice_07.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_07.jpg" alt="いただいたメッセージ 7" loading="lazy"></a>
+                <a href="works/voices/voice_06.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_06.jpg" alt="いただいたメッセージ 6" loading="lazy"></a>
+                <a href="works/voices/voice_02.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_02.jpg" alt="いただいたメッセージ 2" loading="lazy"></a>
+                <a href="works/voices/voice_04.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_04.jpg" alt="いただいたメッセージ 4" loading="lazy"></a>
+            </div>
+            <div class="vs-fade"></div>
+            </div>
+            <button type="button" class="vs-more" id="vsMore" aria-expanded="false">メッセージをもっと見る（全7件）</button>
+
+        </div>
         <p class="voice-note" style="text-align:center;margin-top:32px;font-size:11px;color:var(--ink-muted);letter-spacing:0.05em;">※ 守秘義務のため案件名は一部抽象化しています。出どころ: <a href="https://crowdworks.jp/public/employees/5648346/feedbacks" target="_blank" rel="noopener" style="color:var(--rose-600);text-decoration:underline;">CrowdWorks 評価一覧</a></p>
     </div>
 </section>
@@ -3133,5 +3170,6 @@ document.querySelectorAll('a[href$=".jpg"],a[href$=".jpeg"],a[href$=".png"],a[hr
  k.textContent=tx[0]||'';t.textContent=tx[1]||'';d.textContent=tx[2]||'';v.classList.add('on');document.body.style.overflow='hidden';requestAnimationFrame(()=>v.classList.add('show'))})});
 v.addEventListener('click',e=>{if(e.target===v||e.target.tagName==='BUTTON')close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&v.classList.contains('on'))close()});})();
 </script>
+<script>(()=>{const w=document.getElementById('vsWrap'),b=document.getElementById('vsMore');if(!w||!b)return;b.addEventListener('click',()=>{const o=w.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'閉じる':'メッセージをもっと見る（全7件）';if(!o)w.scrollIntoView({behavior:'smooth',block:'start'})})})();</script>
 </body>
 </html>
