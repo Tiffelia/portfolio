@@ -2341,83 +2341,7 @@ footer .powered {
 <!-- SNS-END -->
 
 <!-- =========== APPS DEMO (自作アプリ・作例動画) =========== -->
-<section class="apps-demo" id="apps">
-    <div class="container">
-        <div class="sec-head reveal">
-            <div class="sec-eyebrow">Apps Demo</div>
-            <h2 class="sec-title">現場で使う<em>自作アプリ</em></h2>
-            <div class="sec-script-sub script">In-House Tools</div>
-            <p class="sec-lead">業務を支える自作ツールの作例です。動画は架空のデモデータを使用しております。</p>
-        </div>
-        <div class="apps-grid reveal-stagger">
-            <div class="apps-card">
-                <div class="apps-video-wrap" data-tap-play>
-                    <span class="apps-builder nishi">Nishi 製</span>
-                    <video src="assets/apps/app1.mp4" poster="assets/apps/app1_poster.jpg" muted loop playsinline preload="metadata" controls></video>
-                    <div class="apps-play-overlay"></div>
-                </div>
-                <div class="apps-body">
-                    <div class="apps-no">App.01</div>
-                    <div class="apps-title">CW 案件管理ダッシュボード</div>
-                    <div class="apps-desc">案件の一覧・応募ステータス・返信先を 1画面で把握。応募の取りこぼしを無くすためのツール。</div>
-                    <span class="apps-demo-tag">作例(デモ用データ)</span>
-                </div>
-            </div>
-            <div class="apps-card">
-                <div class="apps-video-wrap" data-tap-play>
-                    <span class="apps-builder nishi">Nishi 製</span>
-                    <video src="assets/apps/app2.mp4" poster="assets/apps/app2_poster.jpg" muted loop playsinline preload="metadata" controls></video>
-                    <div class="apps-play-overlay"></div>
-                </div>
-                <div class="apps-body">
-                    <div class="apps-no">App.02</div>
-                    <div class="apps-title">Prayer Planner (祈祷プラン)</div>
-                    <div class="apps-desc">毎日の祈祷をリスト化。進捗と履歴を可視化し、継続の習慣を作るツール。</div>
-                    <span class="apps-demo-tag">作例(デモ用データ)</span>
-                </div>
-            </div>
-            <div class="apps-card">
-                <div class="apps-video-wrap" data-tap-play>
-                    <span class="apps-builder nishi">Nishi 製</span>
-                    <video src="assets/apps/app3.mp4" poster="assets/apps/app3_poster.jpg" muted loop playsinline preload="metadata" controls></video>
-                    <div class="apps-play-overlay"></div>
-                </div>
-                <div class="apps-body">
-                    <div class="apps-no">App.03</div>
-                    <div class="apps-title">Journal (日々の記録)</div>
-                    <div class="apps-desc">日々の業務ログ・気づき・改善を 1箇所に集約。振り返りと共有を短時間で回す。</div>
-                    <span class="apps-demo-tag">作例(デモ用データ)</span>
-                </div>
-            </div>
-            <div class="apps-card">
-                <div class="apps-video-wrap" data-tap-play>
-                    <span class="apps-builder luna">Luna 製</span>
-                    <video src="assets/apps/app4.mp4" poster="assets/apps/app4_poster.jpg" muted loop playsinline preload="metadata" controls></video>
-                    <div class="apps-play-overlay"></div>
-                </div>
-                <div class="apps-body">
-                    <div class="apps-no">App.04</div>
-                    <div class="apps-title">経理ダッシュボード (個人事業主月次)</div>
-                    <div class="apps-desc">月次の取引取込+4分類+勘定科目分類+按分まで全自動。青色申告の準備を無人化するツール。</div>
-                    <span class="apps-demo-tag">作例(デモ用データ)</span>
-                </div>
-            </div>
-            <div class="apps-card">
-                <div class="apps-video-wrap" data-tap-play>
-                    <span class="apps-builder eden">Eden 製</span>
-                    <video src="assets/apps/app5.mp4" poster="assets/apps/app5_poster.jpg" muted loop playsinline preload="metadata" controls></video>
-                    <div class="apps-play-overlay"></div>
-                </div>
-                <div class="apps-body">
-                    <div class="apps-no">App.05</div>
-                    <div class="apps-title">Worship Songs 楽譜一覧</div>
-                    <div class="apps-desc">礼拝の賛美曲を一覧管理。楽譜・コード・歌詞を検索し、PDF で即取り出せるツール。</div>
-                    <span class="apps-demo-tag">作例(デモ用データ)</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+<!-- apps-demo 一時非公開 2026-12-08 (実データ映り込み・ダミー化して作り直し) -->
 
 <!-- =========== NUMBERS =========== -->
 <section class="numbers">
@@ -2633,8 +2557,7 @@ footer .powered {
     </div>
 </section>
 
-<!-- =========== VOICES — 2026-11-08 実在声 literal 復活 (CrowdWorks 評価 scrape 済) =========
-     ソース: /Users/hatsumiteruya/nishi-agent/output/research/cw_tiffany_main_evaluations.json
+<!-- =========== VOICES — 2026-11-08 実在声 literal 復活 (評価一覧より) =========
      方針: コメント本文 15字以上の literal 3件を掲載 (嘘ゼロ・凛2号指示遵守) -->
 <section class="voices" id="voices">
     <div class="container">
@@ -3102,5 +3025,25 @@ if (contactForm) {
 }
 </script>
 
+<!-- 画像ビューア (2026-12-08 Tiffany「上に配置されるとダサい もっと見せ方を工夫しろ」) -->
+<style>
+#pv{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(43,33,28,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .25s ease}
+#pv.on{display:flex}#pv.show{opacity:1}
+#pv figure{margin:0;max-width:min(1100px,100%);background:#FBF7F3;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35);transform:translateY(12px) scale(.98);transition:transform .3s ease}
+#pv.show figure{transform:none}
+#pv img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain;background:#F3EDE6}
+#pv figcaption{padding:16px 22px 20px;color:#5A4A3F;line-height:1.6}
+#pv .k{font-size:11px;letter-spacing:.14em;color:#B08D74}#pv .t{font-size:16px;margin-top:4px}#pv .d{font-size:13px;color:#8B6F5E;margin-top:6px}
+#pv button{position:absolute;top:16px;right:18px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#5A4A3F;font-size:22px;cursor:pointer}
+</style>
+<div id="pv" role="dialog" aria-modal="true"><button aria-label="閉じる">×</button><figure><img alt=""><figcaption><div class="k"></div><div class="t"></div><div class="d"></div></figcaption></figure></div>
+<script>
+(()=>{const v=document.getElementById('pv'),im=v.querySelector('img'),[k,t,d]=v.querySelectorAll('figcaption div');
+const close=()=>{v.classList.remove('show');setTimeout(()=>{v.classList.remove('on');document.body.style.overflow=''},250)};
+document.querySelectorAll('a[href$=".jpg"],a[href$=".jpeg"],a[href$=".png"],a[href$=".webp"]').forEach(a=>{a.addEventListener('click',e=>{
+ e.preventDefault();const tx=[...a.querySelectorAll('div div')].map(x=>x.textContent);im.src=a.getAttribute('href');im.alt=(a.querySelector('img')||{}).alt||'';
+ k.textContent=tx[0]||'';t.textContent=tx[1]||'';d.textContent=tx[2]||'';v.classList.add('on');document.body.style.overflow='hidden';requestAnimationFrame(()=>v.classList.add('show'))})});
+v.addEventListener('click',e=>{if(e.target===v||e.target.tagName==='BUTTON')close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&v.classList.contains('on'))close()});})();
+</script>
 </body>
 </html>
