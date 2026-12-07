@@ -1307,6 +1307,9 @@ section {
 .vs-more{display:block;margin:8px auto 0;padding:15px 38px;border-radius:999px;border:1px solid #b5626b;background:#b5626b;color:#fff;font-weight:600;font-size:15px;box-shadow:0 10px 24px -10px rgba(140,60,70,.5);letter-spacing:.08em;cursor:pointer;font-family:inherit}
 .vs-more:hover{background:#9c4d57}
 @media (max-width:560px){.vs-wrap{max-height:520px}}
+.mh{display:none!important}
+.more-btn{display:block;margin:36px auto 0;padding:15px 38px;border-radius:999px;border:1px solid #b5626b;background:#fff;color:#9c4d57;font-weight:600;font-size:15px;letter-spacing:.06em;cursor:pointer;font-family:inherit;box-shadow:0 10px 24px -12px rgba(140,60,70,.4)}
+.more-btn:hover{background:#b5626b;color:#fff}
 /* ================ Workflow ================ */
 .workflow {
     background: var(--cream-50);
@@ -3171,5 +3174,11 @@ document.querySelectorAll('a[href$=".jpg"],a[href$=".jpeg"],a[href$=".png"],a[hr
 v.addEventListener('click',e=>{if(e.target===v||e.target.tagName==='BUTTON')close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&v.classList.contains('on'))close()});})();
 </script>
 <script>(()=>{const w=document.getElementById('vsWrap'),b=document.getElementById('vsMore');if(!w||!b)return;b.addEventListener('click',()=>{const o=w.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'閉じる':'メッセージをもっと見る（全7件）';if(!o)w.scrollIntoView({behavior:'smooth',block:'start'})})})();</script>
+<script>(()=>{const sel=['#works .works-grid','#design .container > div[style*="grid"]','#sns .container > div[style*="grid"]','#apps .apps-grid'];
+sel.forEach(q=>{const g=document.querySelector(q);if(!g)return;const items=[...g.children];if(items.length<=3)return;
+const rest=items.slice(3);rest.forEach(e=>e.classList.add('mh'));
+const b=document.createElement('button');b.type='button';b.className='more-btn';const lab='もっと見る（ほか'+rest.length+'件）';b.textContent=lab;b.setAttribute('aria-expanded','false');
+b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')!=='true';rest.forEach(e=>e.classList.toggle('mh',!open));b.setAttribute('aria-expanded',open);b.textContent=open?'閉じる':lab;if(!open)g.scrollIntoView({behavior:'smooth',block:'start'})});
+g.after(b)})})();</script>
 </body>
 </html>
