@@ -1288,34 +1288,6 @@ section {
     .voice-text { font-size: 14px; }
 }
 
-/* voice screenshots (2026-12-08) */
-.voice-shots{max-width:1100px;margin:64px auto 0}
-.vs-head{text-align:center;font-family:var(--font-serif);font-size:20px;color:var(--ink);letter-spacing:.08em}
-.vs-head span{display:block;font-family:var(--font-serif-en);font-style:italic;font-size:15px;color:var(--rose-600);letter-spacing:.2em;margin-bottom:4px}
-.vs-lead{text-align:center;font-size:13px;color:var(--ink-muted);margin:10px 0 28px}
-.vs-grid{columns:3;column-gap:18px}
-.vs-grid a{display:block;break-inside:avoid;margin-bottom:18px;border-radius:18px;overflow:hidden;background:#1c1c1e;box-shadow:0 10px 30px rgba(90,74,63,.14);transition:transform .3s}
-.vs-grid a:hover{transform:translateY(-4px)}
-.vs-grid img{display:block;width:100%;height:auto}
-@media (max-width:900px){.vs-grid{columns:2;column-gap:12px}.vs-grid a{margin-bottom:12px}}
-@media (max-width:560px){.vs-grid{columns:1}}
-
-.vs-wrap{position:relative;max-height:560px;overflow:hidden;transition:max-height .8s ease}
-.vs-wrap.open{max-height:6000px}
-.vs-fade{position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(180deg,rgba(250,230,224,0),var(--rose-100) 85%);pointer-events:none;transition:opacity .4s}
-.vs-wrap.open .vs-fade{opacity:0}
-.vs-more{display:block;margin:8px auto 0;padding:15px 38px;border-radius:999px;border:1px solid #b5626b;background:#b5626b;color:#fff;font-weight:600;font-size:15px;box-shadow:0 10px 24px -10px rgba(140,60,70,.5);letter-spacing:.08em;cursor:pointer;font-family:inherit}
-.vs-more:hover{background:#9c4d57}
-@media (max-width:560px){.vs-wrap{max-height:520px}}
-.mh{display:none!important}
-.more-btn{display:block;margin:36px auto 0;padding:15px 38px;border-radius:999px;border:1px solid #b5626b;background:#fff;color:#9c4d57;font-weight:600;font-size:15px;letter-spacing:.06em;cursor:pointer;font-family:inherit;box-shadow:0 10px 24px -12px rgba(140,60,70,.4)}
-.more-btn:hover{background:#b5626b;color:#fff}
-.media-card{display:flex;flex-direction:column;gap:6px;padding:26px 26px 22px;background:#fff;border-radius:18px;text-decoration:none;color:inherit;box-shadow:0 10px 30px rgba(90,74,63,.10);border:1px solid var(--cream-200);transition:transform .3s,box-shadow .3s}
-.media-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(90,74,63,.16)}
-.mc-k{font-family:var(--font-serif-en);font-style:italic;font-size:15px;letter-spacing:.16em;color:#B08D74}
-.mc-t{font-family:var(--font-serif);font-size:20px;color:var(--ink)}
-.mc-d{font-size:13px;line-height:1.8;color:#8B6F5E;flex:1}
-.mc-go{margin-top:8px;font-size:13px;font-weight:700;color:#9c4d57}
 /* ================ Workflow ================ */
 .workflow {
     background: var(--cream-50);
@@ -2325,10 +2297,6 @@ footer .powered {
             <p class="sec-lead">実際の募集内容をもとに、架空の依頼主で制作した見本です。タップすると実物が開きます。</p>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;">
-            <a href="works/lp_strawberry/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/lp_strawberry_thumb.jpg" alt="カフェのいちごフェア特設LP" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LP / Responsive</div><div style="font-size:16px;margin-top:6px;">カフェのいちごフェア特設LP</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">PC・スマホ対応/メニューの詳細表示・残り食数・予約カレンダーの動き付き。下のいちごフェアバナーと同じ架空カフェでそろえた見本</div></div>
-            </a>
             <a href="works/lp/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
                 <img src="works/lp_thumb.png" alt="ピラティススタジオの体験予約LP" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;">
                 <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LP / Responsive</div><div style="font-size:16px;margin-top:6px;">ピラティススタジオ体験予約LP</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">PC・タブレット・スマホ対応/スクロールの動き付き</div></div>
@@ -2336,6 +2304,10 @@ footer .powered {
             <a href="works/lp_recruit/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
                 <img src="works/lp_recruit_thumb.png" alt="建設会社の採用LP" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;">
                 <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LP / Responsive</div><div style="font-size:16px;margin-top:6px;">建設会社の採用LP</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">PC・タブレット・スマホ対応/数字・職種タブ・先輩の声の動き付き</div></div>
+            </a>
+            <a href="works/lp_shisha/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
+                <img src="works/lp_shisha_thumb.png" alt="シーシャカフェ×焚き火Barの店舗LP" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;">
+                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LP / Responsive</div><div style="font-size:16px;margin-top:6px;">シーシャカフェ×焚き火Barの店舗LP</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">PC・タブレット・スマホ対応/昼と夜の切りかえ・メニューのタブ・煙と火の粉の動き付き</div></div>
             </a>
             <a href="works/banner/banner_animated.html" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
                 <img src="works/banner/banner_winter_skincare_v3_1200x630.png" alt="冬の保湿スキンケア特集バナー" loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;">
@@ -2355,14 +2327,6 @@ footer .powered {
             <p class="sec-lead">X記事のカバーや有料記事の表紙など、日々の発信で実際に使っている画像です。タップすると大きく開きます。</p>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;">
-            <a href="works/sns/20261208_banner_strawberry_fair_a.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/sns/20261208_banner_strawberry_fair_a.jpg" alt="いちごフェア Webバナー A（架空のカフェ）" loading="lazy" style="width:100%;aspect-ratio:1200/628;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">Web広告・SNS告知バナー / 1200×628</div><div style="font-size:16px;margin-top:6px;">いちごフェア Webバナー A（架空のカフェ）</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">実在の人気いちごフェアバナーの構成を分析して制作。スイーツで見出しを囲み、明朝×筆記体と金の差し色で上品にまとめた</div></div>
-            </a>
-            <a href="works/sns/20261208_banner_strawberry_fair_b.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/sns/20261208_banner_strawberry_fair_b.jpg" alt="いちごフェア Webバナー B（架空のカフェ）" loading="lazy" style="width:100%;aspect-ratio:1200/628;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">Web広告・SNS告知バナー / 1200×628</div><div style="font-size:16px;margin-top:6px;">いちごフェア Webバナー B（架空のカフェ）</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">同じフェアの別案。スイーツを横一列に並べて食欲に寄せ、スマホの小さい表示でも日付が読めるよう大きく配置</div></div>
-            </a>
             <a href="works/sns/20261205_paid_article_cover_followup_patrol.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
                 <img src="works/sns/20261205_paid_article_cover_followup_patrol.jpg" alt="有料記事の表紙「返事待ちを忘れない。止まった案件をAI秘書が1日2回見回る」" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;">
                 <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">有料記事（Brain）の表紙 / 1280×670</div><div style="font-size:16px;margin-top:6px;">有料記事の表紙「返事待ちを忘れない。止まった案件をAI秘書が1日2回見回る」</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">書類と付せんを虫めがねで見回る構図で内容がひと目で分かる・白×ゴールドで題名を3段に詰めて一覧でも読める</div></div>
@@ -2380,86 +2344,6 @@ footer .powered {
 </section>
 <!-- SNS-END -->
 
-<!-- =========== CHARACTER / LINE (2026-12-08) =========== -->
-<section class="works" id="logo">
-    <div class="container">
-        <div class="sec-head reveal">
-            <div class="sec-eyebrow">Logo &amp; SNS Icon</div>
-            <h2 class="sec-title">ロゴ・<em>SNSアイコン</em></h2>
-            <div class="sec-script-sub script">Brand Identity</div>
-            <p class="sec-lead">架空のお店で制作したロゴとSNSアイコンの見本です。お店の名前や商品から形を考え、40pxの小さなアイコンでも形が分かるかまで確認しています。</p>
-        </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;">
-            <a href="works/logo/logo_rosiere.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/logo/logo_rosiere.jpg" alt="いちごカフェのロゴ・SNSアイコン" loading="lazy" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">Logo / SNS Icon</div><div style="font-size:16px;margin-top:6px;">いちごカフェのロゴ・アイコン</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">いちごとバラを1本の線で。ブランド色地の白抜きアイコン付き</div></div>
-            </a>
-            <a href="works/logo/logo_sowa.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/logo/logo_sowa.jpg" alt="ピラティススタジオのロゴ・SNSアイコン" loading="lazy" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">Logo / SNS Icon</div><div style="font-size:16px;margin-top:6px;">ピラティススタジオのロゴ・アイコン</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">頭文字のsを、ゆったり体を伸ばす形に。太い塗りで遠くからも目立つ</div></div>
-            </a>
-            <a href="works/logo/logo_kecone.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/logo/logo_kecone.jpg" alt="スキンケアブランドのロゴ・SNSアイコン" loading="lazy" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">Logo / SNS Icon</div><div style="font-size:16px;margin-top:6px;">スキンケアブランドのロゴ・アイコン</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">頭文字のKと葉っぱを合わせた、このブランドだけの形</div></div>
-            </a>
-        </div>
-    </div>
-</section>
-
-<section class="works" id="chara">
-    <div class="container">
-        <div class="sec-head reveal">
-            <div class="sec-eyebrow">Character Design</div>
-            <h2 class="sec-title">キャラクター・<em>LINEスタンプ</em></h2>
-            <div class="sec-script-sub script">Stickers &amp; Emoji</div>
-            <p class="sec-lead">オリジナルキャラクターで制作したLINEスタンプ・LINE絵文字です。キャラ設定から24種の表情・言葉選び、申請用データの書き出しまで一貫して対応しています。</p>
-        </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;">
-            <a href="https://store.line.me/stickershop/product/38397755/ja" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/sticker_hitsuji.jpg" alt="ゆるひつじのお正月 ていねい" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:#06c755;padding:3px 10px;border-radius:999px;margin-bottom:8px;">LINE STOREで販売中 ↗</div><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINEスタンプ / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるひつじのお正月 ていねい</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">あけおめから「了解です」まで、大人がそのまま使える丁寧語の年末年始スタンプ</div></div>
-            </a>
-            <a href="works/chara/emoji_shiba.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_shiba.jpg" alt="ゆるまる豆しばの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるまる豆しばの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">ありがとう・OK・おつかれ・ごめんね、に使える毎日の24個</div></div>
-            </a>
-            <a href="works/chara/emoji_usagi.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_usagi.jpg" alt="ゆるもちうさぎの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるもちうさぎの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">お辞儀・了解・お詫びなど、仕事の連絡にもそえやすい24個</div></div>
-            </a>
-            <a href="works/chara/emoji_neko.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_neko.jpg" alt="ゆるまるねこの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるまるねこの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">文の最後にそえるだけで気持ちが伝わる、まるい白ねこ</div></div>
-            </a>
-            <a href="works/chara/emoji_kuma.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_kuma.jpg" alt="ゆるまるくまの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるまるくまの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">おにぎりみたいにまるい、ゆるいくま</div></div>
-            </a>
-            <a href="works/chara/emoji_hamu.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_hamu.jpg" alt="ゆるハムの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるハムの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">まるいハムスターの手描き絵文字</div></div>
-            </a>
-            <a href="works/chara/emoji_enaga.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_enaga.jpg" alt="ゆるシマエナガの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるシマエナガの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">まるいシマエナガの手描き絵文字</div></div>
-            </a>
-            <a href="works/chara/emoji_pome.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_pome.jpg" alt="ゆるポメの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるポメの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">まるいポメラニアンの手描き絵文字</div></div>
-            </a>
-            <a href="works/chara/emoji_ahiru.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_ahiru.jpg" alt="ゆるまるアヒルの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるまるアヒルの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">まるい黄色アヒルの手描き絵文字</div></div>
-            </a>
-            <a href="works/chara/emoji_azarashi.jpg" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(90,74,63,.10);">
-                <img src="works/chara/emoji_azarashi.jpg" alt="ゆるまるあざらしの毎日絵文字" loading="lazy" style="width:100%;aspect-ratio:1200/750;object-fit:cover;display:block;">
-                <div style="padding:18px 20px;"><div style="font-size:12px;letter-spacing:.12em;color:#B08D74;">LINE絵文字 / 24種</div><div style="font-size:16px;margin-top:6px;">ゆるまるあざらしの毎日絵文字</div><div style="font-size:13px;color:#8B6F5E;margin-top:6px;">おもちみたいにまるい白いあざらしの赤ちゃん</div></div>
-            </a>
-        </div>
-        <p style="text-align:center;margin-top:28px;"><a href="https://store.line.me/emojishop/author/12837863/ja" target="_blank" rel="noopener" style="display:inline-block;padding:14px 32px;border-radius:999px;background:#06c755;color:#fff;font-weight:700;font-size:14px;letter-spacing:.06em;text-decoration:none;box-shadow:0 10px 24px -12px rgba(6,120,60,.6);">LINE STOREで販売中のスタンプを見る ↗</a></p>
-    </div>
-</section>
-
 <!-- =========== APPS DEMO (自作アプリ・作例動画) =========== -->
 <section class="apps-demo" id="apps">
     <div class="container">
@@ -2467,71 +2351,71 @@ footer .powered {
             <div class="sec-eyebrow">Apps Demo</div>
             <h2 class="sec-title">現場で使う<em>自作アプリ</em></h2>
             <div class="sec-script-sub script">In-House Tools</div>
-            <p class="sec-lead">業務を支える自作ツールの作例です。動画では、実際の操作の流れを字幕つきで紹介しています。データはすべて架空のデモ用です。</p>
+            <p class="sec-lead">業務を支える自作ツールの作例です。動画は架空のデモデータを使用しております。</p>
         </div>
         <div class="apps-grid reveal-stagger">
             <div class="apps-card">
                 <div class="apps-video-wrap" data-tap-play>
                     <span class="apps-builder nishi">Nishi 製</span>
-                    <video src="assets/apps/app1_v2.mp4" poster="assets/apps/app1_v2_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <video src="assets/apps/app1.mp4" poster="assets/apps/app1_poster.jpg" muted loop playsinline preload="metadata" controls></video>
                     <div class="apps-play-overlay"></div>
                 </div>
                 <div class="apps-body">
                     <div class="apps-no">App.01</div>
-                    <div class="apps-title">案件管理ボード</div>
-                    <div class="apps-desc">登録→応募文の下書き→返信待ち→受注までを1画面で。返信が3日止まった案件は赤く知らせ、取りこぼしをなくします。</div>
+                    <div class="apps-title">CW 案件管理ダッシュボード</div>
+                    <div class="apps-desc">案件の一覧・応募ステータス・返信先を 1画面で把握。応募の取りこぼしを無くすためのツール。</div>
                     <span class="apps-demo-tag">作例(デモ用データ)</span>
                 </div>
             </div>
             <div class="apps-card">
                 <div class="apps-video-wrap" data-tap-play>
                     <span class="apps-builder nishi">Nishi 製</span>
-                    <video src="assets/apps/app2_v2.mp4" poster="assets/apps/app2_v2_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <video src="assets/apps/app2.mp4" poster="assets/apps/app2_poster.jpg" muted loop playsinline preload="metadata" controls></video>
                     <div class="apps-play-overlay"></div>
                 </div>
                 <div class="apps-body">
                     <div class="apps-no">App.02</div>
-                    <div class="apps-title">祈りのノート</div>
-                    <div class="apps-desc">今日読む聖書の箇所・祈りのリスト・ふり返りを1画面に。回数と連続日数が自動で増え、続ける習慣を作ります。</div>
+                    <div class="apps-title">Prayer Planner (祈祷プラン)</div>
+                    <div class="apps-desc">毎日の祈祷をリスト化。進捗と履歴を可視化し、継続の習慣を作るツール。</div>
                     <span class="apps-demo-tag">作例(デモ用データ)</span>
                 </div>
             </div>
             <div class="apps-card">
                 <div class="apps-video-wrap" data-tap-play>
                     <span class="apps-builder nishi">Nishi 製</span>
-                    <video src="assets/apps/app3_v2.mp4" poster="assets/apps/app3_v2_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <video src="assets/apps/app3.mp4" poster="assets/apps/app3_poster.jpg" muted loop playsinline preload="metadata" controls></video>
                     <div class="apps-play-overlay"></div>
                 </div>
                 <div class="apps-body">
                     <div class="apps-no">App.03</div>
-                    <div class="apps-title">日々の記録</div>
-                    <div class="apps-desc">習慣チェック・今の気持ち・感謝の3つを10秒で記録。週末はふり返りのまとめを自動で作ります。</div>
+                    <div class="apps-title">Journal (日々の記録)</div>
+                    <div class="apps-desc">日々の業務ログ・気づき・改善を 1箇所に集約。振り返りと共有を短時間で回す。</div>
                     <span class="apps-demo-tag">作例(デモ用データ)</span>
                 </div>
             </div>
             <div class="apps-card">
                 <div class="apps-video-wrap" data-tap-play>
                     <span class="apps-builder luna">Luna 製</span>
-                    <video src="assets/apps/app4_v2.mp4" poster="assets/apps/app4_v2_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <video src="assets/apps/app4.mp4" poster="assets/apps/app4_poster.jpg" muted loop playsinline preload="metadata" controls></video>
                     <div class="apps-play-overlay"></div>
                 </div>
                 <div class="apps-body">
                     <div class="apps-no">App.04</div>
-                    <div class="apps-title">経理ダッシュボード</div>
-                    <div class="apps-desc">明細を入れるだけで、勘定科目と「事業・按分・私用」を自動で仕分け。月末は申告用の帳簿を書き出せます。</div>
+                    <div class="apps-title">経理ダッシュボード (個人事業主月次)</div>
+                    <div class="apps-desc">月次の取引取込+4分類+勘定科目分類+按分まで全自動。青色申告の準備を無人化するツール。</div>
                     <span class="apps-demo-tag">作例(デモ用データ)</span>
                 </div>
             </div>
             <div class="apps-card">
                 <div class="apps-video-wrap" data-tap-play>
                     <span class="apps-builder eden">Eden 製</span>
-                    <video src="assets/apps/app5_v2.mp4" poster="assets/apps/app5_v2_poster.jpg" muted loop playsinline preload="metadata" controls></video>
+                    <video src="assets/apps/app5.mp4" poster="assets/apps/app5_poster.jpg" muted loop playsinline preload="metadata" controls></video>
                     <div class="apps-play-overlay"></div>
                 </div>
                 <div class="apps-body">
                     <div class="apps-no">App.05</div>
-                    <div class="apps-title">楽譜ライブラリ</div>
-                    <div class="apps-desc">曲を探す・キーを変える（コードも自動で書き換え）・楽譜PDF・当日のセット作りまで1画面で。</div>
+                    <div class="apps-title">Worship Songs 楽譜一覧</div>
+                    <div class="apps-desc">礼拝の賛美曲を一覧管理。楽譜・コード・歌詞を検索し、PDF で即取り出せるツール。</div>
                     <span class="apps-demo-tag">作例(デモ用データ)</span>
                 </div>
             </div>
@@ -2688,23 +2572,6 @@ footer .powered {
     </div>
 </section>
 
-<!-- =========== MEDIA (2026-12-08) =========== -->
-<section class="works" id="media">
-    <div class="container">
-        <div class="sec-head reveal">
-            <div class="sec-eyebrow">Media</div>
-            <h2 class="sec-title">発信・<em>コンテンツ販売</em></h2>
-            <div class="sec-script-sub script">Writing &amp; Content</div>
-            <p class="sec-lead">AIを使った働き方の発信と、ノウハウ記事の販売も自分で運営しています。</p>
-        </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;max-width:1000px;margin:0 auto;">
-            <a href="https://x.com/Luna_aihisho" target="_blank" rel="noopener" class="media-card"><span class="mc-k">X</span><span class="mc-t">ゆるる</span><span class="mc-d">AI×クラウドワークスで働く日々と、AIに任せている作業の裏側を発信</span><span class="mc-go">Xで見る ↗</span></a>
-            <a href="https://note.com/jeremias2911" target="_blank" rel="noopener" class="media-card"><span class="mc-k">note</span><span class="mc-t">AIエージェント活用の記事</span><span class="mc-d">AIに日々の業務を任せる具体的な手順を、無料・有料の記事で公開</span><span class="mc-go">noteで読む ↗</span></a>
-            <a href="https://brain-market.com/u/tiffelia" target="_blank" rel="noopener" class="media-card"><span class="mc-k">Brain</span><span class="mc-t">ノウハウ記事の販売</span><span class="mc-d">請求書のリマインド・案件の見回りなど、AIエージェントの作り方を1本ずつ販売</span><span class="mc-go">Brainで見る ↗</span></a>
-        </div>
-    </div>
-</section>
-
 <!-- =========== SKILLS =========== -->
 <section class="skills" id="skills">
     <div class="container">
@@ -2770,7 +2637,8 @@ footer .powered {
     </div>
 </section>
 
-<!-- =========== VOICES — 2026-11-08 実在声 literal 復活 (評価一覧より) =========
+<!-- =========== VOICES — 2026-11-08 実在声 literal 復活 (CrowdWorks 評価 scrape 済) =========
+     ソース: /Users/hatsumiteruya/nishi-agent/output/research/cw_tiffany_main_evaluations.json
      方針: コメント本文 15字以上の literal 3件を掲載 (嘘ゼロ・凛2号指示遵守) -->
 <section class="voices" id="voices">
     <div class="container">
@@ -2802,24 +2670,6 @@ footer .powered {
                     2024年12月・ CrowdWorks 評価 ★5.0
                 </div>
             </div>
-        </div>
-        <div class="voice-shots reveal">
-            <div class="vs-head"><span>Messages</span>一緒に働いた方からいただいたメッセージ</div>
-            <p class="vs-lead">LINE・社内チャットで実際にいただいた言葉です（お名前とアイコンは伏せています）。タップすると大きく開きます。</p>
-            <div class="vs-wrap" id="vsWrap">
-            <div class="vs-grid">
-                <a href="works/voices/voice_05.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_05.jpg" alt="いただいたメッセージ 5" loading="lazy"></a>
-                <a href="works/voices/voice_01.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_01.jpg" alt="いただいたメッセージ 1" loading="lazy"></a>
-                <a href="works/voices/voice_03.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_03.jpg" alt="いただいたメッセージ 3" loading="lazy"></a>
-                <a href="works/voices/voice_07.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_07.jpg" alt="いただいたメッセージ 7" loading="lazy"></a>
-                <a href="works/voices/voice_06.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_06.jpg" alt="いただいたメッセージ 6" loading="lazy"></a>
-                <a href="works/voices/voice_02.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_02.jpg" alt="いただいたメッセージ 2" loading="lazy"></a>
-                <a href="works/voices/voice_04.jpg" target="_blank" rel="noopener"><img src="works/voices/voice_04.jpg" alt="いただいたメッセージ 4" loading="lazy"></a>
-            </div>
-            <div class="vs-fade"></div>
-            </div>
-            <button type="button" class="vs-more" id="vsMore" aria-expanded="false">メッセージをもっと見る（全7件）</button>
-
         </div>
         <p class="voice-note" style="text-align:center;margin-top:32px;font-size:11px;color:var(--ink-muted);letter-spacing:0.05em;">※ 守秘義務のため案件名は一部抽象化しています。出どころ: <a href="https://crowdworks.jp/public/employees/5648346/feedbacks" target="_blank" rel="noopener" style="color:var(--rose-600);text-decoration:underline;">CrowdWorks 評価一覧</a></p>
     </div>
@@ -3256,32 +3106,5 @@ if (contactForm) {
 }
 </script>
 
-<!-- 画像ビューア (2026-12-08 Tiffany「上に配置されるとダサい もっと見せ方を工夫しろ」) -->
-<style>
-#pv{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(43,33,28,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .25s ease}
-#pv.on{display:flex}#pv.show{opacity:1}
-#pv figure{margin:0;max-width:min(1100px,100%);background:#FBF7F3;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35);transform:translateY(12px) scale(.98);transition:transform .3s ease}
-#pv.show figure{transform:none}
-#pv img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain;background:#F3EDE6}
-#pv figcaption{padding:16px 22px 20px;color:#5A4A3F;line-height:1.6}
-#pv .k{font-size:11px;letter-spacing:.14em;color:#B08D74}#pv .t{font-size:16px;margin-top:4px}#pv .d{font-size:13px;color:#8B6F5E;margin-top:6px}
-#pv button{position:absolute;top:16px;right:18px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#5A4A3F;font-size:22px;cursor:pointer}
-</style>
-<div id="pv" role="dialog" aria-modal="true"><button aria-label="閉じる">×</button><figure><img alt=""><figcaption><div class="k"></div><div class="t"></div><div class="d"></div></figcaption></figure></div>
-<script>
-(()=>{const v=document.getElementById('pv'),im=v.querySelector('img'),[k,t,d]=v.querySelectorAll('figcaption div');
-const close=()=>{v.classList.remove('show');setTimeout(()=>{v.classList.remove('on');document.body.style.overflow=''},250)};
-document.querySelectorAll('a[href$=".jpg"],a[href$=".jpeg"],a[href$=".png"],a[href$=".webp"]').forEach(a=>{a.addEventListener('click',e=>{
- e.preventDefault();const tx=[...a.querySelectorAll('div div')].map(x=>x.textContent);im.src=a.getAttribute('href');im.alt=(a.querySelector('img')||{}).alt||'';
- k.textContent=tx[0]||'';t.textContent=tx[1]||'';d.textContent=tx[2]||'';v.classList.add('on');document.body.style.overflow='hidden';requestAnimationFrame(()=>v.classList.add('show'))})});
-v.addEventListener('click',e=>{if(e.target===v||e.target.tagName==='BUTTON')close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&v.classList.contains('on'))close()});})();
-</script>
-<script>(()=>{const w=document.getElementById('vsWrap'),b=document.getElementById('vsMore');if(!w||!b)return;b.addEventListener('click',()=>{const o=w.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'閉じる':'メッセージをもっと見る（全7件）';if(!o)w.scrollIntoView({behavior:'smooth',block:'start'})})})();</script>
-<script>(()=>{const sel=['#works .works-grid','#design .container > div[style*="grid"]','#sns .container > div[style*="grid"]','#chara .container > div[style*="grid"]','#apps .apps-grid'];
-sel.forEach(q=>{const g=document.querySelector(q);if(!g)return;const items=[...g.children];if(items.length<=3)return;
-const rest=items.slice(3);rest.forEach(e=>e.classList.add('mh'));
-const b=document.createElement('button');b.type='button';b.className='more-btn';const lab='もっと見る（ほか'+rest.length+'件）';b.textContent=lab;b.setAttribute('aria-expanded','false');
-b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')!=='true';rest.forEach(e=>e.classList.toggle('mh',!open));b.setAttribute('aria-expanded',open);b.textContent=open?'閉じる':lab;if(!open)g.scrollIntoView({behavior:'smooth',block:'start'})});
-g.after(b)})})();</script>
 </body>
 </html>

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>榾火（HODABI）｜昼はシーシャカフェ、夜は焚き火Bar</title>
+<meta name="description" content="昼はシーシャカフェ、夜は焚き火Bar。木と火のぬくもりの中で、時間を忘れる一席を。（制作例・架空の店舗）">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" aria-hidden="true"><div class="loader-in"><span class="flame"></span><span class="loader-logo">榾火</span></div></div>
+
+<header class="hd" id="top">
+  <a class="hd-logo" href="#top" aria-label="榾火（HODABI）トップへ"><span class="hd-logo-ja">榾火</span><span class="hd-logo-en">HODABI</span></a>
+  <nav class="hd-nav" aria-label="ページ内">
+    <a href="#concept">コンセプト</a><a href="#faces">昼と夜</a><a href="#menu">メニュー</a><a href="#first">はじめての方へ</a><a href="#info">店舗情報</a>
+  </nav>
+  <a class="hd-cta btn btn-ember" href="#reserve"><span>席を予約する</span></a>
+  <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="メニュー">
+    <a href="#concept"><em>Concept</em>コンセプト</a>
+    <a href="#faces"><em>Day &amp; Night</em>昼と夜</a>
+    <a href="#menu"><em>Menu</em>メニュー</a>
+    <a href="#first"><em>First visit</em>はじめての方へ</a>
+    <a href="#info"><em>Information</em>店舗情報</a>
+    <a href="#reserve" class="drawer-cta">席を予約する</a>
+  </nav>
+</div>
+
+<main>
+<!-- FV -->
+<section class="fv" aria-label="ファーストビュー">
+  <div class="fv-photo" data-parallax="0.18">
+    <picture>
+      <source media="(max-width: 767px)" srcset="img/hero_sp.jpg">
+      <img src="img/hero.jpg" alt="薪がはぜる焚き火のそばで、シーシャの煙がゆっくり立ちのぼる" width="1920" height="1280" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="fv-smoke" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="fv-body">
+    <p class="fv-label"><span>SHISHA CAFE</span><span class="dot"></span><span>TAKIBI BAR</span></p>
+    <h1 class="fv-ttl"><span class="ln">火をながめて、</span><span class="ln">けむりに、ほどける。</span></h1>
+    <p class="fv-lead">昼はシーシャカフェ、夜は焚き火Bar。<br>木と火のぬくもりの中で、時間を忘れる一席を。</p>
+    <div class="fv-btns">
+      <a class="btn btn-ember" href="#reserve"><span>席を予約する</span><i class="arw" aria-hidden="true"></i></a>
+      <a class="btn btn-line" href="#menu"><span>メニューを見る</span><i class="arw" aria-hidden="true"></i></a>
+    </div>
+  </div>
+  <dl class="fv-hours">
+    <div><dt><em>Day</em>シーシャカフェ</dt><dd>12:00〜17:00</dd></div>
+    <div><dt><em>Night</em>焚き火Bar</dt><dd>18:00〜24:00</dd></div>
+  </dl>
+  <a class="fv-scroll" href="#concept" aria-label="下へ"><span>Scroll</span></a>
+</section>
+
+<!-- CONCEPT -->
+<section class="concept sec" id="concept">
+  <p class="giant" aria-hidden="true" data-parallax="-0.08">Slow fire, soft smoke.</p>
+  <div class="wrap concept-grid">
+    <div class="concept-tx">
+      <p class="eyebrow reveal"><em>Concept</em>コンセプト</p>
+      <h2 class="h2 reveal">ここでは、<br>急がなくていい。</h2>
+      <div class="concept-body reveal">
+        <p>ぱちぱちと薪がはぜる音。ゆっくりと形を変えていく、白いけむり。木のカウンターに手を置くと、少しだけあたたかい。</p>
+        <p>榾火（ほだび）は、囲炉裏や焚き火にくべる太い薪のこと。強く燃えあがるのではなく、長く、静かに燃えつづける火です。そんな火のように、ひと息ついて、ゆっくり過ごせる場所をつくりました。</p>
+      </div>
+      <ul class="concept-nums reveal">
+        <li><b data-count="2">2</b><span>昼と夜、<br>ふたつの顔</span></li>
+        <li><b data-count="24">24</b><span>席<br>カウンターあり</span></li>
+        <li><b data-count="30">30</b><span>種類の<br>フレーバー</span></li>
+      </ul>
+    </div>
+    <div class="concept-ph">
+      <figure class="ph ph-a reveal-ph" data-parallax="0.06"><img src="img/concept1.jpg" alt="ドライフラワーとろうそくの灯るカウンター" loading="lazy" width="900" height="1200"></figure>
+      <figure class="ph ph-b reveal-ph" data-parallax="-0.1"><img src="img/concept2.jpg" alt="燃える薪のアップ" loading="lazy" width="800" height="800"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DAY / NIGHT -->
+<section class="faces sec" id="faces" data-mode="day">
+  <div class="wrap">
+    <div class="faces-hd">
+      <div>
+        <p class="eyebrow reveal"><em>Day &amp; Night</em>昼と夜</p>
+        <h2 class="h2 reveal">ひとつのお店に、<br>ふたつの時間。</h2>
+      </div>
+      <div class="switch reveal" role="tablist" aria-label="昼と夜を切りかえる">
+        <button type="button" role="tab" id="tab-day" aria-selected="true" aria-controls="panel-day"><em>Day</em>昼</button>
+        <button type="button" role="tab" id="tab-night" aria-selected="false" aria-controls="panel-night" tabindex="-1"><em>Night</em>夜</button>
+        <span class="switch-knob" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="faces-body">
+      <article class="face" id="panel-day" role="tabpanel" aria-labelledby="tab-day">
+        <figure class="face-ph"><img src="img/day.jpg" alt="窓からやわらかい光が入る昼の店内とシーシャ" loading="lazy" width="1200" height="900"></figure>
+        <div class="face-tx">
+          <p class="face-time"><em>12:00〜17:00</em>SHISHA CAFE</p>
+          <h3 class="h3">昼は、けむりと<br>コーヒーでひと休み。</h3>
+          <p>やわらかい光の入る窓ぎわで、フルーツやハーブのやさしいフレーバーを。仕事の合間に、読書のおともに。はじめての方には、スタッフが吸い方からご案内します。</p>
+          <ul class="face-list">
+            <li>はじめての方むけの軽いフレーバー</li>
+            <li>コーヒー・ハーブティー・自家製ソーダ</li>
+            <li>電源とWi-Fiのあるカウンター席</li>
+          </ul>
+        </div>
+      </article>
+      <article class="face" id="panel-night" role="tabpanel" aria-labelledby="tab-night" hidden>
+        <figure class="face-ph"><img src="img/night.jpg" alt="夜の焚き火とグラスのお酒" loading="lazy" width="1200" height="900"></figure>
+        <div class="face-tx">
+          <p class="face-time"><em>18:00〜24:00</em>TAKIBI BAR</p>
+          <h3 class="h3">夜は、火を囲んで<br>一杯だけ。</h3>
+          <p>日が落ちたら、店の奥の炉に火を入れます。ゆらぐ炎をながめながら、ウイスキーやホットワインを。火のそばの席は、ひとりでもふたりでも落ちつける広さです。</p>
+          <ul class="face-list">
+            <li>炉を囲むカウンター8席</li>
+            <li>ウイスキー・ホットワイン・ノンアルコール</li>
+            <li>焚き火で焼くマシュマロとおつまみ</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- POINTS -->
+<section class="points sec" id="points">
+  <div class="wrap">
+    <p class="eyebrow reveal"><em>Our promise</em>榾火の3つのこだわり</p>
+    <h2 class="h2 reveal">火と、けむりと、<br>木のぬくもり。</h2>
+    <ol class="point-list">
+      <li class="point reveal">
+        <figure class="point-ph"><img src="img/p1.jpg" alt="シーシャのボウルと炭" loading="lazy" width="800" height="1000"></figure>
+        <span class="point-no">01</span>
+        <h3 class="h3s">ていねいに組む<br>シーシャ</h3>
+        <p>炭の熱を何度も確かめて、最後のひと口までやさしい味に。フレーバーの組み合わせも、好みを聞いてご提案します。</p>
+      </li>
+      <li class="point reveal">
+        <figure class="point-ph"><img src="img/p2.jpg" alt="積み上げられた薪" loading="lazy" width="800" height="1000"></figure>
+        <span class="point-no">02</span>
+        <h3 class="h3s">本物の薪で<br>焚く火</h3>
+        <p>夜の炉には、乾かした広葉樹の薪を使います。けむりの少ない、香りのよい火です。換気も整えているので、服ににおいが残りにくい作りです。</p>
+      </li>
+      <li class="point reveal">
+        <figure class="point-ph"><img src="img/p3.jpg" alt="陶器のマグを両手で持つ人" loading="lazy" width="800" height="1000"></figure>
+        <span class="point-no">03</span>
+        <h3 class="h3s">ひとりでも<br>落ちつける席</h3>
+        <p>カウンター、ソファ、炉のそばの席。その日の気分で選べます。おひとりさまの来店が半分以上。長居も歓迎です。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu sec" id="menu">
+  <div class="wrap menu-grid">
+    <div class="menu-side">
+      <p class="eyebrow reveal"><em>Menu</em>メニュー</p>
+      <h2 class="h2 reveal">今日の一服を、<br>えらぶ。</h2>
+      <figure class="menu-ph reveal-ph"><img src="img/menu.jpg" alt="ドリッパーで淹れるコーヒー" loading="lazy" width="900" height="1100"></figure>
+    </div>
+    <div class="menu-main">
+      <div class="tabs reveal" role="tablist" aria-label="メニューの種類">
+        <button type="button" role="tab" id="mt-shisha" aria-selected="true" aria-controls="mp-shisha">シーシャ</button>
+        <button type="button" role="tab" id="mt-drink" aria-selected="false" aria-controls="mp-drink" tabindex="-1">ドリンク</button>
+        <button type="button" role="tab" id="mt-food" aria-selected="false" aria-controls="mp-food" tabindex="-1">フード</button>
+        <span class="tabs-bar" aria-hidden="true"></span>
+      </div>
+      <div class="menu-panel" id="mp-shisha" role="tabpanel" aria-labelledby="mt-shisha">
+        <ul class="price">
+          <li><span class="nm">シーシャ<small>フレーバー1種・約90分</small></span><span class="pr">2,200<i>円</i></span></li>
+          <li><span class="nm">ミックス<small>2〜3種を組み合わせ</small></span><span class="pr">2,500<i>円</i></span></li>
+          <li><span class="nm">榾火ブレンド<small>スモーキーウッド×オレンジ</small><b class="tag">人気</b></span><span class="pr">2,700<i>円</i></span></li>
+          <li><span class="nm">はじめてセット<small>軽いフレーバー＋ドリンク1杯</small><b class="tag">初めての方に</b></span><span class="pr">2,800<i>円</i></span></li>
+          <li><span class="nm">炭の交換<small>2回目から</small></span><span class="pr">300<i>円</i></span></li>
+        </ul>
+        <p class="menu-note">※シーシャは20歳以上の方のみご利用いただけます。ご来店時に年齢確認をお願いしています。</p>
+      </div>
+      <div class="menu-panel" id="mp-drink" role="tabpanel" aria-labelledby="mt-drink" hidden>
+        <ul class="price">
+          <li><span class="nm">ハンドドリップコーヒー<small>深煎り・浅煎り</small></span><span class="pr">650<i>円</i></span></li>
+          <li><span class="nm">ほうじ茶ラテ</span><span class="pr">700<i>円</i></span></li>
+          <li><span class="nm">自家製シロップのソーダ<small>柚子・ジンジャー</small></span><span class="pr">680<i>円</i></span></li>
+          <li><span class="nm">ホットワイン<small>夜のみ</small><b class="tag">冬季限定</b></span><span class="pr">900<i>円</i></span></li>
+          <li><span class="nm">ウイスキー<small>夜のみ・ロック／水割り</small></span><span class="pr">900<i>円〜</i></span></li>
+        </ul>
+      </div>
+      <div class="menu-panel" id="mp-food" role="tabpanel" aria-labelledby="mt-food" hidden>
+        <ul class="price">
+          <li><span class="nm">焚き火で焼くマシュマロ<small>夜のみ</small><b class="tag">人気</b></span><span class="pr">500<i>円</i></span></li>
+          <li><span class="nm">焼きチーズとはちみつ</span><span class="pr">780<i>円</i></span></li>
+          <li><span class="nm">燻製ナッツ</span><span class="pr">550<i>円</i></span></li>
+          <li><span class="nm">季節のパウンドケーキ<small>昼のみ</small></span><span class="pr">600<i>円</i></span></li>
+        </ul>
+      </div>
+      <p class="menu-foot reveal">価格はすべて税込です。<br class="sp">チャージ料はいただいていません。</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" aria-label="店内の様子">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <img src="img/g1.jpg" alt="" loading="lazy"><img src="img/g2.jpg" alt="" loading="lazy"><img src="img/g3.jpg" alt="" loading="lazy"><img src="img/g4.jpg" alt="" loading="lazy"><img src="img/g5.jpg" alt="" loading="lazy"><img src="img/g6.jpg" alt="" loading="lazy">
+      <img src="img/g1.jpg" alt="" loading="lazy"><img src="img/g2.jpg" alt="" loading="lazy"><img src="img/g3.jpg" alt="" loading="lazy"><img src="img/g4.jpg" alt="" loading="lazy"><img src="img/g5.jpg" alt="" loading="lazy"><img src="img/g6.jpg" alt="" loading="lazy">
+    </div>
+  </div>
+  <p class="marquee-en" aria-hidden="true"><span>Warm wood · Gentle smoke · Quiet fire · Warm wood · Gentle smoke · Quiet fire · </span><span>Warm wood · Gentle smoke · Quiet fire · Warm wood · Gentle smoke · Quiet fire · </span></p>
+</section>
+
+<!-- MID CTA -->
+<section class="midcta" aria-label="予約のご案内">
+  <div class="midcta-bg" data-parallax="0.12"><img src="img/cta_mid.jpg" alt="" loading="lazy"></div>
+  <div class="wrap midcta-in reveal">
+    <p class="midcta-ttl">炉のそばの席は、<br class="sp">予約がおすすめです。</p>
+    <a class="btn btn-ember" href="#reserve"><span>空いている日を見る</span><i class="arw" aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- FIRST VISIT -->
+<section class="first sec" id="first">
+  <div class="wrap">
+    <p class="eyebrow reveal"><em>First visit</em>はじめての方へ</p>
+    <h2 class="h2 reveal">シーシャがはじめてでも、<br>だいじょうぶ。</h2>
+    <ol class="steps">
+      <li class="step reveal"><span class="step-no">Step 01</span><h3>席を予約する</h3><p>予約なしでも入れますが、炉のそばの席は予約がおすすめです。</p></li>
+      <li class="step reveal"><span class="step-no">Step 02</span><h3>好みを伝える</h3><p>甘め・すっきり・スモーキーなど、言葉で伝えるだけで大丈夫です。</p></li>
+      <li class="step reveal"><span class="step-no">Step 03</span><h3>吸い方を聞く</h3><p>スタッフが席で吸い方をご説明します。むせにくい軽さから始めます。</p></li>
+      <li class="step reveal"><span class="step-no">Step 04</span><h3>ゆっくり過ごす</h3><p>時間の決まりはありません。炭の交換は声をかけてください。</p></li>
+    </ol>
+    <div class="faq">
+      <h3 class="faq-ttl reveal">よくあるご質問</h3>
+      <details class="reveal"><summary>ひとりで行っても大丈夫ですか？</summary><p>はい。おひとりで来られる方が半分以上です。カウンター席は、となりとの間を広めにとっています。</p></details>
+      <details class="reveal"><summary>服や髪ににおいは残りますか？</summary><p>シーシャはたばこよりもにおいが残りにくく、店内の換気も強めにしています。焚き火の香りが気になる方は、炉から離れた席をご案内します。</p></details>
+      <details class="reveal"><summary>シーシャを吸わずに、飲みものだけでも入れますか？</summary><p>入れます。昼はカフェとして、夜はバーとしてご利用いただけます。</p></details>
+      <details class="reveal"><summary>何歳から利用できますか？</summary><p>シーシャと夜のバーは20歳以上の方のみです。昼のカフェ利用も、店内にけむりがあるため20歳以上の方にお願いしています。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- INFO -->
+<section class="info sec" id="info">
+  <div class="wrap info-grid">
+    <figure class="info-ph reveal-ph"><img src="img/info.jpg" alt="窓ぎわのランプがともる客席" loading="lazy" width="900" height="1100"></figure>
+    <div class="info-tx">
+      <p class="eyebrow reveal"><em>Information</em>店舗情報</p>
+      <h2 class="h2 reveal">榾火<span class="h2-en">HODABI</span></h2>
+      <dl class="info-dl reveal">
+        <div><dt>営業時間</dt><dd>昼　12:00〜17:00（シーシャカフェ）<br>夜　18:00〜24:00（焚き火Bar・L.O.23:30）</dd></div>
+        <div><dt>定休日</dt><dd>水曜日</dd></div>
+        <div><dt>席数</dt><dd>24席<br>カウンター8・ソファ10・炉のそば6</dd></div>
+        <div><dt>ご予算</dt><dd>昼　2,500〜3,500円／夜　3,500〜5,000円</dd></div>
+        <div><dt>お支払い</dt><dd>現金・クレジットカード・電子マネー</dd></div>
+        <div><dt>ご注意</dt><dd>20歳未満の方はご入店いただけません。</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVE -->
+<section class="reserve" id="reserve">
+  <div class="reserve-bg" data-parallax="0.1"><img src="img/cta.jpg" alt="" loading="lazy"></div>
+  <div class="embers embers-b" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap reserve-in">
+    <p class="eyebrow eyebrow-c reveal"><em>Reservation</em>ご予約</p>
+    <h2 class="reserve-ttl reveal">今夜、<br class="sp">火のそばの席を。</h2>
+    <p class="reserve-lead reveal">ご予約は前日まで、または当日の空き状況をLINEでお問い合わせください。</p>
+    <div class="reserve-btns reveal">
+      <a class="btn btn-ember btn-lg" href="#reserve"><span>Webで席を予約する</span><i class="arw" aria-hidden="true"></i></a>
+      <a class="btn btn-line btn-lg" href="#reserve"><span>LINEで問い合わせる</span><i class="arw" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <a class="ft-logo" href="#top"><span>榾火</span>HODABI</a>
+  <p class="ft-note">このページはデザインの制作例です。店舗・価格・メニューはすべて架空です。</p>
+  <p class="ft-copy">&copy; HODABI (sample)</p>
+</footer>
+
+<!--追従の予約-->
+<a class="side-cta" href="#reserve" aria-label="席を予約する"><span class="side-cta-flame" aria-hidden="true"></span><span class="side-cta-tx"><em>Reserve</em>席を予約する</span></a>
+<div class="sp-cta"><a href="#menu" class="sp-cta-sub">メニュー</a><a href="#reserve" class="sp-cta-main">席を予約する</a></div>
+
+<script src="main.js"></script>
+</body>
+</html>
