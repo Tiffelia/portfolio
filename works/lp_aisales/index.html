@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>結文（YUIBUMI）｜相手を調べて書く、営業文のAIアシスタント</title>
+<meta name="description" content="会社のURLを入れるだけ。AIが相手のサイトを読み、相手の課題に合わせた営業文の下書きを作ります。送るのは、いつも人。※見本用の架空のサービスです。">
+<meta name="theme-color" content="#fff8f8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12 20 4l-6 16-2.5-6.5L4 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m4 7H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-reply" viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5M5 12h9a5.5 5.5 0 0 1 5.5 5.5V19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6.5 3.5h7l4.5 4.5v12.5H6.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 3.5V8H18M9.5 12.5h5m-5 3.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-tone" viewBox="0 0 24 24"><path d="M4 17c3-6 5-6 8 0s5 6 8 0M4 9c3-6 5-6 8 0s5 6 8 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4.5v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 8v4.2l2.8 1.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5 19 6v5.5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12V6.5a1.5 1.5 0 0 1 3 0V11m0-5.5V5a1.5 1.5 0 0 1 3 0v6m0-4.5a1.5 1.5 0 0 1 3 0V14a6.5 6.5 0 0 1-6.5 6.5c-2.2 0-3.5-.9-4.8-2.6L4.6 14.3a1.6 1.6 0 0 1 2.5-2L8 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m6 6 12 12" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v13" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 2.6 7.4 8 9-5.4 1.6-7.4 4.4-8 9-.6-4.6-2.6-7.4-8-9 5.4-1.6 7.4-4.4 8-9Z" fill="currentColor"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</svg>
+
+<!-- ヘッダー -->
+<header class="hd" id="top">
+  <div class="hd-in">
+    <a class="logo" href="#top" aria-label="結文（YUIBUMI）ページの先頭へ">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M10 20c0-5.5 4.5-10 10-10s10 4.5 10 10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M30 20c0 5.5-4.5 10-10 10s-10-4.5-10-10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" opacity=".45"/><circle cx="20" cy="20" r="3.2" fill="currentColor"/></svg></span>
+      <span class="logo-tx"><b>結文</b><small>YUIBUMI</small></span>
+    </a>
+    <nav class="gnav" aria-label="ページ内の移動">
+      <a href="#pain">お悩み</a><a href="#feature">特長</a><a href="#how">使い方</a><a href="#safety">安全</a><a href="#price">料金</a><a href="#faq">よくある質問</a>
+    </nav>
+    <div class="hd-cta">
+      <a class="btn btn-text" href="#cta">資料を見る</a>
+      <a class="btn btn-filled btn-s" href="#cta"><span>無料で始める</span></a>
+    </div>
+    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="メニュー">
+    <a href="#pain">お悩み</a><a href="#feature">特長</a><a href="#how">使い方</a><a href="#can">できること</a><a href="#safety">守っていること</a><a href="#price">料金</a><a href="#faq">よくある質問</a>
+  </nav>
+  <a class="btn btn-filled btn-l" href="#cta"><span>無料で始める</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+</div>
+
+<main id="main">
+
+<!-- ① ファーストビュー -->
+<section class="fv" aria-labelledby="fv-ttl">
+  <div class="fv-bg" aria-hidden="true">
+    <span class="shape s-cookie" data-parallax="0.08"></span>
+    <span class="shape s-pill" data-parallax="-0.05"></span>
+    <span class="shape s-sun" data-parallax="0.12"></span>
+  </div>
+  <div class="wrap fv-in">
+    <div class="fv-copy">
+      <p class="chip fv-a"><svg class="ic"><use href="#i-spark"/></svg>営業文のAIアシスタント</p>
+      <h1 class="fv-ttl" id="fv-ttl"><span class="ln fv-a">相手を調べて、</span><span class="ln fv-a">相手に<em>届く一通</em>を。</span></h1>
+      <p class="fv-lead fv-a">会社のURLを入れるだけ。AIが相手のサイトを読み、相手の課題に合わせた営業文の下書きを約40秒で作ります。送るのは、いつも人です。</p>
+      <div class="fv-btns fv-a">
+        <a class="btn btn-filled btn-l" href="#cta"><span>無料で始める</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-tonal btn-l" href="#how"><span>使い方を見る</span></a>
+      </div>
+      <ul class="fv-note fv-a">
+        <li><svg class="ic"><use href="#i-check"/></svg>カード登録なし</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>月20通まで0円</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>いつでも解約</li>
+      </ul>
+    </div>
+
+    <!-- アプリの見本画面（HTMLとCSSで組んだもの・文字はすべて架空） -->
+    <div class="fv-app fv-b" aria-label="結文の画面の見本：URLを入れると、相手の会社の要点と営業文の下書きが出る">
+      <div class="app">
+        <div class="app-bar"><i></i><i></i><i></i><span>yuibumi.app</span></div>
+        <div class="app-body">
+          <label class="app-url"><svg class="ic"><use href="#i-link"/></svg><span class="typing" data-text="https://example-kougyou.jp">https://example-kougyou.jp</span><b class="app-go">作成</b></label>
+          <div class="app-scan">
+            <p class="app-lbl"><svg class="ic"><use href="#i-search"/></svg>相手のサイトから読み取ったこと</p>
+            <ul class="app-tags">
+              <li>金属部品の加工</li><li>社員42名</li><li>採用ページを更新中</li><li>見積りは電話のみ</li>
+            </ul>
+          </div>
+          <div class="app-draft">
+            <p class="app-lbl"><svg class="ic"><use href="#i-form"/></svg>問い合わせフォーム用の下書き</p>
+            <p class="draft-tx"><span>突然のご連絡失礼いたします。</span><span>見積りのご依頼を電話で受けていらっしゃると拝見し、</span><span>夜間や休日のご依頼を取りこぼさない受付の仕組みについて、</span><span>一度ご紹介できればと思いご連絡しました。</span></p>
+            <div class="app-act"><span class="mini-chip">ていねい</span><span class="mini-chip is-on">短め</span><span class="app-check"><svg class="ic"><use href="#i-eye"/></svg>人が確かめてから送る</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="float-card fc1"><svg class="ic"><use href="#i-clock"/></svg><p><b>約40秒</b><small>1社の下書きまで</small></p></div>
+      <div class="float-card fc2"><span class="dot"></span><p><b>調べる項目12</b><small>事業・採用・お知らせなど</small></p></div>
+    </div>
+  </div>
+  <a class="fv-scroll" href="#pain" aria-label="下へ進む"><span>Scroll</span><i></i></a>
+</section>
+
+<!-- 数字の帯 -->
+<section class="stats" aria-label="数字で見る結文">
+  <div class="wrap stats-in">
+    <div class="stat reveal"><p class="num"><b data-count="40">40</b><small>秒</small></p><p class="cap">1社の下書きまで</p></div>
+    <div class="stat reveal"><p class="num"><b data-count="12">12</b><small>項目</small></p><p class="cap">AIが読む項目</p></div>
+    <div class="stat reveal"><p class="num"><b data-count="3">3</b><small>種類</small></p><p class="cap">書ける文面</p></div>
+    <div class="stat reveal"><p class="num"><b data-count="0">0</b><small>通</small></p><p class="cap">AIが勝手に送る数</p></div>
+  </div>
+  <p class="wrap stats-note">※数字は見本用の架空の値です。</p>
+</section>
+
+<!-- ② お悩み -->
+<section class="sec pain" id="pain" aria-labelledby="pain-ttl">
+  <div class="wrap">
+    <div class="sec-hd reveal">
+      <p class="eyebrow">Problem</p>
+      <h2 class="sec-ttl" id="pain-ttl">フォーム営業、<br class="sp">こんな所で止まっていませんか。</h2>
+    </div>
+    <div class="pain-grid">
+      <figure class="pain-ph reveal-ph"><img src="img/pain.jpg" alt="机の上のノートパソコンで文章を打つ手元" width="1600" height="900" loading="lazy"></figure>
+      <ul class="pain-list">
+        <li class="pain-it reveal"><span class="pain-ic"><svg class="ic"><use href="#i-clock"/></svg></span><div><h3>1社ずつ調べる時間がない</h3><p>相手のサイトを読んで、課題を探して、文を考える。1通に20分かかり、1日10社が限界。</p></div></li>
+        <li class="pain-it reveal"><span class="pain-ic"><svg class="ic"><use href="#i-copy"/></svg></span><div><h3>同じ文面では読まれない</h3><p>テンプレートの一斉送信は、最初の2行で閉じられてしまう。返事はほとんど来ない。</p></div></li>
+        <li class="pain-it reveal"><span class="pain-ic"><svg class="ic"><use href="#i-reply"/></svg></span><div><h3>返信や提案文にも手が回らない</h3><p>届いた営業メールへの返事、募集に応募するときの提案文。書く仕事が毎日たまっていく。</p></div></li>
+      </ul>
+    </div>
+    <div class="bridge reveal">
+      <span class="bridge-shape" aria-hidden="true"></span>
+      <p>調べるところから、<br class="sp"><b>結文</b>のAIにまかせてください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ③ 売りの3点 -->
+<section class="sec feature" id="feature" aria-labelledby="feature-ttl">
+  <div class="wrap">
+    <div class="sec-hd reveal">
+      <p class="eyebrow">Feature</p>
+      <h2 class="sec-ttl" id="feature-ttl">結文が選ばれる、3つの理由</h2>
+    </div>
+
+    <article class="feat reveal">
+      <div class="feat-tx">
+        <p class="feat-no" aria-hidden="true"><span>01</span></p>
+        <h3>相手のサイトを、<br>AIが先に読みこむ</h3>
+        <p>事業の中身、最近のお知らせ、採用の動き、問い合わせの受け方。営業の前に人が調べていた12の項目を、AIが要点だけにまとめます。</p>
+        <ul class="feat-pt"><li><svg class="ic"><use href="#i-check"/></svg>読んだページの一覧つき</li><li><svg class="ic"><use href="#i-check"/></svg>根拠のない推測は書かない</li></ul>
+      </div>
+      <div class="feat-ui ui-scan" aria-hidden="true">
+        <div class="ui-card">
+          <p class="ui-h"><svg class="ic"><use href="#i-search"/></svg>読み取り結果</p>
+          <ol class="ui-rows">
+            <li><span>事業</span><b>精密な金属部品の加工</b></li>
+            <li><span>お知らせ</span><b>新しい工場の稼働（10月）</b></li>
+            <li><span>採用</span><b>製造スタッフを募集中</b></li>
+            <li><span>受付</span><b>見積りは電話のみ</b></li>
+          </ol>
+          <p class="ui-src">読んだページ：トップ・会社案内・お知らせ・採用</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="feat feat-rev reveal">
+      <div class="feat-tx">
+        <p class="feat-no" aria-hidden="true"><span>02</span></p>
+        <h3>相手の課題から書くので、<br>読まれる一通になる</h3>
+        <p>「見積りが電話のみ」なら受付の話を、「工場を増やした」なら人手の話を。相手の今に合わせて、書き出しから変えます。長さと口調も選べます。</p>
+        <ul class="feat-pt"><li><svg class="ic"><use href="#i-check"/></svg>フォーム用・メール用を作り分け</li><li><svg class="ic"><use href="#i-check"/></svg>ていねい・やわらかい・短め</li></ul>
+      </div>
+      <div class="feat-ui ui-tone" aria-hidden="true">
+        <div class="ui-card">
+          <div class="seg" role="presentation"><span class="is-on">ていねい</span><span>やわらかい</span><span>短め</span></div>
+          <p class="ui-draft">新しい工場の稼働、おめでとうございます。人手が足りない時期の見積り受付を、夜間も自動で受ける仕組みをご紹介させてください。</p>
+          <p class="ui-len"><span style="--w:62%"></span>本文148字</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="feat reveal">
+      <div class="feat-tx">
+        <p class="feat-no" aria-hidden="true"><span>03</span></p>
+        <h3>送る前に、<br>人が確かめる設計</h3>
+        <p>AIは下書きまで。送信ボタンを押すのは、いつもあなたです。確かめる画面では、言い過ぎの表現や、相手の名前の書き間違いに印がつきます。</p>
+        <ul class="feat-pt"><li><svg class="ic"><use href="#i-check"/></svg>気になる表現に印</li><li><svg class="ic"><use href="#i-check"/></svg>送らない会社の一覧</li></ul>
+      </div>
+      <div class="feat-ui ui-review" aria-hidden="true">
+        <div class="ui-card">
+          <p class="ui-h"><svg class="ic"><use href="#i-eye"/></svg>送る前の確認</p>
+          <p class="ui-draft">貴社の課題を<mark>必ず解決</mark>できるサービスです。</p>
+          <p class="ui-hint"><svg class="ic"><use href="#i-spark"/></svg>「必ず」は言い過ぎかもしれません。<br>→「解決のお手伝いができる」</p>
+          <div class="ui-btns"><span class="ui-b ui-b-t">直す</span><span class="ui-b ui-b-f">このまま使う</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ④ 使い方 -->
+<section class="sec how" id="how" aria-labelledby="how-ttl">
+  <div class="wrap">
+    <div class="sec-hd reveal">
+      <p class="eyebrow">How it works</p>
+      <h2 class="sec-ttl" id="how-ttl">使い方は、3つの手順だけ</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step-no">1</span><span class="step-ic"><svg class="ic"><use href="#i-link"/></svg></span><h3>URLを入れる</h3><p>営業したい会社のURLを貼るだけ。まとめて50社まで入れられます。</p></li>
+      <li class="step reveal"><span class="step-no">2</span><span class="step-ic"><svg class="ic"><use href="#i-eye"/></svg></span><h3>確かめる</h3><p>読み取った要点と下書きを見て、気になる所だけ直します。</p></li>
+      <li class="step reveal"><span class="step-no">3</span><span class="step-ic"><svg class="ic"><use href="#i-send"/></svg></span><h3>送る</h3><p>文面を写して、相手のフォームやメールから、あなたが送ります。</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ⑤ できること -->
+<section class="sec can" id="can" aria-labelledby="can-ttl">
+  <div class="wrap">
+    <div class="sec-hd reveal">
+      <p class="eyebrow">What you can do</p>
+      <h2 class="sec-ttl" id="can-ttl">営業の「書く」を、まるごと</h2>
+    </div>
+    <ul class="can-grid">
+      <li class="can-it reveal"><span class="can-ic"><svg class="ic"><use href="#i-form"/></svg></span><h3>フォーム営業の文面</h3><p>問い合わせフォームの文字数に合わせて作ります。</p></li>
+      <li class="can-it reveal"><span class="can-ic"><svg class="ic"><use href="#i-mail"/></svg></span><h3>メール営業の文面</h3><p>件名の案を3つ。開かれやすい長さにそろえます。</p></li>
+      <li class="can-it reveal"><span class="can-ic"><svg class="ic"><use href="#i-reply"/></svg></span><h3>届いた営業への返信</h3><p>断る・話を聞く、の両方の下書きを用意します。</p></li>
+      <li class="can-it reveal"><span class="can-ic"><svg class="ic"><use href="#i-doc"/></svg></span><h3>仕事の募集への提案文</h3><p>募集の文を貼ると、要点を押さえた提案文に。</p></li>
+      <li class="can-it reveal"><span class="can-ic"><svg class="ic"><use href="#i-tone"/></svg></span><h3>自社らしい口調</h3><p>過去の文面を3通入れると、言い回しを覚えます。</p></li>
+      <li class="can-it reveal"><span class="can-ic"><svg class="ic"><use href="#i-history"/></svg></span><h3>送った履歴の管理</h3><p>どの会社に、いつ、どの文面を送ったかを一覧に。</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ⑥ 守っていること -->
+<section class="sec safety" id="safety" aria-labelledby="safety-ttl">
+  <div class="wrap safety-in">
+    <div class="safety-hd reveal">
+      <p class="eyebrow">Safety</p>
+      <h2 class="sec-ttl" id="safety-ttl">相手にも、<br>あなたにも、<br class="pc">誠実な営業を。</h2>
+      <p class="safety-lead">「先も立ち、我も立つ」。結文という名前には、送る側と受け取る側の両方が気持ちよくいられる営業をつくりたい、という思いを込めています。</p>
+      <figure class="safety-ph reveal-ph"><img src="img/top.jpg" alt="白い机の上のノートパソコンと植物" width="1600" height="1067" loading="lazy"></figure>
+    </div>
+    <ul class="rules">
+      <li class="rule reveal"><span class="rule-ic"><svg class="ic"><use href="#i-hand"/></svg></span><div><h3>送るのは、必ず人</h3><p>結文には自動で送る機能がありません。一斉送信もできない作りにしています。</p></div></li>
+      <li class="rule reveal"><span class="rule-ic"><svg class="ic"><use href="#i-ban"/></svg></span><div><h3>「営業お断り」を守る</h3><p>相手のサイトに営業お断りの表示があれば、下書きを作らずにお知らせします。</p></div></li>
+      <li class="rule reveal"><span class="rule-ic"><svg class="ic"><use href="#i-book"/></svg></span><div><h3>読むのは公開ページだけ</h3><p>ログインが必要なページや、読み取りを断っているページは読みません。</p></div></li>
+      <li class="rule reveal"><span class="rule-ic"><svg class="ic"><use href="#i-lock"/></svg></span><div><h3>文面はAIの学習に使わない</h3><p>通信はすべて暗号化。チームの外からは見えません。</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ⑦ 料金 -->
+<section class="sec price" id="price" aria-labelledby="price-ttl">
+  <div class="wrap">
+    <div class="sec-hd reveal">
+      <p class="eyebrow">Pricing</p>
+      <h2 class="sec-ttl" id="price-ttl">まずは0円から。<br class="sp">足りなくなったら切りかえ</h2>
+    </div>
+    <div class="bill reveal" role="group" aria-label="支払いの単位">
+      <button type="button" class="bill-b is-on" data-bill="m" aria-pressed="true">月払い</button>
+      <button type="button" class="bill-b" data-bill="y" aria-pressed="false">年払い<small>2か月分おトク</small></button>
+      <span class="bill-ind" aria-hidden="true"></span>
+    </div>
+    <div class="plans">
+      <article class="plan reveal">
+        <h3 class="plan-nm">フリー</h3>
+        <p class="plan-for">まず試してみたい方に</p>
+        <p class="plan-pr"><b data-m="0" data-y="0">0</b><span>円</span></p>
+        <p class="plan-unit">ずっと無料</p>
+        <ul class="plan-list"><li><svg class="ic"><use href="#i-check"/></svg>下書き月20通まで</li><li><svg class="ic"><use href="#i-check"/></svg>フォーム・メールの文面</li><li><svg class="ic"><use href="#i-check"/></svg>利用者1人</li></ul>
+        <a class="btn btn-outlined btn-l plan-btn" href="#cta"><span>無料で始める</span></a>
+      </article>
+      <article class="plan plan-best reveal">
+        <p class="plan-badge"><svg class="ic"><use href="#i-spark"/></svg>おすすめ</p>
+        <h3 class="plan-nm">スタンダード</h3>
+        <p class="plan-for">毎日営業をする方に</p>
+        <p class="plan-pr"><b data-m="5,480" data-y="4,567">5,480</b><span>円</span></p>
+        <p class="plan-unit" data-m="1人あたり月額（税別）" data-y="1人あたり月額・年払い（税別）">1人あたり月額（税別）</p>
+        <ul class="plan-list"><li><svg class="ic"><use href="#i-check"/></svg>下書き月300通まで</li><li><svg class="ic"><use href="#i-check"/></svg>返信・提案文もつくれる</li><li><svg class="ic"><use href="#i-check"/></svg>自社らしい口調を覚える</li><li><svg class="ic"><use href="#i-check"/></svg>送った履歴の管理</li></ul>
+        <a class="btn btn-filled btn-l plan-btn" href="#cta"><span>14日間無料で試す</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="plan reveal">
+        <h3 class="plan-nm">チーム</h3>
+        <p class="plan-for">営業部で使いたい方に</p>
+        <p class="plan-pr"><b data-m="15,800" data-y="13,167">15,800</b><span>円</span></p>
+        <p class="plan-unit" data-m="5人まで月額（税別）" data-y="5人まで月額・年払い（税別）">5人まで月額（税別）</p>
+        <ul class="plan-list"><li><svg class="ic"><use href="#i-check"/></svg>下書き月1,500通まで</li><li><svg class="ic"><use href="#i-check"/></svg>スタンダードの全機能</li><li><svg class="ic"><use href="#i-check"/></svg>送らない会社をチームで共有</li><li><svg class="ic"><use href="#i-check"/></svg>チャットでの導入相談</li></ul>
+        <a class="btn btn-outlined btn-l plan-btn" href="#cta"><span>資料を見る</span></a>
+      </article>
+    </div>
+    <p class="price-note">※料金・通数はすべて見本用の架空の値です。</p>
+  </div>
+</section>
+
+<!-- ⑧ よくある質問 -->
+<section class="sec faq" id="faq" aria-labelledby="faq-ttl">
+  <div class="wrap faq-in">
+    <div class="sec-hd reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="sec-ttl" id="faq-ttl">よくある質問</h2>
+    </div>
+    <div class="faq-list">
+      <details class="qa reveal"><summary><span class="q">Q</span>AIが作った文面を、そのまま送っても大丈夫ですか。<i class="qa-ic" aria-hidden="true"></i></summary><div class="qa-a"><p>下書きとして使ってください。結文は、相手のサイトに書かれていることだけを根拠に書きますが、最後に人が読み、事実と違う所や言い過ぎがないかを確かめてから送る前提で作っています。</p></div></details>
+      <details class="qa reveal"><summary><span class="q">Q</span>相手のサイトを読むのは、問題ありませんか。<i class="qa-ic" aria-hidden="true"></i></summary><div class="qa-a"><p>誰でも見られる公開ページだけを、人が見るのと同じ量だけ読みます。読み取りを断っているサイトや、営業お断りの表示があるサイトは読みません。</p></div></details>
+      <details class="qa reveal"><summary><span class="q">Q</span>フリープランから、途中で切りかえられますか。<i class="qa-ic" aria-hidden="true"></i></summary><div class="qa-a"><p>いつでも切りかえられます。月の途中で切りかえた場合は、日割りで計算します。解約もいつでもできます。</p></div></details>
+      <details class="qa reveal"><summary><span class="q">Q</span>メールやフォームに自動で送る機能はありますか。<i class="qa-ic" aria-hidden="true"></i></summary><div class="qa-a"><p>ありません。送るのはいつも人、というのが結文の決まりです。文面を写すボタンと、送った記録をつける機能があります。</p></div></details>
+      <details class="qa reveal"><summary><span class="q">Q</span>入れた文面や会社の情報は、どう扱われますか。<i class="qa-ic" aria-hidden="true"></i></summary><div class="qa-a"><p>通信は暗号化し、AIの学習には使いません。チームプランでは、見られる人を管理画面で決められます。</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ⑨ 最後の申し込み -->
+<section class="cta" id="cta" aria-labelledby="cta-ttl">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <span class="cta-shape c1" aria-hidden="true"></span>
+      <span class="cta-shape c2" aria-hidden="true"></span>
+      <div class="cta-tx">
+        <p class="eyebrow eyebrow-on">Get started</p>
+        <h2 class="cta-ttl" id="cta-ttl">次の一通から、<br>相手に届く営業を。</h2>
+        <p class="cta-lead">フリープランは、カード登録なしで今日から使えます。月20通まで0円です。</p>
+        <div class="cta-btns">
+          <a class="btn btn-onpri btn-xl" href="#top"><span>無料で始める</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline-on btn-xl" href="#top"><span>3分で読める資料を見る</span></a>
+        </div>
+        <p class="cta-small">※見本のため、ボタンはページの先頭へ戻るだけで、申し込みや送信はしません。</p>
+      </div>
+      <figure class="cta-ph"><img src="img/pink.jpg" alt="ピンクのキーボードとノートパソコンが置かれた机" width="1600" height="900" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-in">
+    <a class="logo logo-ft" href="#top" aria-label="結文（YUIBUMI）ページの先頭へ"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M10 20c0-5.5 4.5-10 10-10s10 4.5 10 10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M30 20c0 5.5-4.5 10-10 10s-10-4.5-10-10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" opacity=".45"/><circle cx="20" cy="20" r="3.2" fill="currentColor"/></svg></span><span class="logo-tx"><b>結文</b><small>YUIBUMI</small></span></a>
+    <nav class="ft-nav" aria-label="フッター"><a href="#feature">特長</a><a href="#how">使い方</a><a href="#safety">守っていること</a><a href="#price">料金</a><a href="#faq">よくある質問</a></nav>
+    <p class="ft-c">© 2026 Yuibumi Lab（結文ラボ・見本用の架空のサービスです）</p>
+  </div>
+</footer>
+
+<!-- 追従ボタン：PC=右下の拡張FAB／スマホ=下の帯 -->
+<a class="side-cta" href="#cta" aria-label="無料で始める"><svg class="ic"><use href="#i-spark"/></svg><span>無料で始める</span></a>
+<div class="sp-cta"><a class="btn btn-tonal" href="#price"><span>料金を見る</span></a><a class="btn btn-filled" href="#cta"><span>無料で始める</span></a></div>
+
+<script src="main.js"></script>
+</body>
+</html>
