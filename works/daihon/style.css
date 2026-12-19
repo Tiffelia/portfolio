@@ -1,0 +1,12 @@
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Noto Sans JP','Hiragino Sans',sans-serif;color:#4d3f35;background:#FFFDF8;line-height:1.9;font-size:16px;overflow-wrap:anywhere}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 20px}header{background:#FBF1E9;padding:22px 0 44px}header nav{font-size:14px}header nav a{color:#805f4b;display:inline-block;padding:10px 0}
+h1{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif;font-weight:600;font-size:clamp(25px,5vw,38px);line-height:1.5;margin-top:18px;text-wrap:balance;word-break:auto-phrase}
+.meta{margin-top:16px;font-size:14px;color:#75594a}.meta span{display:inline-block;margin-right:18px}main.w{padding:36px 20px 70px}
+h2{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif;font-weight:600;font-size:23px;line-height:1.6;margin:54px 0 18px;padding-bottom:8px;border-bottom:1px solid #E3CDB9;scroll-margin-top:16px}h2:first-of-type{margin-top:40px}
+.toc{background:#fff;border:1px solid #EEDFD0;border-radius:12px;padding:18px 22px}.toc a{display:block;padding:7px 0;text-decoration:none}.toc a:hover{text-decoration:underline}
+.l{display:grid;grid-template-columns:64px 1fr;gap:14px;margin:12px 0}.l b{font-weight:700;font-size:14px;padding-top:2px}.r b{color:#AE3B34}.m b{color:#2C5C95}p.n{margin:0 0 18px}
+.t li{margin-left:1.3em;margin-bottom:4px}.src{margin-top:60px;padding-top:20px;border-top:1px solid #E3CDB9;font-size:13.5px;color:#75594a}.src li{margin:0 0 6px 1.2em}
+.next{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}.next a,.btn{display:inline-block;padding:13px 22px;border-radius:999px;border:1px solid #B98E72;text-decoration:none;font-size:15px}.next a:hover,.btn:hover{background:#FBF1E9}
+.cards{display:grid;gap:22px}.card{display:grid;grid-template-columns:240px 1fr;gap:22px;background:#fff;border:1px solid #EEDFD0;border-radius:14px;overflow:hidden;text-decoration:none;align-items:center}.card:hover{border-color:#B98E72}.card img{width:100%;height:100%;object-fit:cover;display:block}.card div{padding:18px 20px 18px 0}.card strong{font-size:18px;line-height:1.6;display:block;word-break:auto-phrase}.card small{font-size:13.5px;color:#75594a;display:block;margin-top:6px}
+ul.d{padding-left:1.3em}ul.d li{margin:6px 0}a:focus-visible{outline:3px solid #2C5C95;outline-offset:3px}
+@media(max-width:600px){.card{grid-template-columns:1fr;gap:0}.card div{padding:16px 18px 20px}.l{grid-template-columns:1fr;gap:0;margin:14px 0}h2{font-size:21px}}
