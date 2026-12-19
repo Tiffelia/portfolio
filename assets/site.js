@@ -134,7 +134,7 @@ async function startFlow() {
 
 async function askService() {
     currentStep = 'service';
-    await addBot('<strong>質問 1 / 3:</strong> まず、どの業務カテゴリ を ご検討ですか?<br><span style="font-size:11.5px;color:#8B6F5E;">※ 複数ある場合は「複数組み合わせ」を お選びください。</span>', [
+    await addBot('<strong>質問 1 / 3:</strong> まず、どの業務カテゴリ を ご検討ですか?<br><span style="font-size:11.5px;color:#5F4B3F;">※ 複数ある場合は「複数組み合わせ」を お選びください。</span>', [
         { key: 'recruit', label: '採用管理(スカウト・面談調整)', rate: 2200 },
         { key: 'back', label: 'バックオフィス(事務・経理)', rate: 1900 },
         { key: 'sns', label: 'SNS運用(X / Instagram)', rate: 2500 },
@@ -147,7 +147,7 @@ async function askService() {
 
 async function askHours() {
     currentStep = 'hours';
-    await addBot('<strong>質問 2 / 3:</strong> ご希望の 稼働時間 は、月あたり どのくらい ですか?<br><span style="font-size:11.5px;color:#8B6F5E;">※ 迷われる場合は 近い帯を お選びください。契約時に 微調整 できます。</span>', [
+    await addBot('<strong>質問 2 / 3:</strong> ご希望の 稼働時間 は、月あたり どのくらい ですか?<br><span style="font-size:11.5px;color:#5F4B3F;">※ 迷われる場合は 近い帯を お選びください。契約時に 微調整 できます。</span>', [
         { key: 20, label: '〜20時間 / 月 (スポット支援)' },
         { key: 40, label: '20〜40時間 / 月' },
         { key: 80, label: '40〜80時間 / 月 (継続支援)' },
@@ -157,7 +157,7 @@ async function askHours() {
 
 async function askPeriod() {
     currentStep = 'period';
-    await addBot('<strong>質問 3 / 3:</strong> 契約期間 の ご希望 は?<br><span style="font-size:11.5px;color:#8B6F5E;">※ 3ヶ月以上の 継続契約 は 約10%OFF の 継続割引 が 自動適用 されます。</span>', [
+    await addBot('<strong>質問 3 / 3:</strong> 契約期間 の ご希望 は?<br><span style="font-size:11.5px;color:#5F4B3F;">※ 3ヶ月以上の 継続契約 は 約10%OFF の 継続割引 が 自動適用 されます。</span>', [
         { key: 'short', label: '単発 (1〜2ヶ月)' },
         { key: 'mid', label: '継続前提 (3ヶ月〜)' },
         { key: 'open', label: '相談しながら決めたい' },

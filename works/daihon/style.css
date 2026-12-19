@@ -1,4 +1,4 @@
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Noto Sans JP','Hiragino Sans',sans-serif;color:#4d3f35;background:#FFFDF8;line-height:1.9;font-size:16px;overflow-wrap:anywhere}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif;font-weight:500;color:#4d3f35;background:#FFFDF8;line-height:1.9;font-size:16px;overflow-wrap:anywhere}
 a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 20px}header{background:#FBF1E9;padding:22px 0 44px}header nav{font-size:14px}header nav a{color:#805f4b;display:inline-block;padding:10px 0}
 h1{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif;font-weight:600;font-size:clamp(25px,5vw,38px);line-height:1.5;margin-top:18px;text-wrap:balance;word-break:auto-phrase}
 .meta{margin-top:16px;font-size:14px;color:#75594a}.meta span{display:inline-block;margin-right:18px}main.w{padding:36px 20px 70px}
