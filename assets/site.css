@@ -1940,10 +1940,10 @@ footer .powered {
 .home h1{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif;font-weight:600;font-size:clamp(25px,3.4vw,38px);line-height:1.55;color:#5A4A3F;word-break:auto-phrase}
 .home .lead{font-size:15px;line-height:1.9;color:#75594a;margin-top:10px}
 .home h2{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif;font-weight:600;font-size:21px;color:#5A4A3F;margin:34px 0 14px}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .tile{display:block;background:#fff;border:1px solid #EAD9C9;border-radius:16px;overflow:hidden;color:#5A4A3F;text-decoration:none}
 .tile img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
-.tile span{display:flex;justify-content:space-between;align-items:baseline;padding:13px 18px 15px;font-size:17px;font-weight:500}.tile small{font-size:13px;color:#80604d;font-weight:400}
+.tile span{display:flex;justify-content:space-between;align-items:baseline;padding:12px 14px 14px;font-size:16px;font-weight:500;white-space:nowrap}.tile small{font-size:13px;color:#80604d;font-weight:400}
 .rows{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .rows a{display:flex;flex-direction:column;justify-content:center;min-height:92px;padding:14px 16px;background:#FBF1E9;border-radius:14px;color:#5A4A3F;text-decoration:none;font-size:16px;font-weight:500;line-height:1.5}.rows small{font-size:12.5px;color:#75594a;font-weight:400}
 .rows a.go{background:#7A4B35;color:#fff}.rows a.go small{color:#F7E4D6}
@@ -1951,6 +1951,11 @@ footer .powered {
 .tab{display:none}
 /* 明朝・大人っぽい形(2026-12-19 Tiffany) */
 body{font-weight:500;letter-spacing:.02em}main p,main li{font-weight:500}.sub main{color:#4d3f35}.tile{border-radius:3px;border-color:#E3D3C3}.tile span{font-weight:600}.rows{gap:0;border-top:1px solid #D9C4B1;border-bottom:1px solid #D9C4B1;margin-top:34px}.rows a{background:none;border-radius:0;border-left:1px solid #E8D9CA;min-height:104px;padding:16px 20px;font-size:18px;font-weight:600}.rows a:first-child{border-left:0}.rows a:hover{background:#FBF4EC;box-shadow:none}.rows a.go:hover{background:#653C29}
+/* お客様の声(全部見せる・2026-12-19 Tiffany) */
+.vm{max-width:1080px;margin:0 auto;padding:60px 24px 70px}.vm h3{font-size:22px;font-weight:600;color:#43362D;margin:0 0 6px}.vm>p{font-size:15px;line-height:1.9;margin-bottom:20px}
+.vm .c2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.vm .col{display:flex;flex-direction:column;gap:18px}.vm a{display:block;background:#1c1c1e;border-radius:4px;overflow:hidden}.vm .col a:last-child{flex:1}.vm a.bl{background:#8fa5d8}.vm img{display:block;width:100%;height:auto}
+.vl{list-style:none;margin:56px 0 0;padding:0;border-top:1px solid #D9C4B1}.vl li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:14px 4px;border-bottom:1px solid #E8D9CA;font-size:16px;line-height:1.7}.vl small{font-size:13.5px;color:#75594A;white-space:nowrap}
+@media(max-width:760px){.vm{padding:40px 18px 44px}.vm .c2{grid-template-columns:1fr}.vl li{grid-template-columns:1fr}}
 @media(max-width:760px){.home{padding:158px 0 40px}.home .in{padding:0 18px}.home h2{margin:26px 0 12px;font-size:19px}.tiles{grid-template-columns:1fr 1fr;gap:12px}.tile span{padding:10px 12px 12px;font-size:15px}.tile small{font-size:12px}
 .rows{grid-template-columns:1fr 1fr;margin-top:26px}.rows a{min-height:82px;padding:12px 14px;font-size:16px;border-bottom:1px solid #E8D9CA}.rows a:nth-child(odd){border-left:0}.rows a.go{grid-column:1/-1;border-bottom:0}.sub main>section:first-child{padding-top:150px}
 .chat-fab{display:none!important}.tab{display:grid;grid-template-columns:1.2fr 1.2fr 1.4fr .8fr 1.1fr;position:absolute;left:0;right:0;top:100%;background:#FFFDF8;border-top:1px solid #EFE3D6;border-bottom:1px solid #E3D3C3}
