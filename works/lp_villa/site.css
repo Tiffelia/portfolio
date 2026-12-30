@@ -110,3 +110,4 @@ html[lang=ja] .cluster h2{font-size:24px;left:50%;right:auto;translate:-50% 0}ht
 .on-dark header{mix-blend-mode:normal}
 .dot u{text-decoration:none}.mo .dot.rv{opacity:1;transform:none}.mo .dot.rv u{opacity:0;transition:opacity .5s calc(var(--i)*70ms + .15s)}.mo .dot.rv.in u{opacity:1}
 @media(min-width:901px){.cluster .s1{left:16%;top:5%}.cluster .s4{left:67%;top:47%}}
+header{transition:transform .6s var(--ease)}.hd-bar header{mix-blend-mode:normal;color:var(--ink);background:var(--paper) url(img/paper.png);padding-top:10px;padding-bottom:10px}.hd-bar.on-dark header{color:var(--lt);background:var(--dark)}.hd-off:not(.is-menu) header{transform:translateY(-101%)}.is-menu header{background:none!important;color:var(--lt)!important}
