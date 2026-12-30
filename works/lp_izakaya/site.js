@@ -3,7 +3,7 @@ const yen=n=>n.toLocaleString('ja-JP'),pad=n=>String(n).padStart(2,'0'),hm=m=>Ma
 const HY=window.HY=window.HY||{};HY.h=R.dataset.t=='night'?20:12;
 /* ── 昼と夜 ── */
 const isNight=()=>R.dataset.t=='night';
-function apply(t){R.dataset.t=t;try{localStorage.hinoyoi_t=t}catch(e){}$$('[data-flip]').forEach(b=>{b.setAttribute('aria-checked',t=='night')});$('meta[name=theme-color]').content=t=='night'?'#17151f':'#f6efe2';emit('hy:theme',{t})}
+function apply(t){R.dataset.t=t;try{localStorage.hinoyoi_t=t}catch(e){}$$('[data-flip]').forEach(b=>{b.setAttribute('aria-checked',t=='night')});$('meta[name=theme-color]').content=t=='night'?'#17110e':'#ebe6dc';emit('hy:theme',{t})}
 /* のれんが5枚、少しずつずれて下りる */
 const noren=n=>{const F=[];for(let k=0;k<=14;k++){const p=[[0,0]];for(let i=0;i<n;i++){const q=Math.min(1,Math.max(0,(k/14*1.5-i*.5/(n-1))/1)),y=(1-(1-q)**3)*102;p.push([i*100/n,y],[(i+1)*100/n+.05,y])}p.push([100,0]);F.push('polygon('+p.map(([x,y])=>`${x.toFixed(2)}% ${y.toFixed(2)}%`).join(',')+')')}return F};
 let busy=false;function flip(t){if(t==R.dataset.t||busy)return;if(HY.lapse){HY.lapse(t);return}
@@ -16,16 +16,9 @@ const tick=()=>{const n=jst(),s=status(n.d,n.m);$$('[data-st]').forEach(e=>e.tex
 /* ── メニュー ── */
 const bg=$('.burger');if(bg){const set=o=>{R.classList.toggle('is-menu',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く')};bg.onclick=()=>set(!R.classList.contains('is-menu'));addEventListener('keydown',e=>{if(e.key=='Escape'&&R.classList.contains('is-menu')){set(false);bg.focus()}});matchMedia('(min-width:1000px)').addEventListener('change',()=>set(false))}
 /* ── 出てくる動き ── */
-if(!RM&&'IntersectionObserver'in window){R.classList.add('mo');const io=new IntersectionObserver(L=>L.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});$$('.rv').forEach(e=>io.observe(e))}
-/* ── トップ：時刻のつまみ ── */
-const hero=$('.hero');if(hero){const rg=$('#time'),cap=$('#cap'),clk=$('#clk');
- const CAP={11:'のれんを出す',12:'お昼で、いちばん混む',13:'日なたが、机まで伸びる',14:'そばが、そろそろ終わる',15:'のれんを、いったん下ろす',16:'炭をおこす',17:'ちょうちんに火が入る',18:'一本目の串が焼ける',19:'カラオケの画面がつく',20:'夜で、いちばんにぎやか',21:'刺身の皿が、空になる',22:'お酒が、ゆっくりになる',23:'最後の一杯',24:'おやすみなさい'};
- const hex=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),RD=[[11,'#f6efe2'],[14.5,'#faf0d6'],[16.2,'#fbdcae'],[17,'#f3b98a']],RN=[[17,'#4b2a3c'],[18.2,'#2f2140'],[20,'#17151f'],[24,'#100f18']];
- const mix=h=>{const K=h<17?RD:RN;let i=0;while(i<K.length-2&&h>K[i+1][0])i++;const q=Math.min(1,Math.max(0,(h-K[i][0])/(K[i+1][0]-K[i][0]))),a=hex(K[i][1]),b=hex(K[i+1][1]);return`rgb(${a.map((v,j)=>Math.round(v+(b[j]-v)*q))})`};
- let raf=0;const show=h=>{h=Math.min(24,Math.max(11,h));HY.h=h;const m=Math.round(h*60/5)*5,t=hm(m);rg.value=h;clk.textContent=t;cap.textContent=CAP[Math.floor(m/60)];rg.setAttribute('aria-valuetext',t+' '+cap.textContent);hero.style.setProperty('--sky',mix(h));hero.style.setProperty('--p',(h-11)/13);const n=h>=17?'night':'day';if(n!=R.dataset.t)apply(n);emit('hy:time',{h})};
- const run=(a,b,ms)=>{cancelAnimationFrame(raf);if(RM){show(b);return}const t0=performance.now();raf=requestAnimationFrame(function f(t){const q=Math.min(1,Math.max(0,t-t0)/ms),e=q<.5?2*q*q:1-(-2*q+2)**2/2;show(a+(b-a)*e);if(q<1)raf=requestAnimationFrame(f)})};
- rg.addEventListener('input',()=>{cancelAnimationFrame(raf);show(+rg.value)});HY.lapse=t=>run(HY.h,t=='night'?20:12,1700);
- $$('[data-h]').forEach(b=>b.addEventListener('click',()=>run(HY.h,+b.dataset.h,900)));const e=isNight()?20:12;show(RM?e:isNight()?17.2:11);if(!RM)setTimeout(()=>{if(!raf)run(HY.h,e,2200)},500);HY.show=show}
+if(!RM&&'IntersectionObserver'in window){R.classList.add('mo');const io=new IntersectionObserver(L=>L.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);const I=[...e.target.querySelectorAll('img')].find(i=>i.offsetWidth),go=()=>e.target.classList.add('in');I&&!I.complete?(I.loading='eager',I.decode().then(go,go)):go()}}),{rootMargin:'0px 0px -12% 0px'});$$('.rv').forEach(e=>io.observe(e))}
+/* ── トップ：昼と夜の窓が入れ替わる ── */
+const fv=$('#fv');if(fv){const P=$$('.pane',fv),go=t=>{fv.classList.toggle('night',t=='night');P.forEach((p,i)=>p.setAttribute('aria-pressed',(i==1)==(t=='night')));apply(t)};P[0].onclick=()=>go('day');P[1].onclick=()=>go('night');fv.classList.add('still');go(R.dataset.t);requestAnimationFrame(()=>requestAnimationFrame(()=>fv.classList.remove('still')));HY.go=go}
 /* ── 席の予約（空席は見本の数） ── */
 const SEATS={い:4,ろ:4,は:4,に:4,1:1,2:1,3:1,4:1,5:1,樽:3},IDS=['い','ろ','は','に','1','2','3','4','5','樽'];
 const COURSE={day:[['tan','席だけ','料理は当日に選ぶ',0],['ajihu','あじの開き膳','焼き魚・小鉢・漬物',1180],['hako','二段の箱弁当','煮物と、まぜごはん',1600],['una','うなぎの小びつ','薬味とおだし付き',2400]],night:[['tan','席だけ','お通し400円がつきます',400],['kushi','串の宵','串5本・つくね・小鉢',3500],['sashi','刺身の宵','大皿の刺身・串3本・小鉢',4800]]};
@@ -41,7 +34,7 @@ const bk=$('#bk');if(bk){const n0=jst(),base=new Date(n0.iso+'T00:00Z'),days=Arr
  const q=new URLSearchParams(location.search),S={iso:days.find(d=>d.w!=2).iso,n:Math.min(8,Math.max(1,+q.get('n')||2)),m:0,sel:[],c:{day:'tan',night:'tan'},o:{day:[],night:[]}};
  const T=()=>R.dataset.t,cap=()=>S.sel.reduce((a,x)=>a+SEATS[x],0),dt=()=>days.find(d=>d.iso==S.iso),dl=()=>{const d=dt();return`${d.m}月${d.d}日（${WD[d.w]}）`},say=t=>{$('#live').textContent=t};
  const name=id=>/\d/.test(id)?`カウンター${id}番`:id=='樽'?'立ち飲みの樽':`${id}の机`;
- const sees={い:'窓ぎわの奥。昼は日なた、夜は街の灯りが見えます。',ろ:'入り口に近い窓ぎわ。外がよく見えます。',は:'お店のまん中。棚と画面のどちらも見えます。',に:'カウンターの前。焼き場の近くです。',樽:'カラオケの画面のすぐ前。立ち飲みです。'};
+ const sees={い:'窓ぎわの奥。昼は日なた、夜は街の灯りが見えます。',ろ:'手前の窓ぎわ。外がよく見えます。',は:'お店のまん中。棚と画面のどちらも見えます。',に:'カウンターの前。焼き場の近くです。',樽:'カラオケの画面のすぐ前。立ち飲みです。'};
  const okSlot=m=>freeCap(S.iso,T(),m)>=S.n;
  $('#days').innerHTML=days.map(d=>`<button type="button" role="radio" data-iso="${d.iso}" ${d.w==2?'disabled':''} class="${d.w==0?'sun':d.w==6?'sat':''}"><small>${d.m}/</small><b>${d.d}</b><i>${d.w==2?'休み':WD[d.w]}</i></button>`).join('');
  function draw(){const t=T();if(!S.m||!SLOT[t].includes(S.m)||!okSlot(S.m)){const pref=t=='day'?720:1140;S.m=okSlot(pref)?pref:SLOT[t].find(okSlot)||0}
@@ -53,7 +46,7 @@ const bk=$('#bk');if(bk){const n0=jst(),base=new Date(n0.iso+'T00:00Z'),days=Arr
   const last=S.sel.at(-1);$('#viewcap').textContent=last?`${name(last)}から見た、${hm(S.m)}の店内。${sees[last]||'焼き場と酒の棚が、目の前です。'}`:'席を選ぶと、その席からの眺めに変わります。';$('#back').hidden=!last;
   $('#courses').innerHTML=COURSE[t].map(c=>`<label class="co"><input type="radio" name="co" value="${c[0]}" ${S.c[t]==c[0]?'checked':''}><span><b>${c[1]}</b><i>${c[2]}</i></span><em>${c[0]=='tan'&&t=='day'?'0円':yen(c[3])+'円'}<small>1人</small></em></label>`).join('');
   $('#opts').innerHTML=OPT[t].map(o=>{const ng=o[0]=='nomi'&&S.c.night=='tan'||o[0]=='kara'&&(S.m<1140||S.m>1230);if(ng)S.o[t]=S.o[t].filter(x=>x!=o[0]);const why=!ng?`1${o[3]}`:o[0]=='nomi'?'コースにつけられます':'19時から20時半の席で選べます';return`<label class="co ${ng?'ng':''}"><input type="checkbox" value="${o[0]}" ${S.o[t].includes(o[0])?'checked':''} ${ng?'disabled':''}><span><b>${o[1]}</b><i>${why}</i></span><em>+${yen(o[2])}円</em></label>`}).join('');
-  const r=total(t,S.n,S.c[t],S.o[t]);$('#s-when').textContent=S.m?`${dl()} ${hm(S.m)}〜${hm(S.m+DUR[t])}`:`${dl()}満席`;$('#s-n').textContent=`${S.n}人`;$('#s-seat').textContent=S.sel.length?S.sel.map(name).join('・'):'まだ選んでいません';$('#s-list').innerHTML=r.L.map(x=>`<li><span>${x[0]}</span><span>${yen(x[1])}円</span></li>`).join('');$('#s-sum').textContent=yen(r.sum);
+  const r=total(t,S.n,S.c[t],S.o[t]);$('#s-when').textContent=S.m?`${dl()}　${hm(S.m)}〜${hm(S.m+DUR[t])}`:`${dl()}満席`;$('#s-n').textContent=`${S.n}人`;$('#s-seat').textContent=S.sel.length?S.sel.map(name).join('・'):'まだ選んでいません';$('#s-list').innerHTML=r.L.map(x=>`<li><span>${x[0]}</span><span>${yen(x[1])}円</span></li>`).join('');$('#s-sum').textContent=yen(r.sum);
   const ok=S.m&&S.sel.length&&left<=0;$('#go').disabled=!ok;$('#go').textContent=ok?'この内容を確かめる':'席を選んでください';if(S.m){HY.h=S.m/60;emit('hy:time',{h:S.m/60})}}
  const seat=()=>emit('hy:seat',{ids:S.sel,look:S.sel.at(-1)||null});
  const rad=(box,fn)=>{box.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled)fn(b)});box.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();const L=$$('button:not(:disabled)',box),i=L.indexOf(document.activeElement),b=L[(i+d+L.length)%L.length];b.focus();fn(b)})};
@@ -69,5 +62,7 @@ const bk=$('#bk');if(bk){const n0=jst(),base=new Date(n0.iso+'T00:00Z'),days=Arr
 /* ── 集まり：人数で席がうまる ── */
 const ut=$('#ut');if(ut){const rg=$('#people'),O=['は','に','い','ろ','1','2','3','4','5','樽'];const plan=(n,t)=>{const L=[];let k=n;for(const id of O){if(!has(t,id))continue;const c=Math.min(k,SEATS[id]);L.push([id,c]);k-=c}return L};HY.plan=plan;
  const dr=()=>{const t=R.dataset.t,max=t=='night'?24:21;rg.max=max;if(+rg.value>max)rg.value=max;const n=+rg.value;$('#ppl').textContent=n;const p=Object.fromEntries(plan(n,t));$$('#ut [data-s]').forEach(g=>{const id=g.dataset.s;g.style.display=has(t,id)?'':'none';$$('.dot',g).forEach((d,i)=>d.classList.toggle('on',i<(p[id]||0)))});const pr=t=='night'?3500:1600;$('#utsum').textContent=yen(n*pr);$('#utmsg').textContent=n==max?'お店をまるごと使えます。':`のこり${max-n}席。${n>=15?'貸し切りの相談もできます。':'ほかのお客さまと同じ時間に使います。'}`;rg.style.setProperty('--f',(n-rg.min)/(max-rg.min))};rg.addEventListener('input',dr);addEventListener('hy:theme',dr);dr()}
-if(R.classList.contains('top')){const s=()=>R.classList.toggle('scr',scrollY>innerHeight*.8);addEventListener('scroll',s,{passive:true});s()}
+{const s=()=>R.classList.toggle('scr',scrollY>innerHeight*(R.classList.contains('top')?.8:.5));addEventListener('scroll',s,{passive:true});s()}
 apply(R.dataset.t)})();
+
+addEventListener('load',()=>setTimeout(()=>document.querySelectorAll('img[loading=lazy]').forEach(i=>{if(i.offsetWidth)i.loading='eager'}),600));
