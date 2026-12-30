@@ -178,7 +178,7 @@ h1 i{display:block;font-style:normal}
 .slot::before{content:"";width:19px;height:19px;border:3.5px solid var(--green);border-radius:50%;transition:transform .35s var(--out),background-color .2s,border-color .2s}
 .slot[aria-pressed=true]{background:var(--shu)}.slot[aria-pressed=true]::before{border-color:#fff;background:#fff;transform:scale(.8)}
 .full{display:block;width:14px;height:3px;border-radius:2px;background:var(--line);margin:auto}
-.closed{font-size:13px;color:var(--ink2);background:repeating-linear-gradient(135deg,#12302a0a 0 6px,#0000 6px 12px)}.closed span{writing-mode:vertical-rl;letter-spacing:.2em}
+.closed{font-size:13px;color:var(--ink2);background:repeating-linear-gradient(135deg,#12302a0a 0 6px,#0000 6px 12px)}.closed span{writing-mode:vertical-rl;display:inline-block;white-space:nowrap;letter-spacing:.2em}
 .cal-key{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:16px;font-size:13px;color:var(--ink2);line-height:1.6}
 .cal-key span:not(:first-child){margin-left:12px}.k-o{width:14px;height:14px;border:3px solid var(--green);border-radius:50%}.k-x{width:14px;height:3px;background:var(--line)}.k-sel{width:16px;height:16px;border-radius:4px;background:var(--shu)}
 .card{position:sticky;top:calc(var(--hd) + 20px);background:var(--white);border-radius:14px;padding:0 24px 26px;overflow:hidden}
