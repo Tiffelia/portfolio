@@ -172,3 +172,8 @@ h2[data-en]:not(.v):before{display:block;margin-bottom:8px}.one h2[data-en]:befo
 .orb{translate:none;left:-84px}
 @media(min-width:901px) and (max-width:1180px){.orb{translate:none;left:-124px}}
 @media(max-width:900px){.orb{left:0}}
+/* 中心をそろえる */
+.ring{left:50%;top:50%}.ring .im.d1 img,.ring .im.n1 img{object-position:50% 50%}
+.orb{left:0;margin-top:-50px}
+@media(min-width:901px) and (max-width:1180px){.orb{left:0}}
+@media(max-width:900px){.ring{left:50%;top:58%}.hero{--d:min(84vw,48svh)}.orb{margin-top:40px}}
